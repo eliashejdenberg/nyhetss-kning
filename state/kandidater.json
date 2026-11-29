@@ -1,8 +1,27 @@
 {
- "skapad": "2026-11-28T11:43+01:00",
- "sokningar": 117,
+ "skapad": "2026-11-29T06:52+01:00",
+ "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Yle",
+   "rubrik": "”Hur kan jag slänga bort en del av mig själv?” – Jannike Bäckström om att lämna toppidrotten",
+   "lank": "https://yle.fi/a/7-10109045",
+   "datum": "2026-11-28",
+   "hittad_via": [
+    "allmän",
+    "mästerskap"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [
+    "VIDEO"
+   ],
+   "ingress": "Jannike Bäckström har varit tyngdlyftare sedan hon var 12 år. Nu har hon kommit till en punkt där hon inte vet om hon ska fortsätta med toppidrotten.",
+   "utdrag": "”Hur kan jag slänga bort en del av mig själv?” – Jannike Bäckström om att lämna toppidrotten | Sport | Yle Hoppa till huvudinnehåll Hoppa till huvudinnehåll – Tyngdlyftningen är en del av min personlighet, en del av vad och vem jag är. Hur kan jag slänga bort en del av mig själv? undrar Bäckström i Sportliv. I juniorklasserna har 23-åringen klarat sig…",
+   "sportord_i_texten": 2,
+   "hint": "trolig"
+  },
   {
    "kalla": "Yle Arenan",
    "rubrik": "\"Hur kan jag slänga bort en del av mig själv?\" - Jannike Bäckström om att lämna toppidrotten | Sportliv",
@@ -22,6 +41,78 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Due-Boje om beskedet: ”Varit en pågående diskussion”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/due-boje-om-beskedet-varit-en-pagaende-diskussion/",
+   "datum": "2026-11-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Hoppet tryter i Sirius: ”Oddsen säger att Bajen tar sin match”",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/hoppet-tryter-i-sirius-oddsen-sager-att-bajen-tar-sin-match/",
+   "datum": "2026-11-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Robert Kimby sparkas av Djurgården",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/robert-kimby-sparkas-av-djurgarden/",
+   "datum": "2026-11-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Stjärnorna hyllas: ”De är ju ändå ikoniska”",
+   "lank": "https://www.expressen.se/tv/sport/handboll/stjarnorna-hyllas-de-ar-ju-anda-ikoniska/",
+   "datum": "2026-11-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Skidsnack: Kläbos beteende sågas av Frida och William",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/skidsnack-klabos-beteende-pekas-ut-av-frida-och-william/",
+   "datum": "2026-11-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Höjdpunkter Varberg–Östersund: 4–1",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/highlights/hojdpunkter-varberg-ostersund-4-1/",
+   "datum": "2026-11-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Mardrömsbilderna – talangen ut på bår: ”Olyckligt”",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/superettan/mardromsbilderna-talangen-ut-pa-bar-olyckligt/",
+   "datum": "2026-11-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Linn Svahn vinner sprinten",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/linn-svahn-vinner-sprinten/",
+   "datum": "2026-11-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Örebro tar ledningen i ödeskvalet",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/superettan/orebro-tar-ledningen-i-odeskvalet/",
+   "datum": "2026-11-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Anton Grahns frustration – sänker ett staket",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/anton-grahns-frustration-sanker-ett-staket/",
+   "datum": "2026-11-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Bytte av varandra i första matchen – möts i guldstriden efter tio år",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/bytte-av-varandra-i-forsta-matchen-mots-i-guldstriden-efter-tio-ar/",
+   "datum": "2026-11-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Olof Lundh är allvarligt sjuk",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/olof-lundh-ar-allvarligt-sjuk/",
+   "datum": "2026-11-28",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Så skulle Rydström fira guldet",
    "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/sa-skulle-rydstrom-fira-guldet/",
@@ -69,90 +160,9 @@
    "lank": "https://www.expressen.se/tv/sport/langdskidor/gisselman-baste-svensk-en-bra-start/",
    "datum": "2026-11-27",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Poromaa vurpar i premiären: ”Det suger”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/poromaa-vurpar-i-premiaren-det-suger/",
-   "datum": "2026-11-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Linn Svahns ilska: ”Då är man trög”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/linn-svahns-ilska-da-ar-man-trog/",
-   "datum": "2026-11-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Händerna domnade bort: ”Man bara lider”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/handerna-domnade-bort-man-bara-lider/",
-   "datum": "2026-11-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Expressen fotbolls tips inför Stryktipset 28 november",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/expressen-fotbolls-tips-infor-stryktipset-28-november/",
-   "datum": "2026-11-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Ebbas okända drama innan succén: ”Vad fan”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/ebbas-okanda-drama-innan-succen-vad-fan/",
-   "datum": "2026-11-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Ebba Andersson tävlade med skadad rygg: ”Halkade i trappen”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/ebba-andersson-tavlade-med-skadad-rygg-halkade-i-trappen/",
-   "datum": "2026-11-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Terentjeva lämnar efter frågan om Sverige",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/terentjeva-lamnar-efter-fragan-om-sverige/",
-   "datum": "2026-11-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": " Ribom nära tårar: ”Sämsta någonsin”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/-ribom-nara-tarar-samsta-nagonsin/",
-   "datum": "2026-11-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Stjärnan hyllas inför guldmatchen: ”Helt brutal – en historia för sig”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/lugnande-besked-fran-hammarbylagret-inte-lage-att-gnalla-nu/",
-   "datum": "2026-11-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Lisa Erikssons miss: ”Var helt yr”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/lisa-erikssons-miss-var-helt-yr/",
-   "datum": "2026-11-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Skämdes över brorsan på Ballon d’Or: ”Säg inte att jag är din syster”",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/skamdes-over-brorsan-pa-ballon-dor-sag-inteatt-jag-ar-din-syster/",
-   "datum": "2026-11-26",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Sätter bästisen på ”stör ej” inför matchen: ”Betyder mer för mig”",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/satter-bastisen-pa-stor-ej-infor-matchen-betyder-mer-for-mig/",
-   "datum": "2026-11-26",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
-  {
-   "kalla": "Aftonbladet",
-   "rubrik": "Slog till direkt efter sommarpratet: ”Känns bra”",
-   "lank": "https://www.aftonbladet.se/senastenytt/ttsport/sport/a/6qVXo0/kamgas-styrkebesked-direkt-till-em-final",
-   "datum": "2026-11-25",
-   "hittad_via": [
-    "lyftare (bara namn)"
-   ]
-  },
   {
    "kalla": "HurBra.se",
    "rubrik": "Agent-ish på SVT – rollista, handling och alla avsnitt",
@@ -163,12 +173,12 @@
    ]
   },
   {
-   "kalla": "TV4 Nyheterna",
-   "rubrik": "Jennifer Andersson - \"Du finns inom mig - Tarzan\" (Videoaudition Idol 2016)",
-   "lank": "https://www.tv4.se/klipp/va/20241298/jennifer-andersson-du-finns-inom-mig-tarzan-videoaudition-idol-2016",
-   "datum": "2026-11-25",
+   "kalla": "sport-liga.net",
+   "rubrik": "Biathlon, single mixed relay or single mixed, ONLINE video broadcast of the World Cup in Kontiolahti: where to watch",
+   "lank": "https://sport-liga.net/en/biathlon-single-mixed-relay-or-single-mixed-online-video-broadcast-of-the-world-cup-in-kontiolahti-where-to-watch/",
+   "datum": "2026-11-28",
    "hittad_via": [
-    "lyftare (bara namn)"
+    "utländsk"
    ]
   }
  ],
