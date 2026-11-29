@@ -1,8 +1,21 @@
 {
- "skapad": "2026-11-29T06:52+01:00",
- "sokningar": 118,
+ "skapad": "2026-11-29T11:45+01:00",
+ "sokningar": 117,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Alftabadet kan öppna efter januari – framtiden är oviss",
+   "lank": "https://www.sverigesradio.se/artikel/alftabadet-kan-oppna-efter-januari-framtiden-ar-oviss",
+   "datum": "2026-11-29",
+   "hittad_via": [
+    "Sveriges Radio: Söderman"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
   {
    "kalla": "Yle",
    "rubrik": "”Hur kan jag slänga bort en del av mig själv?” – Jannike Bäckström om att lämna toppidrotten",
@@ -19,22 +32,6 @@
    ],
    "ingress": "Jannike Bäckström har varit tyngdlyftare sedan hon var 12 år. Nu har hon kommit till en punkt där hon inte vet om hon ska fortsätta med toppidrotten.",
    "utdrag": "”Hur kan jag slänga bort en del av mig själv?” – Jannike Bäckström om att lämna toppidrotten | Sport | Yle Hoppa till huvudinnehåll Hoppa till huvudinnehåll – Tyngdlyftningen är en del av min personlighet, en del av vad och vem jag är. Hur kan jag slänga bort en del av mig själv? undrar Bäckström i Sportliv. I juniorklasserna har 23-åringen klarat sig…",
-   "sportord_i_texten": 2,
-   "hint": "trolig"
-  },
-  {
-   "kalla": "Yle Arenan",
-   "rubrik": "\"Hur kan jag slänga bort en del av mig själv?\" - Jannike Bäckström om att lämna toppidrotten | Sportliv",
-   "lank": "https://arenan.yle.fi/1-76080901",
-   "datum": "2026-11-27",
-   "hittad_via": [
-    "allmän"
-   ],
-   "sprak": "",
-   "las": true,
-   "media": [],
-   "ingress": "Jannike Bäckström har varit tyngdlyftare sedan hon var 12 år gammal. Nu har 23-åringen kommit till en punkt där hon inte vet om hon ska fortsätta med toppidrotten eller inte. Beslutet blir svårt. \"Tyngdlyftningen är en del av min personlighet, en del av vad och vem jag är\", berättar hon i Sportliv.",
-   "utdrag": "…\"Hur kan jag slänga bort en del av mig själv?\" - Jannike Bäckström om att lämna toppidrotten 9 min · personporträtt · dokumentär · inspirerande · intim Jannike Bäckström har varit tyngdlyftare sedan hon var 12 år gammal. Nu har 23-åringen kommit till en punkt där hon inte vet om hon ska fortsätta med toppidrotten eller inte. Beslutet blir svårt. \"Tyngdlyftningen är en d…",
    "sportord_i_texten": 2,
    "hint": "trolig"
   }
