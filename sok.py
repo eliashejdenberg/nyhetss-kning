@@ -387,8 +387,14 @@ def main():
             k["sportord_i_texten"] = len(i_text)
         if annan:
             k["annan_sport"] = sorted({a.lower() for a in annan})[:5]
+        # liveflöden (”Sporten direkt”, ”Senaste nytt”, ”Liveblogg”) laddar inläggen med JavaScript –
+        # sidtexten säger inget, men sökträffen kan gälla ett inlägg om tyngdlyftning
+        live = bool(re.search(r"\bdirekt\b|senaste nytt|liveblogg|live:|-live|postid=", (post["rubrik"] + " " + lank).lower()))
         # förhandsbedömning – Claude avgör
-        if i_rubrik or (i_text and len(i_text) >= 2 and len(i_text) >= len(annan)):
+        if live and not i_text:
+            k["hint"] = "liveflöde – inläggen kunde inte läsas, kontrollera"
+            k["liveflode"] = True
+        elif i_rubrik or (i_text and len(i_text) >= 2 and len(i_text) >= len(annan)):
             k["hint"] = "trolig"
         elif not art["las"]:
             k["hint"] = "kunde inte läsa artikeln"
