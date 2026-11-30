@@ -1,5 +1,5 @@
 {
- "skapad": "2026-11-30T06:52+01:00",
+ "skapad": "2026-11-30T12:59+01:00",
  "sokningar": 117,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -38,6 +38,18 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Förvirringen på Halloween: ”Tror jag var Björn?”",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/forvirringen-pa-halloween-tror-jag-var-bjorn/",
+   "datum": "2026-11-30",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Engelmarks klädmiss inför guldfesten",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/engelmarks-kladmiss-pa-guldfesten/",
+   "datum": "2026-11-30",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Bajen dyker upp i Stockholm – möts av banderoll",
    "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/bajen-dyker-upp-i-stockholm-mots-av-banderoll/",
@@ -145,21 +157,18 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/hockeyallsvenskan/da-blir-det-gotgatan-naken/",
    "datum": "2026-11-29",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Här blir det knäpptyst på Mosebacke efter VSK:s ledningsmål ",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/har-blir-det-knapptyst-pa-mosebacke-efter-vsks-ledningsmal-/",
-   "datum": "2026-11-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hammarbyfansen laddar upp: \"Ångest\"",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/hammarbyfansen-laddar-upp-angest/",
-   "datum": "2026-11-29",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
+  {
+   "kalla": "Falu-Kuriren",
+   "rubrik": "Sporten direkt – senaste nytt om lokala sporten",
+   "lank": "https://www.falukuriren.se/sport/sporten-direkt-senaste-nytt-om-lokala-sporten/?ifr-dir-postId=71cb7fff-c46d-4d9d-afe3-f23290ab1db0",
+   "datum": "2026-11-30",
+   "hittad_via": [
+    "mästerskap"
+   ]
+  },
   {
    "kalla": "HurBra.se",
    "rubrik": "Agent-ish på SVT – rollista, handling och alla avsnitt",
@@ -171,9 +180,9 @@
   },
   {
    "kalla": "sport-liga.net",
-   "rubrik": "Biathlon, single mixed relay or single mixed, ONLINE video broadcast of the World Cup in Kontiolahti: where to watch",
-   "lank": "https://sport-liga.net/en/biathlon-single-mixed-relay-or-single-mixed-online-video-broadcast-of-the-world-cup-in-kontiolahti-where-to-watch/",
-   "datum": "2026-11-28",
+   "rubrik": "Women’s sprint race, ONLINE video broadcast of the Biathlon World Cup in Kontiolahti, Finland: where to watch",
+   "lank": "https://sport-liga.net/en/womens-sprint-race-online-video-broadcast-of-the-biathlon-world-cup-in-kontiolahti-finland-where-to-watch/",
+   "datum": "2026-11-29",
    "hittad_via": [
     "utländsk"
    ]
