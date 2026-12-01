@@ -6,7 +6,15 @@
 <atom:link href="https://eliashejdenberg.github.io/nyhetss-kning/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daglig bevakning av svensk tyngdlyftning i svenska och utländska redaktionella medier.</description>
 <language>sv</language>
-<lastBuildDate>Mon, 30 Nov 2026 12:05:29 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 05:52:28 +0000</lastBuildDate>
+<item>
+<title>TV: Är Ingemar Englundh Årets Nordanstigare?</title>
+<link>https://www.ht.se/nordanstig/ar-ingemar-englundh-arets-nordanstigare/</link>
+<guid isPermaLink="false">Hudiksvalls Tidning|TV: Är Ingemar Englundh Årets Nordanstigare?</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+<source url="https://eliashejdenberg.github.io/nyhetss-kning/">Hudiksvalls Tidning</source>
+<description>Hudiksvalls Tidning – Ingemar Englundh, ledare och tränare för tyngdlyftare i Bergsjö Atletklubb, är en av kandidaterna till Årets Nordanstigare.</description>
+</item>
 <item>
 <title>Sporten direkt: Falu AK vann lag-SM i tyngdlyftning</title>
 <link>https://www.falukuriren.se/sport/sporten-direkt-senaste-nytt-om-lokala-sporten/?ifr-dir-postId=0ba79d78-54ff-4fa4-9a4e-4c8f8a750db9</link>
@@ -238,14 +246,6 @@
 <pubDate>Sun, 25 Oct 2026 06:00:00 +0000</pubDate>
 <source url="https://eliashejdenberg.github.io/nyhetss-kning/">Aftonbladet</source>
 <description>Aftonbladet – IWF ger VM 2030 till Moskva.</description>
-</item>
-<item>
-<title>Halmstad har blivit bas för landets främsta tyngdlyftare</title>
-<link>https://www.svt.se/nyheter/lokalt/halland/halmstad-har-blivit-bas-for-landets-framsta-tyngdlyftare</link>
-<guid isPermaLink="false">SVT Halland|Halmstad har blivit bas för landets främsta tyngdlyftare</guid>
-<pubDate>Sat, 10 Oct 2026 06:00:00 +0000</pubDate>
-<source url="https://eliashejdenberg.github.io/nyhetss-kning/">SVT Halland (VIDEO)</source>
-<description>SVT Halland (VIDEO) – Om elitcentret Elitmiljö Tyngdlyftning Halmstad, där flera av Sveriges bästa lyftare bor och tränar.</description>
 </item>
 </channel>
 </rss>
