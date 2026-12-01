@@ -1,8 +1,54 @@
 {
- "skapad": "2026-11-30T12:59+01:00",
- "sokningar": 117,
+ "skapad": "2026-12-01T06:51+01:00",
+ "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Hudiksvalls Tidning",
+   "rubrik": "TV: Är Ingemar Englundh Årets Nordanstigare?",
+   "lank": "https://www.ht.se/nordanstig/ar-ingemar-englundh-arets-nordanstigare/",
+   "datum": "2026-11-30",
+   "hittad_via": [
+    "allmän"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [],
+   "ingress": "En av kandidaterna ni kan rösta fram som Årets Nordanstigare är Ingemar Englundh, 53. I många år har han varit en trygg…",
+   "utdrag": "…! Uppdatera nu! Annons Annons Annons En av kandidaterna ni kan rösta fram som Årets Nordanstigare är Ingemar Englundh, 53. I många år har han varit en trygg ledare och tränare för tyngdlyftare i Bergsjö Atletklubb. Han lyfter både unga och gamla tyngdlyftare mot sina mål. Vem blir Årets Nordanstigare? Rösta här! Amanda Bodin Text Amanda Bodin Annons Nomineringstext: Ing…",
+   "sportord_i_texten": 3,
+   "hint": "trolig"
+  },
+  {
+   "kalla": "Falu-Kuriren",
+   "rubrik": "Sporten direkt – senaste nytt om lokala sporten",
+   "lank": "https://www.falukuriren.se/sport/sporten-direkt-senaste-nytt-om-lokala-sporten/?ifr-dir-postId=71cb7fff-c46d-4d9d-afe3-f23290ab1db0",
+   "datum": "2026-11-30",
+   "hittad_via": [
+    "mästerskap"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [],
+   "ingress": "Det senaste från den lokala sportens värld.",
+   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
+   "liveflode": true
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Hårdrock i P4 Extramaterial",
+   "lank": "https://www.sverigesradio.se/avsnitt/hardrock-i-p4-extramaterial--9",
+   "datum": "2026-11-29",
+   "hittad_via": [
+    "Sveriges Radio: Ahlm"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [
+    "LJUD"
+   ],
+   "hint": "kunde inte läsa artikeln"
+  },
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Alftabadet kan öppna efter januari – framtiden är oviss",
@@ -34,10 +80,71 @@
    "utdrag": "”Hur kan jag slänga bort en del av mig själv?” – Jannike Bäckström om att lämna toppidrotten | Sport | Yle Hoppa till huvudinnehåll Hoppa till huvudinnehåll – Tyngdlyftningen är en del av min personlighet, en del av vad och vem jag är. Hur kan jag slänga bort en del av mig själv? undrar Bäckström i Sportliv. I juniorklasserna har 23-åringen klarat sig…",
    "sportord_i_texten": 2,
    "hint": "trolig"
+  },
+  {
+   "kalla": "HurBra.se",
+   "rubrik": "Agent-ish på SVT – rollista, handling och alla avsnitt",
+   "lank": "https://hurbra.se/agent-ish/",
+   "datum": "2026-11-28",
+   "hittad_via": [
+    "lyftare (bara namn)"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Nildén avslöjar  – tappade bucklan ",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/nilden-avslojar-tappade-bucklan-/",
+   "datum": "2026-11-30",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Så nära var Adam Boqvist att vända hem till Brynäs",
+   "lank": "https://www.expressen.se/tv/sport/hockey/sa-nara-var-adam-boqvist-att-vanda-hem-till-brynas/",
+   "datum": "2026-11-30",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Här går guldkaptenen loss på firandet",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/har-gar-guldkaptenen-loss-pa-firandet/",
+   "datum": "2026-11-30",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Kan bli den andra någonsin i SHL",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/kan-bli-den-andra-nagonsin-i-shl/",
+   "datum": "2026-11-30",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Mikael Håkanson klar för Djurgården",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/mikael-hakansson-klar-for-djurgarden/",
+   "datum": "2026-11-30",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Rydströms utspel sågas: “Folk står och gråter”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/skankte-guldet-till-sirius-the-history-of-the-bajen/",
+   "datum": "2026-11-30",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Är Leksand hockeyns svar på Hammarby?",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/ar-leksand-hockeyns-svar-pa-hammarby/",
+   "datum": "2026-11-30",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Hånade Rydström – kryper till korset: ”Ont i magen”",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/hanade-rydstrom-kryper-till-korset-ont-i-magen/",
+   "datum": "2026-11-30",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Förvirringen på Halloween: ”Tror jag var Björn?”",
    "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/forvirringen-pa-halloween-tror-jag-var-bjorn/",
@@ -109,82 +216,47 @@
    "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/hojdpunkter-vasteras-hammarby-1-0/",
    "datum": "2026-11-29",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Höjdpunkter: Degerfors-Örgryte 0–2",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/hojdpunkter-degerfors-orgryte-0-2/",
-   "datum": "2026-11-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Höjdpunkter: Malmö FF-BP 1–0",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/hojdpunkter-malmo-ff-bp-1-0/",
-   "datum": "2026-11-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Höjdpunkter: Kalmar-AIK 5–0",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/hojdpunkter-kalmar-aik-5-0/",
-   "datum": "2026-11-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Höjdpunkter: Djurgården-Häcken 1–0",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/hojdpunkter-djurgarden-hacken-1-0/",
-   "datum": "2026-11-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Höjdpunkter: Elfsborg-Gais 1–1",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/hojdpunkter-elfsborg-gais-1-1/",
-   "datum": "2026-11-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Krusnell efter guldet: \"Jag är känslosam\"",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/krusnell-efter-guldet-jag-ar-kanslosam/",
-   "datum": "2026-11-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Skidsnack: Förbudet mot Maja – får inte ha på sig den",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/skidsnack-forbundet-mot-maja-far-inte-ha-pa-sig-den/",
-   "datum": "2026-11-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "”Då blir det Götgatan naken”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeyallsvenskan/da-blir-det-gotgatan-naken/",
-   "datum": "2026-11-29",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
   {
-   "kalla": "Falu-Kuriren",
-   "rubrik": "Sporten direkt – senaste nytt om lokala sporten",
-   "lank": "https://www.falukuriren.se/sport/sporten-direkt-senaste-nytt-om-lokala-sporten/?ifr-dir-postId=71cb7fff-c46d-4d9d-afe3-f23290ab1db0",
-   "datum": "2026-11-30",
+   "kalla": "Fagersta-Posten",
+   "rubrik": "Liv, 14, kvalade till SM i sin första tävling",
+   "lank": "https://www.fagersta-posten.se/sport/liv-14-kvalade-till-sm-i-sin-forsta-tavling/",
+   "datum": "2026-12-01",
    "hittad_via": [
     "mästerskap"
+   ],
+   "annan_sport": [
+    "marklyft",
+    "styrkelyft"
    ]
   },
   {
-   "kalla": "HurBra.se",
-   "rubrik": "Agent-ish på SVT – rollista, handling och alla avsnitt",
-   "lank": "https://hurbra.se/agent-ish/",
-   "datum": "2026-11-28",
+   "kalla": "TV4 Nyheterna",
+   "rubrik": "Kamga tar EM-brons i diskus: ”Jag är så stolt”",
+   "lank": "https://www.tv4.se/artikel/tt-260814-friemkamga1-4c419b95/kamga-tar-em-brons-i-diskus-jag-ar-sa-stolt",
+   "datum": "2026-11-29",
    "hittad_via": [
     "lyftare (bara namn)"
    ]
   },
   {
-   "kalla": "sport-liga.net",
-   "rubrik": "Women’s sprint race, ONLINE video broadcast of the Biathlon World Cup in Kontiolahti, Finland: where to watch",
-   "lank": "https://sport-liga.net/en/womens-sprint-race-online-video-broadcast-of-the-biathlon-world-cup-in-kontiolahti-finland-where-to-watch/",
-   "datum": "2026-11-29",
+   "kalla": "Kyrkans Tidning",
+   "rubrik": "Skut-utredningen är intressant och spännande",
+   "lank": "https://www.kyrkanstidning.se/debatt/skut-utredningen-aer-intressant-och-spaennande/450977",
+   "datum": "2026-11-30",
    "hittad_via": [
-    "utländsk"
+    "lyftare (bara namn)"
+   ]
+  },
+  {
+   "kalla": "Västerviks-Tidningen",
+   "rubrik": "Han tar över stafettpinnen från Hjalmarsson (M)",
+   "lank": "https://www.vt.se/nyheter/vastervik/artikel/jon-sjolander-nytt-oppositionsrad-i-vastervik/jo51z57l",
+   "datum": "2026-11-30",
+   "hittad_via": [
+    "lyftare (bara namn)"
    ]
   }
  ],
