@@ -1,12 +1,12 @@
 {
- "skapad": "2026-12-01T20:40+01:00",
+ "skapad": "2026-12-02T06:53+01:00",
  "sokningar": 116,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
    "kalla": "Falu-Kuriren",
    "rubrik": "Sporten direkt – senaste nytt om lokala sporten",
-   "lank": "https://www.falukuriren.se/sport/sporten-direkt-senaste-nytt-om-lokala-sporten/?ifr-dir-postId=71cb7fff-c46d-4d9d-afe3-f23290ab1db0",
+   "lank": "https://www.falukuriren.se/sport/sporten-direkt-senaste-nytt-om-lokala-sporten/?ifr-dir-postId=90ab04e4-4694-4924-aa00-afe54816323f",
    "datum": "2026-12-01",
    "hittad_via": [
     "mästerskap"
@@ -17,21 +17,6 @@
    "ingress": "Det senaste från den lokala sportens värld.",
    "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
    "liveflode": true
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Hårdrock i P4 Extramaterial",
-   "lank": "https://www.sverigesradio.se/avsnitt/hardrock-i-p4-extramaterial--9",
-   "datum": "2026-11-29",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [
-    "LJUD"
-   ],
-   "hint": "kunde inte läsa artikeln"
   },
   {
    "kalla": "Sveriges Radio",
@@ -49,6 +34,24 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Vallaboden: Lisa Erikssons skräll i Ruka och Maja Dahlqvists avsked från Trondheim",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/vallaboden-lisa-erikssons-skrall-i-ruka-och-maja-dahlqvists-avsked-fran-trondheim/",
+   "datum": "2026-12-02",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Kaoset – undvek krasch i sista sekund",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/kaoset-undvek-krasch-i-sista-sekund/",
+   "datum": "2026-12-01",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Sverige vinner i Skottland: ”Tufft”",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/sverige-vinner-i-skottland-tufft/",
+   "datum": "2026-12-01",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Piken mot Magdalena Andersson: ”Två torskar på en dag\"",
    "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/piken-mot-magdalena-andersson-tva-torskar-pa-en-dag/",
@@ -150,27 +153,22 @@
    "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/forvirringen-pa-halloween-tror-jag-var-bjorn/",
    "datum": "2026-11-30",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Engelmarks klädmiss inför guldfesten",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/engelmarks-kladmiss-pa-guldfesten/",
-   "datum": "2026-11-30",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Bajen dyker upp i Stockholm – möts av banderoll",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/bajen-dyker-upp-i-stockholm-mots-av-banderoll/",
-   "datum": "2026-11-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Här firar Sirius SM-guldet",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/har-firar-sirius-sm-guldet/",
-   "datum": "2026-11-29",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
+  {
+   "kalla": "Fagersta-Posten",
+   "rubrik": "Liv, 14, kvalade till SM i sin första tävling",
+   "lank": "https://www.fagersta-posten.se/sport/liv-14-kvalade-till-sm-i-sin-forsta-tavling/",
+   "datum": "2026-12-01",
+   "hittad_via": [
+    "mästerskap"
+   ],
+   "annan_sport": [
+    "marklyft",
+    "styrkelyft"
+   ]
+  },
   {
    "kalla": "TV4 Nyheterna",
    "rubrik": "Kamga tar EM-brons i diskus: ”Jag är så stolt”",
@@ -187,6 +185,15 @@
    "datum": "2026-12-01",
    "hittad_via": [
     "lyftare (bara namn)"
+   ]
+  },
+  {
+   "kalla": "Hallandsposten",
+   "rubrik": "Kusten 2 bröt tunga sviten – 3–3 mot Tvååker",
+   "lank": "https://www.hallandsposten.se/sport/kusten-2-brot-tunga-sviten-33-mot-tvaaker.c37505aa-c14c-5003-89d3-6e1c9546cd42",
+   "datum": "2026-12-02",
+   "hittad_via": [
+    "Hallandsposten: Bohman"
    ]
   },
   {
