@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-03T01:49+01:00",
+ "skapad": "2026-12-03T06:53+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -188,6 +188,15 @@
    "annan_sport": [
     "marklyft",
     "styrkelyft"
+   ]
+  },
+  {
+   "kalla": "TV4 Nyheterna",
+   "rubrik": "Efter VM-succén – så laddar Vanessa Kamga inför OS",
+   "lank": "https://www.tv4.se/klipp/va/61718c1831ff7bab27eb/efter-vm-succen-sa-laddar-vanessa-kamga-infor-os",
+   "datum": "2026-12-02",
+   "hittad_via": [
+    "lyftare (bara namn)"
    ]
   },
   {
