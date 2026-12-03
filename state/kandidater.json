@@ -1,12 +1,30 @@
 {
- "skapad": "2026-12-02T06:53+01:00",
- "sokningar": 116,
+ "skapad": "2026-12-03T01:49+01:00",
+ "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
+   "kalla": "Yle",
+   "rubrik": "Tyngdlyftarens lästips!",
+   "lank": "https://yle.fi/v/video/92-10109046",
+   "datum": "2026-12-02",
+   "hittad_via": [
+    "allmän"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [
+    "VIDEO"
+   ],
+   "ingress": "Fem starka bokrekommendationer av bokmalen och tyngdlyftaren Jannike Bäckström!",
+   "utdrag": "Tyngdlyftarens lästips! | Korta videor | Svenska Yle Svep till nästa video Skrolla till nästa video Okej",
+   "sportord_i_texten": 1,
+   "hint": "trolig"
+  },
+  {
    "kalla": "Falu-Kuriren",
    "rubrik": "Sporten direkt – senaste nytt om lokala sporten",
-   "lank": "https://www.falukuriren.se/sport/sporten-direkt-senaste-nytt-om-lokala-sporten/?ifr-dir-postId=90ab04e4-4694-4924-aa00-afe54816323f",
+   "lank": "https://www.falukuriren.se/sport/sporten-direkt-senaste-nytt-om-lokala-sporten/?ifr-dir-postId=ac43048d-3f3f-4049-b3be-222f9d6239e2",
    "datum": "2026-12-01",
    "hittad_via": [
     "mästerskap"
@@ -19,21 +37,66 @@
    "liveflode": true
   },
   {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Alftabadet kan öppna efter januari – framtiden är oviss",
-   "lank": "https://www.sverigesradio.se/artikel/alftabadet-kan-oppna-efter-januari-framtiden-ar-oviss",
-   "datum": "2026-11-29",
+   "kalla": "Ventspils",
+   "rubrik": "Ventspils weightlifters win awards at the Latvian Championship and set Latvian records — News",
+   "lank": "https://www.ventspils.lv/en/jaunumi/sports/ventspils-svarcelaji-latvijas-cempionata-izcina-godalgotas-vietas-un-sasniedz-latvijas-rekordus/",
+   "datum": "2026-11-30",
    "hittad_via": [
-    "Sveriges Radio: Söderman"
+    "utländsk"
    ],
-   "sprak": "",
-   "las": false,
+   "sprak": "ENGELSKA",
+   "las": true,
    "media": [],
-   "hint": "kunde inte läsa artikeln"
+   "ingress": "Rebeka Ibrahima demonstrated an excellent performance in the weight category up to 69 kg, winning 1st place in both the snatch and clean and jerk. In the snatch, the athlete lifted 100 kg, but",
+   "utdrag": "Ventspils weightlifters win awards at the Latvian Championship and set Latvian records — News — Ventspils Home Current events Sports Ventspils weightlifters win awards at the Latvian Championship and set…",
+   "sportord_i_texten": 14,
+   "hint": "trolig"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Årets bästa spelare ryktas bort: ”Drömmer om att spela i större ligor”",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/arets-basta-spelare-ryktas-bort-drommer-om-att-spela-i-storre-ligor/",
+   "datum": "2026-12-02",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "AIK-duon döms ut: ”Har ingenting där att göra”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/aik-duon-doms-ut-har-ingenting-dar-att-gora/",
+   "datum": "2026-12-02",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Så slutar Edvinsson-gate",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/sa-slutar-edvinsson-gate/",
+   "datum": "2026-12-02",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "De vinner Expressen Fotbolls stora pris",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/de-vinner-expressen-fotbolls-stora-pris/",
+   "datum": "2026-12-02",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Chockvändningen för Simon Edvinsson",
+   "lank": "https://www.expressen.se/tv/sport/hockey/chockvandningen-for-simon-edvinsson/",
+   "datum": "2026-12-02",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Här är årets snyggaste mål i elitettan 2026",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/har-ar-arets-snyggaste-mal-i-elitettan-2026/",
+   "datum": "2026-12-02",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Svarar efter virala videon: ”Gillar att provocera”",
+   "lank": "https://www.expressen.se/tv/sport/svarar-efter-virala-videon-gillar-att-provocera/",
+   "datum": "2026-12-02",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Vallaboden: Lisa Erikssons skräll i Ruka och Maja Dahlqvists avsked från Trondheim",
    "lank": "https://www.expressen.se/tv/sport/langdskidor/vallaboden-lisa-erikssons-skrall-i-ruka-och-maja-dahlqvists-avsked-fran-trondheim/",
@@ -111,48 +174,6 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/sa-nara-var-adam-boqvist-att-vanda-hem-till-brynas/",
    "datum": "2026-11-30",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Här går guldkaptenen loss på firandet",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/har-gar-guldkaptenen-loss-pa-firandet/",
-   "datum": "2026-11-30",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Kan bli den andra någonsin i SHL",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/kan-bli-den-andra-nagonsin-i-shl/",
-   "datum": "2026-11-30",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Mikael Håkanson klar för Djurgården",
-   "lank": "https://www.expressen.se/tv/sport/hockey/shl/mikael-hakansson-klar-for-djurgarden/",
-   "datum": "2026-11-30",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Rydströms utspel sågas: “Folk står och gråter”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/skankte-guldet-till-sirius-the-history-of-the-bajen/",
-   "datum": "2026-11-30",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Är Leksand hockeyns svar på Hammarby?",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/ar-leksand-hockeyns-svar-pa-hammarby/",
-   "datum": "2026-11-30",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hånade Rydström – kryper till korset: ”Ont i magen”",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/hanade-rydstrom-kryper-till-korset-ont-i-magen/",
-   "datum": "2026-11-30",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Förvirringen på Halloween: ”Tror jag var Björn?”",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/forvirringen-pa-halloween-tror-jag-var-bjorn/",
-   "datum": "2026-11-30",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
@@ -170,10 +191,10 @@
    ]
   },
   {
-   "kalla": "TV4 Nyheterna",
-   "rubrik": "Kamga tar EM-brons i diskus: ”Jag är så stolt”",
-   "lank": "https://www.tv4.se/artikel/tt-260814-friemkamga1-4c419b95/kamga-tar-em-brons-i-diskus-jag-ar-sa-stolt",
-   "datum": "2026-11-29",
+   "kalla": "Kyrkans Tidning",
+   "rubrik": "(+) Svenska kyrkan får officiell status i Grekland",
+   "lank": "https://www.kyrkanstidning.se/nyhet/svenska-kyrkan-far-officiell-status-i-grekland/451049",
+   "datum": "2026-12-02",
    "hittad_via": [
     "lyftare (bara namn)"
    ]
@@ -198,9 +219,9 @@
   },
   {
    "kalla": "sport-liga.net",
-   "rubrik": "Women’s sprint race, ONLINE video broadcast of the Biathlon World Cup in Kontiolahti, Finland: where to watch",
-   "lank": "https://sport-liga.net/en/womens-sprint-race-online-video-broadcast-of-the-biathlon-world-cup-in-kontiolahti-finland-where-to-watch/",
-   "datum": "2026-11-29",
+   "rubrik": "American Campbell Wright and Swedish Elvira Karin Öberg are the best at the 2026 World Cup stage in Kontiolahti, Finland!!!",
+   "lank": "https://sport-liga.net/en/american-campbell-wright-and-swedish-elvira-karin-oberg-are-the-best-at-the-2026-world-cup-stage-in-kontiolahti-finland/",
+   "datum": "2026-12-02",
    "hittad_via": [
     "utländsk"
    ]
