@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-04T04:26+01:00",
+ "skapad": "2026-12-04T06:52+01:00",
  "sokningar": 117,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -52,10 +52,35 @@
    "ingress": "Jennifer Andersson och Pelle Bjersbo har gift sig och blivit man och hustru! Men deras beslut att endast bjuda vänner har skapat starka reaktioner på sociala medier.",
    "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
    "liveflode": true
+  },
+  {
+   "kalla": "Kyrkans Tidning",
+   "rubrik": "Skut-utredningen är intressant och spännande",
+   "lank": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb0JrM3pyV0JIUVdvOUN1b1kwdE5YQVg5N3BxVWh2YlFQV0xjWkFMN3hRcFdfbXVxalRCbFFtOGpBT0podXNVS2VhdVFQc3hpS3ZHaE9jZjNJd25GM2xpQVZCcGl3dFRxelRRNWVLei1oaERsVW1EdHlnZ2JBdTUyaGM4X1VJOTQtREtXV2VhV0IyRnNi?oc=5",
+   "datum": "2026-12-01",
+   "hittad_via": [
+    "lyftare (bara namn)"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Jonathan Dahlén blickar tillbaka i Hockeypuls: ”Skäms för hur man var”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/jonathan-dahlen-blickar-tillbaka-i-hockeypuls-skams-for-hur-man-var/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Pontus Jansson blindrankar hemvändare: ”Arvet han lämnade”",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/pontus-jansson-blindrankar-hemvandare-arvet-han-lamnade/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Höjdpunkter Varberg – Örgryte: 1-1",
    "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/highlights/hojdpunkter-varberg-orgryte-1-1/",
@@ -161,18 +186,6 @@
   {
    "rubrik": "Mikael Håkanson första ord i Dif",
    "lank": "https://www.expressen.se/tv/sport/hockey/shl/mikael-hakanson-forsta-ord-i-dif/",
-   "datum": "2026-12-01",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Andreas Almgren tilldelas Bragdguldet: ”Händerna började darra”",
-   "lank": "https://www.expressen.se/tv/sport/friidrott/andreas-almgren-tilldelas-bragdguldet-handerna-borjade-darra/",
-   "datum": "2026-12-01",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "MFF blottas i 70-sidig avskedsbomb: ”Väldigt fat and happy”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/mff-blottas-i-70-sidig-avskedsbomb-valdigt-fat-and-happy/",
    "datum": "2026-12-01",
    "nämner_tyngdlyftning": false
   }
