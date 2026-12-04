@@ -1,12 +1,12 @@
 {
- "skapad": "2026-12-03T06:53+01:00",
- "sokningar": 118,
+ "skapad": "2026-12-04T04:26+01:00",
+ "sokningar": 117,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
    "kalla": "Yle",
    "rubrik": "Tyngdlyftarens lästips!",
-   "lank": "https://yle.fi/v/video/92-10109046",
+   "lank": "https://svenska.yle.fi/v/video/92-10109046",
    "datum": "2026-12-02",
    "hittad_via": [
     "allmän"
@@ -24,7 +24,7 @@
   {
    "kalla": "Falu-Kuriren",
    "rubrik": "Sporten direkt – senaste nytt om lokala sporten",
-   "lank": "https://www.falukuriren.se/sport/sporten-direkt-senaste-nytt-om-lokala-sporten/?ifr-dir-postId=ac43048d-3f3f-4049-b3be-222f9d6239e2",
+   "lank": "https://www.falukuriren.se/sport/sporten-direkt-senaste-nytt-om-lokala-sporten/?ifr-dir-postId=8e652b18-f72e-44f3-9632-c9e16af09036",
    "datum": "2026-12-01",
    "hittad_via": [
     "mästerskap"
@@ -37,24 +37,61 @@
    "liveflode": true
   },
   {
-   "kalla": "Ventspils",
-   "rubrik": "Ventspils weightlifters win awards at the Latvian Championship and set Latvian records — News",
-   "lank": "https://www.ventspils.lv/en/jaunumi/sports/ventspils-svarcelaji-latvijas-cempionata-izcina-godalgotas-vietas-un-sasniedz-latvijas-rekordus/",
-   "datum": "2026-11-30",
+   "kalla": "Hänt",
+   "rubrik": "Influencerns bröllop väcker reaktioner – bjöd ej släkten • Svaret efter kritiken",
+   "lank": "https://www.hant.se/direkt/influencerns-brollop-vacker-reaktioner-bjod-ej-slakten-svaret-efter-kritiken/12102336",
+   "datum": "2026-12-01",
    "hittad_via": [
-    "utländsk"
+    "lyftare (bara namn)"
    ],
-   "sprak": "ENGELSKA",
+   "sprak": "",
    "las": true,
-   "media": [],
-   "ingress": "Rebeka Ibrahima demonstrated an excellent performance in the weight category up to 69 kg, winning 1st place in both the snatch and clean and jerk. In the snatch, the athlete lifted 100 kg, but",
-   "utdrag": "Ventspils weightlifters win awards at the Latvian Championship and set Latvian records — News — Ventspils Home Current events Sports Ventspils weightlifters win awards at the Latvian Championship and set…",
-   "sportord_i_texten": 14,
-   "hint": "trolig"
+   "media": [
+    "VIDEO"
+   ],
+   "ingress": "Jennifer Andersson och Pelle Bjersbo har gift sig och blivit man och hustru! Men deras beslut att endast bjuda vänner har skapat starka reaktioner på sociala medier.",
+   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
+   "liveflode": true
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Höjdpunkter Varberg – Örgryte: 1-1",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/highlights/hojdpunkter-varberg-orgryte-1-1/",
+   "datum": "2026-12-03",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Legendaren säljer sin kroppsdel efter 27 år",
+   "lank": "https://www.expressen.se/tv/sport/legendaren-saljer-sin-kroppsdel-efter-27-ar/",
+   "datum": "2026-12-03",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Här överraskas Theo, 7, av idolen",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/har-overraskas-theo-7-av-idolen/",
+   "datum": "2026-12-03",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Henrik Rydström gästar – förklarar kritiserade orden",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/henrik-rydstrom-gastar-forklarar-kritiserade-orden/",
+   "datum": "2026-12-03",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Efter nidramsan – Rydström svarar Bjerkebo",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/efter-nidramsan-rydstrom-svarar-bjerkebo/",
+   "datum": "2026-12-03",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "”Plötsligt kommer en varg som ser ut som en giraff”",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/plotsligt-kommer-en-varg-som-ser-ut-som-en-giraff/",
+   "datum": "2026-12-03",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Årets bästa spelare ryktas bort: ”Drömmer om att spela i större ligor”",
    "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/arets-basta-spelare-ryktas-bort-drommer-om-att-spela-i-storre-ligor/",
@@ -138,58 +175,9 @@
    "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/mff-blottas-i-70-sidig-avskedsbomb-valdigt-fat-and-happy/",
    "datum": "2026-12-01",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Ny öllag i Skottland – VM-playoffet blir andra matchen med öl på arenan",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/ny-ollag-i-skottland-vm-playoffet-blir-andra-matchen-med-ol-pa-arenan/",
-   "datum": "2026-12-01",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Castegren hyllar frun: ”Vet inte om jag hade kunnat göra det”",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/castegren-hyllar-frun-vet-inte-om-jag-hade-kunnat-gora-det/",
-   "datum": "2026-12-01",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Gunilla, 83, har varit på alla Sirius matcher i år",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/gunilla-83-har-varit-pa-alla-sirius-matcher-i-ar/",
-   "datum": "2026-12-01",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Expressen åker startbil med Hanna Friberg",
-   "lank": "https://www.expressen.se/tv/sport/trav/expressen-aker-startbil-med-hanna-friberg/",
-   "datum": "2026-12-01",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Nildén avslöjar  – tappade bucklan ",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/nilden-avslojar-tappade-bucklan-/",
-   "datum": "2026-11-30",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Så nära var Adam Boqvist att vända hem till Brynäs",
-   "lank": "https://www.expressen.se/tv/sport/hockey/sa-nara-var-adam-boqvist-att-vanda-hem-till-brynas/",
-   "datum": "2026-11-30",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
-  {
-   "kalla": "Fagersta-Posten",
-   "rubrik": "Liv, 14, kvalade till SM i sin första tävling",
-   "lank": "https://www.fagersta-posten.se/sport/liv-14-kvalade-till-sm-i-sin-forsta-tavling/",
-   "datum": "2026-12-01",
-   "hittad_via": [
-    "mästerskap"
-   ],
-   "annan_sport": [
-    "marklyft",
-    "styrkelyft"
-   ]
-  },
   {
    "kalla": "TV4 Nyheterna",
    "rubrik": "Efter VM-succén – så laddar Vanessa Kamga inför OS",
@@ -200,19 +188,19 @@
    ]
   },
   {
-   "kalla": "Kyrkans Tidning",
-   "rubrik": "(+) Svenska kyrkan får officiell status i Grekland",
-   "lank": "https://www.kyrkanstidning.se/nyhet/svenska-kyrkan-far-officiell-status-i-grekland/451049",
-   "datum": "2026-12-02",
+   "kalla": "SVT Nyheter",
+   "rubrik": "Gamla konflikter och ultimatum – nya uppgifter om maktspelet i regionen",
+   "lank": "https://www.svt.se/nyheter/lokalt/vasternorrland/gamla-konflikter-och-ultimatum-nya-uppgifter-om-maktspelet-i-regionen",
+   "datum": "2026-12-03",
    "hittad_via": [
     "lyftare (bara namn)"
    ]
   },
   {
    "kalla": "Kyrkans Tidning",
-   "rubrik": "Skut-utredningen är intressant och spännande",
-   "lank": "https://www.kyrkanstidning.se/debatt/skut-utredningen-aer-intressant-och-spaennande/450977",
-   "datum": "2026-12-01",
+   "rubrik": "(+) Svenska kyrkan får officiell status i Grekland",
+   "lank": "https://www.kyrkanstidning.se/nyhet/svenska-kyrkan-far-officiell-status-i-grekland/451049",
+   "datum": "2026-12-02",
    "hittad_via": [
     "lyftare (bara namn)"
    ]
