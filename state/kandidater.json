@@ -1,45 +1,79 @@
 {
- "skapad": "2026-12-05T06:51+01:00",
- "sokningar": 118,
+ "skapad": "2026-12-05T12:00+01:00",
+ "sokningar": 117,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
-   "kalla": "Hallandsposten",
-   "rubrik": "Staffan Karlsson Tygväskor är inget för den som är formad som en rugbyboll",
-   "lank": "https://www.hallandsposten.se/familj/kronikor-kaserier/tygvaskor-ar-inget-for-den-som-ar-formad-som-en-rugbyboll.a50007d5-5da2-55d0-a81f-f9c1a6132699",
-   "datum": "2026-12-04",
+   "kalla": "Sveriges Radio",
+   "rubrik": "Liv, 14, kvalat till svenska mästerskapen i styrkelyft",
+   "lank": "https://www.sverigesradio.se/artikel/liv-14-kvalat-till-svenska-masterskapen-i-styrkelyft",
+   "datum": "2026-12-05",
    "hittad_via": [
-    "Halland"
+    "mästerskap",
+    "Sveriges Radio"
    ],
    "sprak": "",
-   "las": true,
+   "las": false,
    "media": [],
-   "ingress": "Staffan Karlsson fick inte köpa t-shirt på Halmstads första gym.",
-   "utdrag": "…reklam för oss. Han stod där med sina överarmar och såg fullständigt allvarlig ut. Jag försökte argumentera. Det var en t-shirt jag ville köpa. Inte bli antagen till landslaget i tyngdlyftning. Till slut fick jag vända på klacken. Nedrigt, men fullt förståeligt. Så nu står man här. Fortfarande rugbybollsformad. Med en tygväska som inte vill veta av min axel. Och plötsli…",
-   "sportord_i_texten": 1,
-   "hint": "osäker – nämner tyngdlyftning lite"
+   "annan_sport": [
+    "styrkelyft"
+   ],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Västerbottens-Kuriren",
+   "rubrik": "Frisörernas knep: Så skapar du wow-effekt i ditt gråa hår – nya trenden grey blending",
+   "lank": "https://www.vk.se/2026-12-05/frisorernas-knep-sa-skapar-du-wow-effekt-i-ditt-graa-har-nya-trenden-grey-blending-4ef6a",
+   "datum": "2026-12-05",
+   "hittad_via": [
+    "lyftare (bara namn)"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Dagens Nyheter",
+   "rubrik": "”Gardell-laget” ny kraft i svensk elitidrott: ”Vi har varit sena med det här”",
+   "lank": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZDZmSkpLZUsyYVlOYnMyMGtaeEI1V1ROS2NaR0tUT1BKQVdfa0JaYXpnWWJkNk82YnhVQW91RjVmM2xPWGI2OVVVenk1ZnJjaEVBdkszZWt0cjFJZUlEWVEzZDI1VERNaE81U09ubmdZdEFneVFoM0RPQjJlXzdJNXduazFmWGhIbU9sQlk1eU9DaGUtUGRKOFdDWUg5dw?oc=5",
+   "datum": "2026-12-04",
+   "hittad_via": [
+    "lyftare (bara namn)"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
   },
   {
    "kalla": "Yle",
    "rubrik": "Tyngdlyftarens lästips!",
-   "lank": "https://svenska.yle.fi/v/video/92-10109046",
+   "lank": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NQUw3ZWFwbEVPMG9BYXBQZ2Nkem5jZXhvLXl0aVNKeHJEYm53VXVOeS1yX2k2TFhNaTdLdDhlYjN4UkZhYUlhRkF2eXBZZFhqdjdXQg?oc=5",
    "datum": "2026-12-02",
    "hittad_via": [
     "allmän"
    ],
    "sprak": "",
-   "las": true,
-   "media": [
-    "VIDEO"
-   ],
-   "ingress": "Fem starka bokrekommendationer av bokmalen och tyngdlyftaren Jannike Bäckström!",
-   "utdrag": "Tyngdlyftarens lästips! | Korta videor | Svenska Yle Svep till nästa video Skrolla till nästa video Okej",
-   "sportord_i_texten": 1,
+   "las": false,
+   "media": [],
    "hint": "trolig"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Expressen Fotbolls tips inför Stryktipset 5 december",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/expressen-fotbolls-tips-infor-stryktipset-5-december/",
+   "datum": "2026-12-05",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Heinos hockey: SHL-tränarna pratar ut – sparkas dem för lätt?",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/heinos-hockey-shl-tranarna-pratar-ut-sparkas-dem-for-latt/",
+   "datum": "2026-12-05",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Hockeypuls: Reagerar på JVM-truppen",
    "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hockeypuls-reagerar-pa-jvm-truppen/",
@@ -147,46 +181,16 @@
    "lank": "https://www.expressen.se/tv/sport/handboll/brollopstider-i-landslaget-tycker-till-om-regler/",
    "datum": "2026-12-04",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Jonathan Dahlén blickar tillbaka i Hockeypuls: ”Skäms för hur man var”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/jonathan-dahlen-blickar-tillbaka-i-hockeypuls-skams-for-hur-man-var/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Pontus Jansson blindrankar hemvändare: ”Arvet han lämnade”",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/pontus-jansson-blindrankar-hemvandare-arvet-han-lamnade/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
   {
-   "kalla": "Dagens Nyheter",
-   "rubrik": "”Gardell-laget” ny kraft i svensk elitidrott: ”Vi har varit sena med det här”",
-   "lank": "https://www.dn.se/sport/gardell-laget-ny-kraft-i-svensk-elitidrott-vi-har-varit-sena-med-det-har/",
+   "kalla": "Hallandsposten",
+   "rubrik": "Staffan Karlsson Tygväskor är inget för den som är formad som en rugbyboll",
+   "lank": "https://www.hallandsposten.se/familj/kronikor-kaserier/tygvaskor-ar-inget-for-den-som-ar-formad-som-en-rugbyboll.a50007d5-5da2-55d0-a81f-f9c1a6132699",
    "datum": "2026-12-04",
    "hittad_via": [
-    "lyftare (bara namn)"
-   ]
-  },
-  {
-   "kalla": "SVT Nyheter",
-   "rubrik": "Gamla konflikter och ultimatum – nya uppgifter om maktspelet i regionen",
-   "lank": "https://www.svt.se/nyheter/lokalt/vasternorrland/gamla-konflikter-och-ultimatum-nya-uppgifter-om-maktspelet-i-regionen",
-   "datum": "2026-12-03",
-   "hittad_via": [
-    "lyftare (bara namn)"
-   ]
-  },
-  {
-   "kalla": "sport-liga.net",
-   "rubrik": "American Campbell Wright and Swedish Elvira Karin Öberg are the best at the 2026 World Cup stage in Kontiolahti, Finland!!!",
-   "lank": "https://sport-liga.net/en/american-campbell-wright-and-swedish-elvira-karin-oberg-are-the-best-at-the-2026-world-cup-stage-in-kontiolahti-finland/",
-   "datum": "2026-12-02",
-   "hittad_via": [
-    "utländsk"
+    "Halland"
    ]
   }
  ],
