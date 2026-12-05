@@ -1,8 +1,24 @@
 {
- "skapad": "2026-12-04T06:52+01:00",
- "sokningar": 117,
+ "skapad": "2026-12-05T06:51+01:00",
+ "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Hallandsposten",
+   "rubrik": "Staffan Karlsson Tygväskor är inget för den som är formad som en rugbyboll",
+   "lank": "https://www.hallandsposten.se/familj/kronikor-kaserier/tygvaskor-ar-inget-for-den-som-ar-formad-som-en-rugbyboll.a50007d5-5da2-55d0-a81f-f9c1a6132699",
+   "datum": "2026-12-04",
+   "hittad_via": [
+    "Halland"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [],
+   "ingress": "Staffan Karlsson fick inte köpa t-shirt på Halmstads första gym.",
+   "utdrag": "…reklam för oss. Han stod där med sina överarmar och såg fullständigt allvarlig ut. Jag försökte argumentera. Det var en t-shirt jag ville köpa. Inte bli antagen till landslaget i tyngdlyftning. Till slut fick jag vända på klacken. Nedrigt, men fullt förståeligt. Så nu står man här. Fortfarande rugbybollsformad. Med en tygväska som inte vill veta av min axel. Och plötsli…",
+   "sportord_i_texten": 1,
+   "hint": "osäker – nämner tyngdlyftning lite"
+  },
   {
    "kalla": "Yle",
    "rubrik": "Tyngdlyftarens lästips!",
@@ -20,55 +36,118 @@
    "utdrag": "Tyngdlyftarens lästips! | Korta videor | Svenska Yle Svep till nästa video Skrolla till nästa video Okej",
    "sportord_i_texten": 1,
    "hint": "trolig"
-  },
-  {
-   "kalla": "Falu-Kuriren",
-   "rubrik": "Sporten direkt – senaste nytt om lokala sporten",
-   "lank": "https://www.falukuriren.se/sport/sporten-direkt-senaste-nytt-om-lokala-sporten/?ifr-dir-postId=8e652b18-f72e-44f3-9632-c9e16af09036",
-   "datum": "2026-12-01",
-   "hittad_via": [
-    "mästerskap"
-   ],
-   "sprak": "",
-   "las": true,
-   "media": [],
-   "ingress": "Det senaste från den lokala sportens värld.",
-   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
-   "liveflode": true
-  },
-  {
-   "kalla": "Hänt",
-   "rubrik": "Influencerns bröllop väcker reaktioner – bjöd ej släkten • Svaret efter kritiken",
-   "lank": "https://www.hant.se/direkt/influencerns-brollop-vacker-reaktioner-bjod-ej-slakten-svaret-efter-kritiken/12102336",
-   "datum": "2026-12-01",
-   "hittad_via": [
-    "lyftare (bara namn)"
-   ],
-   "sprak": "",
-   "las": true,
-   "media": [
-    "VIDEO"
-   ],
-   "ingress": "Jennifer Andersson och Pelle Bjersbo har gift sig och blivit man och hustru! Men deras beslut att endast bjuda vänner har skapat starka reaktioner på sociala medier.",
-   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
-   "liveflode": true
-  },
-  {
-   "kalla": "Kyrkans Tidning",
-   "rubrik": "Skut-utredningen är intressant och spännande",
-   "lank": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb0JrM3pyV0JIUVdvOUN1b1kwdE5YQVg5N3BxVWh2YlFQV0xjWkFMN3hRcFdfbXVxalRCbFFtOGpBT0podXNVS2VhdVFQc3hpS3ZHaE9jZjNJd25GM2xpQVZCcGl3dFRxelRRNWVLei1oaERsVW1EdHlnZ2JBdTUyaGM4X1VJOTQtREtXV2VhV0IyRnNi?oc=5",
-   "datum": "2026-12-01",
-   "hittad_via": [
-    "lyftare (bara namn)"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Hockeypuls: Reagerar på JVM-truppen",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hockeypuls-reagerar-pa-jvm-truppen/",
+   "datum": "2026-12-05",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Dahlén blickar tillbaka: ”Skäms för hur man var”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/dahlen-blickar-tillbaka-skams-for-hur-man-var/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Förvirringen:”Nej, gud vad säger jag?”",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/forvirringennej-gud-vad-sager-jag/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Landslagsdebuterade när lagkamraterna var tre år: ”Känner mig ung”",
+   "lank": "https://www.expressen.se/tv/sport/handboll/landslagsdebuterade-nar-lagkamraterna-var-tre-ar-kanner-mig-ung/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Poromaas hot mot Halfvarsson: “Du åker på en smäll”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/skidsnack-poromaas-hot-mot-calle-halfvarsson-du-aker-pa-en-small/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Märkliga liknelsen: ”Dum och dummare”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/markliga-liknelsen-dum-och-dummare/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Låga kravet på Sverige inför returen",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/laga-kravet-pa-sverige-infor-returen/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Hävelid: Därför petades Nordmark",
+   "lank": "https://www.expressen.se/tv/sport/hockey/havelid-darfor-petades-nordmark/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Edvin Anger efter fiaskot: ”Mardröm”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/edvin-anger-efter-fiaskot-mardrom/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Samtalet med Northug efter målgången: ”Gav honom tips”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/samtalet-med-northug-efter-malgangen-gav-honom-tips/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Frida Karlsson tog ut segern i förskott: ”Pinsamt”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/frida-karlsson-tog-ut-segern-i-forskott-pinsamt-1/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Frida Karlsson tog ut segern i förskott: ”Pinsamt”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/frida-karlsson-tog-ut-segern-i-forskott-pinsamt/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Ett okänt fall kan ha kostat Ebba Andersson segern: ”Fan”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/ett-okant-fall-kan-ha-kostat-ebba-andersson-segern-fan/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Rydström svarar efter nidramsan: ”Behöver sätta ner foten”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/rydstrom-svarar-efter-nidramsan-behover-satta-ner-foten/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Ilar avslöjar: spydde under loppet",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/ilar-avslojar-spydde-under-loppet/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Det avgör Besaras framtid i Hammarby",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/det-avgor-besaras-framtid-i-hammarby/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Besviken på Expressens reporter: ”Driver du med mig?”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/besviken-pa-expressens-reporter-driver-du-med-mig/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Bröllopstider i landslaget – tycker till om regler",
+   "lank": "https://www.expressen.se/tv/sport/handboll/brollopstider-i-landslaget-tycker-till-om-regler/",
+   "datum": "2026-12-04",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Jonathan Dahlén blickar tillbaka i Hockeypuls: ”Skäms för hur man var”",
    "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/jonathan-dahlen-blickar-tillbaka-i-hockeypuls-skams-for-hur-man-var/",
@@ -80,122 +159,14 @@
    "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/pontus-jansson-blindrankar-hemvandare-arvet-han-lamnade/",
    "datum": "2026-12-04",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Höjdpunkter Varberg – Örgryte: 1-1",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/highlights/hojdpunkter-varberg-orgryte-1-1/",
-   "datum": "2026-12-03",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Legendaren säljer sin kroppsdel efter 27 år",
-   "lank": "https://www.expressen.se/tv/sport/legendaren-saljer-sin-kroppsdel-efter-27-ar/",
-   "datum": "2026-12-03",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Här överraskas Theo, 7, av idolen",
-   "lank": "https://www.expressen.se/tv/sport/hockey/shl/har-overraskas-theo-7-av-idolen/",
-   "datum": "2026-12-03",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Henrik Rydström gästar – förklarar kritiserade orden",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/henrik-rydstrom-gastar-forklarar-kritiserade-orden/",
-   "datum": "2026-12-03",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Efter nidramsan – Rydström svarar Bjerkebo",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/efter-nidramsan-rydstrom-svarar-bjerkebo/",
-   "datum": "2026-12-03",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "”Plötsligt kommer en varg som ser ut som en giraff”",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/plotsligt-kommer-en-varg-som-ser-ut-som-en-giraff/",
-   "datum": "2026-12-03",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Årets bästa spelare ryktas bort: ”Drömmer om att spela i större ligor”",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/arets-basta-spelare-ryktas-bort-drommer-om-att-spela-i-storre-ligor/",
-   "datum": "2026-12-02",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "AIK-duon döms ut: ”Har ingenting där att göra”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/aik-duon-doms-ut-har-ingenting-dar-att-gora/",
-   "datum": "2026-12-02",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Så slutar Edvinsson-gate",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/sa-slutar-edvinsson-gate/",
-   "datum": "2026-12-02",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "De vinner Expressen Fotbolls stora pris",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/de-vinner-expressen-fotbolls-stora-pris/",
-   "datum": "2026-12-02",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Chockvändningen för Simon Edvinsson",
-   "lank": "https://www.expressen.se/tv/sport/hockey/chockvandningen-for-simon-edvinsson/",
-   "datum": "2026-12-02",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Här är årets snyggaste mål i elitettan 2026",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/har-ar-arets-snyggaste-mal-i-elitettan-2026/",
-   "datum": "2026-12-02",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Svarar efter virala videon: ”Gillar att provocera”",
-   "lank": "https://www.expressen.se/tv/sport/svarar-efter-virala-videon-gillar-att-provocera/",
-   "datum": "2026-12-02",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Vallaboden: Lisa Erikssons skräll i Ruka och Maja Dahlqvists avsked från Trondheim",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/vallaboden-lisa-erikssons-skrall-i-ruka-och-maja-dahlqvists-avsked-fran-trondheim/",
-   "datum": "2026-12-02",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Kaoset – undvek krasch i sista sekund",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/kaoset-undvek-krasch-i-sista-sekund/",
-   "datum": "2026-12-01",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Sverige vinner i Skottland: ”Tufft”",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/sverige-vinner-i-skottland-tufft/",
-   "datum": "2026-12-01",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Piken mot Magdalena Andersson: ”Två torskar på en dag\"",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/piken-mot-magdalena-andersson-tva-torskar-pa-en-dag/",
-   "datum": "2026-12-01",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Mikael Håkanson första ord i Dif",
-   "lank": "https://www.expressen.se/tv/sport/hockey/shl/mikael-hakanson-forsta-ord-i-dif/",
-   "datum": "2026-12-01",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
   {
-   "kalla": "TV4 Nyheterna",
-   "rubrik": "Efter VM-succén – så laddar Vanessa Kamga inför OS",
-   "lank": "https://www.tv4.se/klipp/va/61718c1831ff7bab27eb/efter-vm-succen-sa-laddar-vanessa-kamga-infor-os",
-   "datum": "2026-12-02",
+   "kalla": "Dagens Nyheter",
+   "rubrik": "”Gardell-laget” ny kraft i svensk elitidrott: ”Vi har varit sena med det här”",
+   "lank": "https://www.dn.se/sport/gardell-laget-ny-kraft-i-svensk-elitidrott-vi-har-varit-sena-med-det-har/",
+   "datum": "2026-12-04",
    "hittad_via": [
     "lyftare (bara namn)"
    ]
@@ -207,24 +178,6 @@
    "datum": "2026-12-03",
    "hittad_via": [
     "lyftare (bara namn)"
-   ]
-  },
-  {
-   "kalla": "Kyrkans Tidning",
-   "rubrik": "(+) Svenska kyrkan får officiell status i Grekland",
-   "lank": "https://www.kyrkanstidning.se/nyhet/svenska-kyrkan-far-officiell-status-i-grekland/451049",
-   "datum": "2026-12-02",
-   "hittad_via": [
-    "lyftare (bara namn)"
-   ]
-  },
-  {
-   "kalla": "Hallandsposten",
-   "rubrik": "Kusten 2 bröt tunga sviten – 3–3 mot Tvååker",
-   "lank": "https://www.hallandsposten.se/sport/kusten-2-brot-tunga-sviten-33-mot-tvaaker.c37505aa-c14c-5003-89d3-6e1c9546cd42",
-   "datum": "2026-12-02",
-   "hittad_via": [
-    "Hallandsposten: Bohman"
    ]
   },
   {
