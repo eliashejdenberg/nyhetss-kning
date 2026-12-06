@@ -1,8 +1,36 @@
 {
- "skapad": "2026-12-06T06:52+01:00",
+ "skapad": "2026-12-06T11:40+01:00",
  "sokningar": 116,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Gym i Lund nekade transkvinna – krävs på 45 000 kronor",
+   "lank": "https://www.sverigesradio.se/artikel/gym-i-lund-nekade-transkvinna-kravs-pa-45-000-kronor",
+   "datum": "2026-12-06",
+   "hittad_via": [
+    "Sveriges Radio"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Hårdrock i P4 Extramaterial",
+   "lank": "https://www.sverigesradio.se/avsnitt/hardrock-i-p4-extramaterial--10",
+   "datum": "2026-12-06",
+   "hittad_via": [
+    "Sveriges Radio: Ahlm"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [
+    "LJUD"
+   ],
+   "hint": "kunde inte läsa artikeln"
+  },
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Liv, 14, kvalat till svenska mästerskapen i styrkelyft",
@@ -35,36 +63,8 @@
   },
   {
    "kalla": "Sveriges Radio",
-   "rubrik": "Gym i Lund nekade transkvinna – krävs på 45 000 kronor",
-   "lank": "https://www.sverigesradio.se/artikel/gym-i-lund-nekade-transkvinna-kravs-pa-45-000-kronor",
-   "datum": "2026-12-05",
-   "hittad_via": [
-    "Sveriges Radio"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
    "rubrik": "Hårdrock i P4 Gör plats för hårdrockens starkaste sångare",
    "lank": "https://www.sverigesradio.se/avsnitt/hardrock-i-p4-gor-plats-for-hardrockens-starkaste-sangare",
-   "datum": "2026-12-05",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [
-    "LJUD"
-   ],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Hårdrock i P4 Extramaterial",
-   "lank": "https://www.sverigesradio.se/avsnitt/hardrock-i-p4-extramaterial--10",
    "datum": "2026-12-05",
    "hittad_via": [
     "Sveriges Radio: Ahlm"
@@ -92,6 +92,18 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Julen (eller Expressen) kom tidigt till Jonathan Dahlén i Schweiz",
+   "lank": "https://www.expressen.se/tv/sport/hockey/julen-eller-expressen-kom-tidigt-till-jonathan-dahlen-i-schweiz/",
+   "datum": "2026-12-06",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Hyllar Milan Sundström: ”Har inte ord nog”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hyllar-milan-sundstrom-har-inte-ord-nog/",
+   "datum": "2026-12-06",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "VM-platsen säkrad: ”De yngre får steppa upp”",
    "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/vm-platsen-sakrad-de-yngre-far-steppa-upp/",
@@ -199,21 +211,18 @@
    "lank": "https://www.expressen.se/tv/sport/langdskidor/samtalet-med-northug-efter-malgangen-gav-honom-tips/",
    "datum": "2026-12-04",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Frida Karlsson tog ut segern i förskott: ”Pinsamt”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/frida-karlsson-tog-ut-segern-i-forskott-pinsamt-1/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Frida Karlsson tog ut segern i förskott: ”Pinsamt”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/frida-karlsson-tog-ut-segern-i-forskott-pinsamt/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
+  {
+   "kalla": "Ystads Allehanda",
+   "rubrik": "Diskuskastaren Ricky Bruch: ”Skulle vara bäst i allting”",
+   "lank": "https://www.ystadsallehanda.se/familj/diskus-ikonen-ricky-bruch-skulle-vara-bast-i-allting/",
+   "datum": "2026-12-05",
+   "hittad_via": [
+    "allmän"
+   ]
+  },
   {
    "kalla": "Dagens Nyheter",
    "rubrik": "”Gardell-laget” ny kraft i svensk elitidrott: ”Vi har varit sena med det här”",
