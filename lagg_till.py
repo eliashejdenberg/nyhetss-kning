@@ -43,8 +43,39 @@ def fran_mejl(text):
     return {k: (v or "").strip() for k, v in m.groupdict().items()} if m else {}
 
 
+def instagram(url):
+    """Konto, bildtext och datum från Instagrams öppna inbäddningssida (kräver ingen inloggning)."""
+    m = re.search(r"instagram\.com/(?:[^/]+/)?(p|reel|tv)/([A-Za-z0-9_-]+)", url)
+    if not m:
+        return {}
+    try:
+        sida, _ = hamta(f"https://www.instagram.com/{m.group(1)}/{m.group(2)}/embed/captioned/")
+    except Exception as e:  # noqa: BLE001
+        print("instagram:", e)
+        return {}
+    konto = (re.search(r'class="(?:CaptionUsername|UsernameText)"[^>]*>([^<]+)<', sida) or [None, ""])[1].strip()
+    cap = re.search(r'class="Caption"[^>]*>(.*?)<div class="CaptionComments"', sida, re.S)
+    text = ""
+    if cap:
+        text = re.sub(r'<a[^>]*class="CaptionUsername"[^>]*>.*?</a>', "", cap.group(1), flags=re.S)
+        text = html.unescape(re.sub(r"<br\s*/?>", " ", text))
+        text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text)).strip()
+    datum = (re.search(r'datetime="(\d{4}-\d\d-\d\d)', sida) or re.search(r'"taken_at(?:_timestamp)?":(\d{10})', sida) or [None, ""])[1]
+    if datum.isdigit():
+        datum = date.fromtimestamp(int(datum)).isoformat()
+    video = "VIDEO" if (m.group(1) in ("reel", "tv") or re.search(r'is_video\\?":true|<video', sida)) else ""
+    print("instagram:", konto, "|", datum, "|", text[:200])
+    return {"konto": konto, "text": text, "datum": datum, "video": video}
+
+
 def undersok(url, mejl=""):
     info = fran_mejl(mejl)
+    ig = instagram(url) if "instagram.com" in url else {}
+    if ig:
+        rubrik = info.get("rubrik") or (ig["text"][:110].rsplit(" ", 1)[0] + "…" if len(ig["text"]) > 110 else ig["text"]) or "Inlägg på Instagram"
+        return {"lank": url, "kalla": info.get("kalla") or (f"Instagram – {ig['konto']}" if ig["konto"] else "Instagram"),
+                "rubrik": rubrik, "datum": info.get("datum") or ig["datum"] or date.today().isoformat(),
+                "ingress": ig["text"][:300] if len(ig["text"]) > 110 else "", "media": [ig["video"]] if ig["video"] else [], "sprak": ""}
     ut = {"lank": url, "kalla": info.get("kalla", ""), "rubrik": info.get("rubrik", ""), "datum": info.get("datum", ""),
           "ingress": "", "media": [], "sprak": ""}
     try:
