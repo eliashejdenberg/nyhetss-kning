@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-05T12:00+01:00",
- "sokningar": 117,
+ "skapad": "2026-12-06T06:52+01:00",
+ "sokningar": 116,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
@@ -34,12 +34,12 @@
    "hint": "kunde inte läsa artikeln"
   },
   {
-   "kalla": "Dagens Nyheter",
-   "rubrik": "”Gardell-laget” ny kraft i svensk elitidrott: ”Vi har varit sena med det här”",
-   "lank": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZDZmSkpLZUsyYVlOYnMyMGtaeEI1V1ROS2NaR0tUT1BKQVdfa0JaYXpnWWJkNk82YnhVQW91RjVmM2xPWGI2OVVVenk1ZnJjaEVBdkszZWt0cjFJZUlEWVEzZDI1VERNaE81U09ubmdZdEFneVFoM0RPQjJlXzdJNXduazFmWGhIbU9sQlk1eU9DaGUtUGRKOFdDWUg5dw?oc=5",
-   "datum": "2026-12-04",
+   "kalla": "Sveriges Radio",
+   "rubrik": "Gym i Lund nekade transkvinna – krävs på 45 000 kronor",
+   "lank": "https://www.sverigesradio.se/artikel/gym-i-lund-nekade-transkvinna-kravs-pa-45-000-kronor",
+   "datum": "2026-12-05",
    "hittad_via": [
-    "lyftare (bara namn)"
+    "Sveriges Radio"
    ],
    "sprak": "",
    "las": false,
@@ -47,21 +47,87 @@
    "hint": "kunde inte läsa artikeln"
   },
   {
-   "kalla": "Yle",
-   "rubrik": "Tyngdlyftarens lästips!",
-   "lank": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NQUw3ZWFwbEVPMG9BYXBQZ2Nkem5jZXhvLXl0aVNKeHJEYm53VXVOeS1yX2k2TFhNaTdLdDhlYjN4UkZhYUlhRkF2eXBZZFhqdjdXQg?oc=5",
-   "datum": "2026-12-02",
+   "kalla": "Sveriges Radio",
+   "rubrik": "Hårdrock i P4 Gör plats för hårdrockens starkaste sångare",
+   "lank": "https://www.sverigesradio.se/avsnitt/hardrock-i-p4-gor-plats-for-hardrockens-starkaste-sangare",
+   "datum": "2026-12-05",
    "hittad_via": [
-    "allmän"
+    "Sveriges Radio: Ahlm"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [
+    "LJUD"
+   ],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Hårdrock i P4 Extramaterial",
+   "lank": "https://www.sverigesradio.se/avsnitt/hardrock-i-p4-extramaterial--10",
+   "datum": "2026-12-05",
+   "hittad_via": [
+    "Sveriges Radio: Ahlm"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [
+    "LJUD"
+   ],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Vilmer och Elias åkte långt till Linköping – bara för Winnerbäck",
+   "lank": "https://www.sverigesradio.se/artikel/vilmer-och-elias-akte-till-linkoping-bara-for-winnerback",
+   "datum": "2026-12-05",
+   "hittad_via": [
+    "Sveriges Radio: Ahlm"
    ],
    "sprak": "",
    "las": false,
    "media": [],
-   "hint": "trolig"
+   "hint": "kunde inte läsa artikeln"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "VM-platsen säkrad: ”De yngre får steppa upp”",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/vm-platsen-sakrad-de-yngre-far-steppa-upp/",
+   "datum": "2026-12-05",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Skidsnack: Johaug chockas av bilderna: ”Det är porr”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/skidsnack-johaug-chockas-av-bilderna-det-ar-porr/",
+   "datum": "2026-12-05",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Fans försöker få Manchester Uniteds match stoppad",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/premier-league/fans-forsoker-fa-manchester-uniteds-match-stoppad/",
+   "datum": "2026-12-05",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Fansen rasande – stoppar Uniteds spelarbuss",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/premier-league/fansen-rasande-stoppar-uniteds-spelarbuss/",
+   "datum": "2026-12-05",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Linn Svahn historisk: ”Ingen annan bryr sig”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/linn-svahn-historisk-ingen-annan-bryr-sig/",
+   "datum": "2026-12-05",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Vem i landslaget skulle göra bäst ifrån sig på Harvard?",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/vem-i-landslaget-skulle-gora-bast-ifran-sig-pa-harvard/",
+   "datum": "2026-12-05",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Expressen Fotbolls tips inför Stryktipset 5 december",
    "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/expressen-fotbolls-tips-infor-stryktipset-5-december/",
@@ -145,45 +211,27 @@
    "lank": "https://www.expressen.se/tv/sport/langdskidor/frida-karlsson-tog-ut-segern-i-forskott-pinsamt/",
    "datum": "2026-12-04",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Ett okänt fall kan ha kostat Ebba Andersson segern: ”Fan”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/ett-okant-fall-kan-ha-kostat-ebba-andersson-segern-fan/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Rydström svarar efter nidramsan: ”Behöver sätta ner foten”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/rydstrom-svarar-efter-nidramsan-behover-satta-ner-foten/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Ilar avslöjar: spydde under loppet",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/ilar-avslojar-spydde-under-loppet/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Det avgör Besaras framtid i Hammarby",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/det-avgor-besaras-framtid-i-hammarby/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Besviken på Expressens reporter: ”Driver du med mig?”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/besviken-pa-expressens-reporter-driver-du-med-mig/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Bröllopstider i landslaget – tycker till om regler",
-   "lank": "https://www.expressen.se/tv/sport/handboll/brollopstider-i-landslaget-tycker-till-om-regler/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
+  {
+   "kalla": "Dagens Nyheter",
+   "rubrik": "”Gardell-laget” ny kraft i svensk elitidrott: ”Vi har varit sena med det här”",
+   "lank": "https://www.dn.se/sport/gardell-laget-ny-kraft-i-svensk-elitidrott-vi-har-varit-sena-med-det-har/",
+   "datum": "2026-12-04",
+   "hittad_via": [
+    "lyftare (bara namn)"
+   ]
+  },
+  {
+   "kalla": "SVT Nyheter",
+   "rubrik": "Gamla konflikter och ultimatum – nya uppgifter om maktspelet i regionen",
+   "lank": "https://www.svt.se/nyheter/lokalt/vasternorrland/gamla-konflikter-och-ultimatum-nya-uppgifter-om-maktspelet-i-regionen",
+   "datum": "2026-12-03",
+   "hittad_via": [
+    "lyftare (bara namn)"
+   ]
+  },
   {
    "kalla": "Hallandsposten",
    "rubrik": "Staffan Karlsson Tygväskor är inget för den som är formad som en rugbyboll",
