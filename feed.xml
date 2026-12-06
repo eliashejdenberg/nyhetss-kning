@@ -6,7 +6,15 @@
 <atom:link href="https://eliashejdenberg.github.io/nyhetss-kning/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daglig bevakning av svensk tyngdlyftning i svenska och utländska redaktionella medier.</description>
 <language>sv</language>
-<lastBuildDate>Sun, 06 Dec 2026 05:53:20 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 18:54:07 +0000</lastBuildDate>
+<item>
+<title>Tilde Muhrman blev historisk när Falu AK vann herrarnas lag-SM i tyngdlyftning</title>
+<link>https://www.instagram.com/p/DgnRj7OQV7H/</link>
+<guid isPermaLink="false">Instagram – Sportexpressen|Tilde Muhrman blev historisk när Falu AK vann herrarnas lag-SM i tyngdlyftning</guid>
+<pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+<source url="https://eliashejdenberg.github.io/nyhetss-kning/">Instagram – Sportexpressen</source>
+<description>Instagram – Sportexpressen – 22-åringen är den första kvinnan att ta guld i mästerskapet och satte personligt rekord med 112 kilo i stöt.</description>
+</item>
 <item>
 <title>TV: Är Ingemar Englundh Årets Nordanstigare?</title>
 <link>https://www.ht.se/nordanstig/ar-ingemar-englundh-arets-nordanstigare/</link>
@@ -238,14 +246,6 @@
 <pubDate>Sun, 25 Oct 2026 06:00:00 +0000</pubDate>
 <source url="https://eliashejdenberg.github.io/nyhetss-kning/">Svenska Dagbladet</source>
 <description>Svenska Dagbladet</description>
-</item>
-<item>
-<title>Ryssland ska anordna VM – första värdskapet sen 2022</title>
-<link>https://www.aftonbladet.se/sportbladet/a/jv52En/ryssland-ska-anordna-vm-forsta-vardskapet-sen-2022</link>
-<guid isPermaLink="false">Aftonbladet|Ryssland ska anordna VM – första värdskapet sen 2022</guid>
-<pubDate>Sun, 25 Oct 2026 06:00:00 +0000</pubDate>
-<source url="https://eliashejdenberg.github.io/nyhetss-kning/">Aftonbladet</source>
-<description>Aftonbladet – IWF ger VM 2030 till Moskva.</description>
 </item>
 </channel>
 </rss>
