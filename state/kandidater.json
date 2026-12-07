@@ -1,15 +1,16 @@
 {
- "skapad": "2026-12-07T06:53+01:00",
- "sokningar": 117,
+ "skapad": "2026-12-07T12:52+01:00",
+ "sokningar": 116,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
-   "kalla": "Västerbottens-Kuriren",
-   "rubrik": "Frisörernas knep: Så skapar du wow-effekt i ditt gråa hår – nya trenden grey blending",
-   "lank": "https://www.vk.se/2026-12-05/frisorernas-knep-sa-skapar-du-wow-effekt-i-ditt-graa-har-nya-trenden-grey-blending-4ef6a",
+   "kalla": "Skillingaryd.nu",
+   "rubrik": "Lyckad tävling med personliga rekord och två debutanter",
+   "lank": "https://skillingaryd.nu/varnamo/sport/tyngdlyftning/lyckad-tavling-med-personliga-rekord-och-tva-debutanter/",
    "datum": "2026-12-07",
    "hittad_via": [
-    "lyftare (bara namn)"
+    "allmän",
+    "mästerskap"
    ],
    "sprak": "",
    "las": false,
@@ -32,22 +33,9 @@
    "hint": "kunde inte läsa artikeln"
   },
   {
-   "kalla": "sport-liga.net",
-   "rubrik": "Biathlon. Women’s Relay, ONLINE broadcast of the World Cup in Hochfilzen, Austria: where to watch today",
-   "lank": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRTlERTAxZHJDSGh1Yk5Qd1dNbW9zcWFuWDhfYXNRejJBcC1oOHNkU2dQNUlMY0pUWG9xcG1DRDd5OUlRR0c0cmhINlJyMlZqRGIxSWFheE5NMjdodWhjeXV6OTE2R19uVjZ2ZkQ0MDVzVGtudmw0V0RiVktxMTlYTFN3YWFpNEMzYWlFWlZhT3hNaWZULVd3R2xzb1pyd194S3Z1M3hocjZFWGVHaEpIaU9hX1I4QXNKaXpremFJUWpjcm8?oc=5",
-   "datum": "2026-12-06",
-   "hittad_via": [
-    "utländsk"
-   ],
-   "sprak": "ENGELSKA",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
    "kalla": "Sveriges Radio",
    "rubrik": "Liv, 14, kvalat till svenska mästerskapen i styrkelyft",
-   "lank": "https://www.sverigesradio.se/artikel/liv-14-kvalat-till-svenska-masterskapen-i-styrkelyft",
+   "lank": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTjZTM082aTRpa2Y5YU5Fb0JDTmloVDl5SkFfbE9uTnJFS3FES0JaY1NWYTN0OXdTZ0c4UXVBRmNaazV0TmdnQV8xUEd5SmJEejZIbWJ4RWU5UzhVTDFNTUM3S214bGlJeUgwNWdHbTE0aXItdFpJTXFGME9EVmpCRlZzODJJMmFRWlpfZ1RhOWRmNjQ?oc=5",
    "datum": "2026-12-05",
    "hittad_via": [
     "mästerskap",
@@ -59,6 +47,19 @@
    "annan_sport": [
     "styrkelyft"
    ],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Västerbottens-Kuriren",
+   "rubrik": "Frisörernas knep: Så skapar du wow-effekt i ditt gråa hår – nya trenden grey blending",
+   "lank": "https://www.vk.se/2026-12-05/frisorernas-knep-sa-skapar-du-wow-effekt-i-ditt-graa-har-nya-trenden-grey-blending-4ef6a",
+   "datum": "2026-12-05",
+   "hittad_via": [
+    "lyftare (bara namn)"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
    "hint": "kunde inte läsa artikeln"
   },
   {
@@ -101,39 +102,28 @@
    "las": false,
    "media": [],
    "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Musiken som spelas i P4 – riks och lokalt",
-   "lank": "https://www.sverigesradio.se/artikel/p4s-spellistor-musiken-i-sveriges-storsta-radiokanal",
-   "datum": "2026-12-04",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Hallandsposten",
-   "rubrik": "Staffan Karlsson Tygväskor är inget för den som är formad som en rugbyboll",
-   "lank": "https://www.hallandsposten.se/familj/kronikor-kaserier/tygvaskor-ar-inget-for-den-som-ar-formad-som-en-rugbyboll.a50007d5-5da2-55d0-a81f-f9c1a6132699",
-   "datum": "2026-12-04",
-   "hittad_via": [
-    "Halland"
-   ],
-   "sprak": "",
-   "las": true,
-   "media": [],
-   "ingress": "Staffan Karlsson fick inte köpa t-shirt på Halmstads första gym.",
-   "utdrag": "…reklam för oss. Han stod där med sina överarmar och såg fullständigt allvarlig ut. Jag försökte argumentera. Det var en t-shirt jag ville köpa. Inte bli antagen till landslaget i tyngdlyftning. Till slut fick jag vända på klacken. Nedrigt, men fullt förståeligt. Så nu står man här. Fortfarande rugbybollsformad. Med en tygväska som inte vill veta av min axel. Och plötsli…",
-   "sportord_i_texten": 1,
-   "hint": "osäker – nämner tyngdlyftning lite"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Kaoset i Manchester: ”Finns ingen mer fucked upp plats”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/kaoset-i-manchester-finns-ingen-mer-fucked-upp-plats/",
+   "datum": "2026-12-07",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "“Vad fan glor ni på? Har ni ingen tv hemma?”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/vad-fan-glor-ni-pa-har-ni-ingen-tv-hemma/",
+   "datum": "2026-12-07",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Målvakten gjorde mål – blir historisk",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/malvakten-gjorde-mal-blir-historisk/",
+   "datum": "2026-12-07",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Miljardärens nya hobby: ”Slå Lennart”",
    "lank": "https://www.expressen.se/tv/sport/trav/miljardarens-nya-hobby-sla-lennart/",
@@ -143,12 +133,6 @@
   {
    "rubrik": "De ställs Potters landslag mot i EM-kvalet",
    "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/de-stalls-potters-landslag-mot-i-em-kvalet/",
-   "datum": "2026-12-06",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Tilde, 22 historisk – vann guld i herrarnas lag-SM",
-   "lank": "https://www.expressen.se/tv/sport/tilde-22-historisk-vann-guld-i-herrarnas-lag-sm/",
    "datum": "2026-12-06",
    "nämner_tyngdlyftning": false
   },
@@ -235,34 +219,16 @@
    "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/expressen-fotbolls-tips-infor-stryktipset-5-december/",
    "datum": "2026-12-05",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Heinos hockey: SHL-tränarna pratar ut – sparkas dem för lätt?",
-   "lank": "https://www.expressen.se/tv/sport/hockey/shl/heinos-hockey-shl-tranarna-pratar-ut-sparkas-dem-for-latt/",
-   "datum": "2026-12-05",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hockeypuls: Reagerar på JVM-truppen",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hockeypuls-reagerar-pa-jvm-truppen/",
-   "datum": "2026-12-05",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Dahlén blickar tillbaka: ”Skäms för hur man var”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/dahlen-blickar-tillbaka-skams-for-hur-man-var/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
   {
-   "kalla": "Dagens Nyheter",
-   "rubrik": "”Gardell-laget” ny kraft i svensk elitidrott: ”Vi har varit sena med det här”",
-   "lank": "https://www.dn.se/sport/gardell-laget-ny-kraft-i-svensk-elitidrott-vi-har-varit-sena-med-det-har/",
-   "datum": "2026-12-04",
+   "kalla": "Ystads Allehanda",
+   "rubrik": "Diskuskastaren Ricky Bruch: ”Skulle vara bäst i allting”",
+   "lank": "https://www.ystadsallehanda.se/familj/diskus-ikonen-ricky-bruch-skulle-vara-bast-i-allting/",
+   "datum": "2026-12-05",
    "hittad_via": [
-    "lyftare (bara namn)"
+    "allmän"
    ]
   },
   {
@@ -281,6 +247,15 @@
    "datum": "2026-12-06",
    "hittad_via": [
     "Sveriges Radio: Ahlm"
+   ]
+  },
+  {
+   "kalla": "sport-liga.net",
+   "rubrik": "Biathlon. Women’s Relay, ONLINE broadcast of the World Cup in Hochfilzen, Austria: where to watch today",
+   "lank": "https://sport-liga.net/en/biathlon-womens-relay-online-broadcast-of-the-world-cup-in-hochfilzen-austria-where-to-watch-today/",
+   "datum": "2026-12-06",
+   "hittad_via": [
+    "utländsk"
    ]
   }
  ],
