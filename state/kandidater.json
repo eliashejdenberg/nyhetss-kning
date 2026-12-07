@@ -1,15 +1,15 @@
 {
- "skapad": "2026-12-06T11:40+01:00",
- "sokningar": 116,
+ "skapad": "2026-12-07T06:53+01:00",
+ "sokningar": 117,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Gym i Lund nekade transkvinna – krävs på 45 000 kronor",
-   "lank": "https://www.sverigesradio.se/artikel/gym-i-lund-nekade-transkvinna-kravs-pa-45-000-kronor",
-   "datum": "2026-12-06",
+   "kalla": "Västerbottens-Kuriren",
+   "rubrik": "Frisörernas knep: Så skapar du wow-effekt i ditt gråa hår – nya trenden grey blending",
+   "lank": "https://www.vk.se/2026-12-05/frisorernas-knep-sa-skapar-du-wow-effekt-i-ditt-graa-har-nya-trenden-grey-blending-4ef6a",
+   "datum": "2026-12-07",
    "hittad_via": [
-    "Sveriges Radio"
+    "lyftare (bara namn)"
    ],
    "sprak": "",
    "las": false,
@@ -32,6 +32,19 @@
    "hint": "kunde inte läsa artikeln"
   },
   {
+   "kalla": "sport-liga.net",
+   "rubrik": "Biathlon. Women’s Relay, ONLINE broadcast of the World Cup in Hochfilzen, Austria: where to watch today",
+   "lank": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRTlERTAxZHJDSGh1Yk5Qd1dNbW9zcWFuWDhfYXNRejJBcC1oOHNkU2dQNUlMY0pUWG9xcG1DRDd5OUlRR0c0cmhINlJyMlZqRGIxSWFheE5NMjdodWhjeXV6OTE2R19uVjZ2ZkQ0MDVzVGtudmw0V0RiVktxMTlYTFN3YWFpNEMzYWlFWlZhT3hNaWZULVd3R2xzb1pyd194S3Z1M3hocjZFWGVHaEpIaU9hX1I4QXNKaXpremFJUWpjcm8?oc=5",
+   "datum": "2026-12-06",
+   "hittad_via": [
+    "utländsk"
+   ],
+   "sprak": "ENGELSKA",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
    "kalla": "Sveriges Radio",
    "rubrik": "Liv, 14, kvalat till svenska mästerskapen i styrkelyft",
    "lank": "https://www.sverigesradio.se/artikel/liv-14-kvalat-till-svenska-masterskapen-i-styrkelyft",
@@ -49,12 +62,12 @@
    "hint": "kunde inte läsa artikeln"
   },
   {
-   "kalla": "Västerbottens-Kuriren",
-   "rubrik": "Frisörernas knep: Så skapar du wow-effekt i ditt gråa hår – nya trenden grey blending",
-   "lank": "https://www.vk.se/2026-12-05/frisorernas-knep-sa-skapar-du-wow-effekt-i-ditt-graa-har-nya-trenden-grey-blending-4ef6a",
+   "kalla": "Sveriges Radio",
+   "rubrik": "Gym i Lund nekade transkvinna – krävs på 45 000 kronor",
+   "lank": "https://www.sverigesradio.se/artikel/gym-i-lund-nekade-transkvinna-kravs-pa-45-000-kronor",
    "datum": "2026-12-05",
    "hittad_via": [
-    "lyftare (bara namn)"
+    "Sveriges Radio"
    ],
    "sprak": "",
    "las": false,
@@ -88,10 +101,87 @@
    "las": false,
    "media": [],
    "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Musiken som spelas i P4 – riks och lokalt",
+   "lank": "https://www.sverigesradio.se/artikel/p4s-spellistor-musiken-i-sveriges-storsta-radiokanal",
+   "datum": "2026-12-04",
+   "hittad_via": [
+    "Sveriges Radio: Ahlm"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Hallandsposten",
+   "rubrik": "Staffan Karlsson Tygväskor är inget för den som är formad som en rugbyboll",
+   "lank": "https://www.hallandsposten.se/familj/kronikor-kaserier/tygvaskor-ar-inget-for-den-som-ar-formad-som-en-rugbyboll.a50007d5-5da2-55d0-a81f-f9c1a6132699",
+   "datum": "2026-12-04",
+   "hittad_via": [
+    "Halland"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [],
+   "ingress": "Staffan Karlsson fick inte köpa t-shirt på Halmstads första gym.",
+   "utdrag": "…reklam för oss. Han stod där med sina överarmar och såg fullständigt allvarlig ut. Jag försökte argumentera. Det var en t-shirt jag ville köpa. Inte bli antagen till landslaget i tyngdlyftning. Till slut fick jag vända på klacken. Nedrigt, men fullt förståeligt. Så nu står man här. Fortfarande rugbybollsformad. Med en tygväska som inte vill veta av min axel. Och plötsli…",
+   "sportord_i_texten": 1,
+   "hint": "osäker – nämner tyngdlyftning lite"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Miljardärens nya hobby: ”Slå Lennart”",
+   "lank": "https://www.expressen.se/tv/sport/trav/miljardarens-nya-hobby-sla-lennart/",
+   "datum": "2026-12-06",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "De ställs Potters landslag mot i EM-kvalet",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/de-stalls-potters-landslag-mot-i-em-kvalet/",
+   "datum": "2026-12-06",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Tilde, 22 historisk – vann guld i herrarnas lag-SM",
+   "lank": "https://www.expressen.se/tv/sport/tilde-22-historisk-vann-guld-i-herrarnas-lag-sm/",
+   "datum": "2026-12-06",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Skidsnack: Sågar bilderna på norska stjärnan: ”Idiotiskt”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/skidsnack-sagar-bilderna-panorska-stjarnan-idiotiskt/",
+   "datum": "2026-12-06",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Höjdpunkter Örgryte – Varberg: 3-1",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/highlights/hojdpunkter-orgryte-varberg-3-1/",
+   "datum": "2026-12-06",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Dubbla kraschen: ”Det var skitkul”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/dubbla-kraschen-det-var-skitkul/",
+   "datum": "2026-12-06",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Här smäller det utanför spelarens bostad inför ödeskvalet",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/har-smaller-det-utanfor-spelarens-bostad-infor-odeskvalet/",
+   "datum": "2026-12-06",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Northug: ”Om någon vill ge mig fler blåtiror, välkommen Calle”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/northug-om-nagon-vill-ge-mig-fler-blatiror-valkommen-calle/",
+   "datum": "2026-12-06",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Julen (eller Expressen) kom tidigt till Jonathan Dahlén i Schweiz",
    "lank": "https://www.expressen.se/tv/sport/hockey/julen-eller-expressen-kom-tidigt-till-jonathan-dahlen-i-schweiz/",
@@ -163,66 +253,9 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/dahlen-blickar-tillbaka-skams-for-hur-man-var/",
    "datum": "2026-12-04",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Förvirringen:”Nej, gud vad säger jag?”",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/forvirringennej-gud-vad-sager-jag/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Landslagsdebuterade när lagkamraterna var tre år: ”Känner mig ung”",
-   "lank": "https://www.expressen.se/tv/sport/handboll/landslagsdebuterade-nar-lagkamraterna-var-tre-ar-kanner-mig-ung/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Poromaas hot mot Halfvarsson: “Du åker på en smäll”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/skidsnack-poromaas-hot-mot-calle-halfvarsson-du-aker-pa-en-small/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Märkliga liknelsen: ”Dum och dummare”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/markliga-liknelsen-dum-och-dummare/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Låga kravet på Sverige inför returen",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/laga-kravet-pa-sverige-infor-returen/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hävelid: Därför petades Nordmark",
-   "lank": "https://www.expressen.se/tv/sport/hockey/havelid-darfor-petades-nordmark/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Edvin Anger efter fiaskot: ”Mardröm”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/edvin-anger-efter-fiaskot-mardrom/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Samtalet med Northug efter målgången: ”Gav honom tips”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/samtalet-med-northug-efter-malgangen-gav-honom-tips/",
-   "datum": "2026-12-04",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
-  {
-   "kalla": "Ystads Allehanda",
-   "rubrik": "Diskuskastaren Ricky Bruch: ”Skulle vara bäst i allting”",
-   "lank": "https://www.ystadsallehanda.se/familj/diskus-ikonen-ricky-bruch-skulle-vara-bast-i-allting/",
-   "datum": "2026-12-05",
-   "hittad_via": [
-    "allmän"
-   ]
-  },
   {
    "kalla": "Dagens Nyheter",
    "rubrik": "”Gardell-laget” ny kraft i svensk elitidrott: ”Vi har varit sena med det här”",
@@ -233,21 +266,21 @@
    ]
   },
   {
-   "kalla": "SVT Nyheter",
-   "rubrik": "Gamla konflikter och ultimatum – nya uppgifter om maktspelet i regionen",
-   "lank": "https://www.svt.se/nyheter/lokalt/vasternorrland/gamla-konflikter-och-ultimatum-nya-uppgifter-om-maktspelet-i-regionen",
-   "datum": "2026-12-03",
+   "kalla": "Borås Tidning",
+   "rubrik": "Lite böter skrämmer inte Boråslagets poänggörare",
+   "lank": "https://www.bt.se/sport/lite-boter-skrammer-inte-fristads-skyttedrottning/",
+   "datum": "2026-12-06",
    "hittad_via": [
     "lyftare (bara namn)"
    ]
   },
   {
-   "kalla": "Hallandsposten",
-   "rubrik": "Staffan Karlsson Tygväskor är inget för den som är formad som en rugbyboll",
-   "lank": "https://www.hallandsposten.se/familj/kronikor-kaserier/tygvaskor-ar-inget-for-den-som-ar-formad-som-en-rugbyboll.a50007d5-5da2-55d0-a81f-f9c1a6132699",
-   "datum": "2026-12-04",
+   "kalla": "Sveriges Radio",
+   "rubrik": "Hela Sverige har bidragit – 71,5 miljoner kronor till Musikhjälpen",
+   "lank": "https://press.sverigesradio.se/post/hela-sverige-har-bidragit-71-5-miljoner-kronor-till-musikhjalpen",
+   "datum": "2026-12-06",
    "hittad_via": [
-    "Halland"
+    "Sveriges Radio: Ahlm"
    ]
   }
  ],
