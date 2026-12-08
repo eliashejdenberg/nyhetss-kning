@@ -139,7 +139,30 @@ def lagg_in(a):
     return True
 
 
+def svtplay_lista(url):
+    """Visar avsnitt/klipp som programsidan på SVT Play länkar till (titel, adress, ev. datum/längd)."""
+    sida, _ = hamta(url.split("?")[0])
+    ut, sett = [], set()
+    for m in re.finditer(r'<a[^>]+href="(/video/[^"?#]+)"[^>]*>(.*?)</a>', sida, re.S):
+        href = m.group(1)
+        if href in sett:
+            continue
+        sett.add(href)
+        text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(2)))).strip()
+        ut.append(("https://www.svtplay.se" + href, text[:160]))
+    for m in re.finditer(r'"(?:publicationDate|validFrom|broadcastDate|startTime)"\s*:\s*"([^"]+)"', sida):
+        print("datum i sidan:", m.group(1)); break
+    for u, t in ut[:25]:
+        print(u, "|", t)
+    ld = re.findall(r'<script type="application/ld\+json">(.*?)</script>', sida, re.S)
+    for x in ld[:3]:
+        print("ld+json:", re.sub(r"\s+", " ", x)[:800])
+
+
 def main():
+    if sys.argv[1:2] == ["--visa"] and "svtplay.se" in sys.argv[2] and "/video/" not in sys.argv[2]:
+        svtplay_lista(sys.argv[2])
+        return
     if sys.argv[1:2] == ["--visa"]:
         print(json.dumps(undersok(sys.argv[2]), ensure_ascii=False, indent=1))
         return
