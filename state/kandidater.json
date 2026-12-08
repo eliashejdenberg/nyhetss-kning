@@ -1,8 +1,31 @@
 {
- "skapad": "2026-12-08T06:52+01:00",
- "sokningar": 117,
+ "skapad": "2026-12-08T14:33+01:00",
+ "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Falköpings Tidning",
+   "rubrik": "Två FAIK:are lyste klarast vid junior-SM",
+   "lank": "https://www.falkopingstidning.se/sport/romeo-och-fanny-lyste-klarast-vid-junior-sm-i-goteborg/",
+   "datum": "2026-12-08",
+   "hittad_via": [
+    "mästerskap",
+    "lyftare",
+    "lyftare (bara namn)"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [],
+   "namn": [
+    "Fanny Köhler",
+    "Simon Lang",
+    "Romeo Vergara"
+   ],
+   "ingress": "Det var två lyftare från Falköpings AIK som blev de stora namnen vid junior-SM i Göteborg den gångna helgen.",
+   "utdrag": "…att din app ska fortsätta fungera som det är tänkt behöver du uppdatera till nyaste versionen. Klicka på knappen för att uppdatera! Uppdatera nu! Annons Annons Annons Det var två lyftare från Falköpings AIK som blev de stora namnen vid junior-SM i Göteborg den gångna helgen. Tillsammans tog Romeo Vergara och Fanny Köhler fem guld och ett silver. Olof Darius Text O…",
+   "sportord_i_texten": 10,
+   "hint": "trolig"
+  },
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Sandra Näslund hakar på grabbarna i skidbacken",
@@ -17,12 +40,39 @@
    "hint": "kunde inte läsa artikeln"
   },
   {
-   "kalla": "Skillingaryd.nu",
-   "rubrik": "Värnamo Atletklubb jultävling med debutanter",
-   "lank": "https://skillingaryd.nu/varnamo/sport/tyngdlyftning/lyckad-tavling-med-personliga-rekord-och-tva-debutanter/",
+   "kalla": "Sveriges Radio",
+   "rubrik": "Sveriges Radio-bloggen: P3-lyssningen toppar när Musikhjälpen engagerade för psykisk hälsa i krig och kris",
+   "lank": "https://om.sverigesradio.se/post/sveriges-radio-bloggen-p3-lyssningen-toppar-nar-musikhjalpen-eng",
+   "datum": "2026-12-08",
+   "hittad_via": [
+    "Sveriges Radio: Ahlm"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Direktrapport | Senaste nytt om läget i Jämtland",
+   "lank": "https://www.sverigesradio.se/artikel/direktrapport-senaste-nytt-om-laget-i-jamtland",
+   "datum": "2026-12-08",
+   "hittad_via": [
+    "Sveriges Radio: Nordgren"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
+   "liveflode": true
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Hela Sverige har bidragit – 71,5 miljoner kronor till Musikhjälpen",
+   "lank": "https://om.sverigesradio.se/post/hela-sverige-har-bidragit-71-5-miljoner-kronor-till-musikhjalp-1",
    "datum": "2026-12-07",
    "hittad_via": [
-    "allmän"
+    "Sveriges Radio: Ahlm"
    ],
    "sprak": "",
    "las": false,
@@ -61,49 +111,6 @@
    "hint": "kunde inte läsa artikeln"
   },
   {
-   "kalla": "sport-liga.net",
-   "rubrik": "Biathlon. Women’s Relay, ONLINE broadcast of the World Cup in Hochfilzen, Austria: where to watch today",
-   "lank": "https://sport-liga.net/en/biathlon-womens-relay-online-broadcast-of-the-world-cup-in-hochfilzen-austria-where-to-watch-today/",
-   "datum": "2026-12-06",
-   "hittad_via": [
-    "utländsk"
-   ],
-   "sprak": "ENGELSKA",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Liv, 14, kvalat till svenska mästerskapen i styrkelyft",
-   "lank": "https://www.sverigesradio.se/artikel/liv-14-kvalat-till-svenska-masterskapen-i-styrkelyft",
-   "datum": "2026-12-05",
-   "hittad_via": [
-    "mästerskap",
-    "Sveriges Radio"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "annan_sport": [
-    "styrkelyft"
-   ],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Gym i Lund nekade transkvinna – krävs på 45 000 kronor",
-   "lank": "https://www.sverigesradio.se/artikel/gym-i-lund-nekade-transkvinna-kravs-pa-45-000-kronor",
-   "datum": "2026-12-05",
-   "hittad_via": [
-    "Sveriges Radio"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
    "kalla": "Sveriges Radio",
    "rubrik": "Hårdrock i P4 Gör plats för hårdrockens starkaste sångare",
    "lank": "https://www.sverigesradio.se/avsnitt/hardrock-i-p4-gor-plats-for-hardrockens-starkaste-sangare",
@@ -117,23 +124,28 @@
     "LJUD"
    ],
    "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Vilmer och Elias åkte långt till Linköping – bara för Winnerbäck",
-   "lank": "https://www.sverigesradio.se/artikel/vilmer-och-elias-akte-till-linkoping-bara-for-winnerback",
-   "datum": "2026-12-05",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Sågar tidigare MFF-ledningen: “Kalkyler som ett dagisbarn kunde se igenom”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/sagar-tidigare-mff-ledningen-kalkyler-som-ett-dagisbarn-kunde-se-igenom/",
+   "datum": "2026-12-08",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Freeskitalangen slog Tjäder - siktar mot OS",
+   "lank": "https://www.expressen.se/tv/sport/vintersport/freeskitalangen-slog-tjader-siktar-mot-os/",
+   "datum": "2026-12-08",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": " Rasar mot tidigare Malmöledningen: ”Har ljugit”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/-rasar-mot-tidigare-malmoledningen-har-ljugit/",
+   "datum": "2026-12-08",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Tidigare landslagsspelare hittad död",
    "lank": "https://www.expressen.se/tv/sport/fotboll/tidigare-landslagsspelare-hittad-dod/",
@@ -229,24 +241,6 @@
    "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/vm-platsen-sakrad-de-yngre-far-steppa-upp/",
    "datum": "2026-12-05",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Skidsnack: Johaug chockas av bilderna: ”Det är porr”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/skidsnack-johaug-chockas-av-bilderna-det-ar-porr/",
-   "datum": "2026-12-05",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Fans försöker få Manchester Uniteds match stoppad",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/premier-league/fans-forsoker-fa-manchester-uniteds-match-stoppad/",
-   "datum": "2026-12-05",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Fansen rasande – stoppar Uniteds spelarbuss",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/premier-league/fansen-rasande-stoppar-uniteds-spelarbuss/",
-   "datum": "2026-12-05",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
@@ -278,12 +272,12 @@
    ]
   },
   {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Hela Sverige har bidragit – 71,5 miljoner kronor till Musikhjälpen",
-   "lank": "https://om.sverigesradio.se/post/hela-sverige-har-bidragit-71-5-miljoner-kronor-till-musikhjalp-1",
-   "datum": "2026-12-07",
+   "kalla": "sport-liga.net",
+   "rubrik": "Biathlon. Women’s Relay, ONLINE broadcast of the World Cup in Hochfilzen, Austria: where to watch today",
+   "lank": "https://sport-liga.net/en/biathlon-womens-relay-online-broadcast-of-the-world-cup-in-hochfilzen-austria-where-to-watch-today/",
+   "datum": "2026-12-06",
    "hittad_via": [
-    "Sveriges Radio: Ahlm"
+    "utländsk"
    ]
   }
  ],
