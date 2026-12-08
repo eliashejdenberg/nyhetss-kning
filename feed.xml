@@ -6,7 +6,15 @@
 <atom:link href="https://eliashejdenberg.github.io/nyhetss-kning/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daglig bevakning av svensk tyngdlyftning i svenska och utländska redaktionella medier.</description>
 <language>sv</language>
-<lastBuildDate>Tue, 08 Dec 2026 05:53:25 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 17:33:31 +0000</lastBuildDate>
+<item>
+<title>Lokala nyheter Småland: Clara Adriansson från Kalmar vann junior-SM i tyngdlyftning</title>
+<link>https://www.svtplay.se/video/K5dn6aa/lokala-nyheter-smaland/idag-09-33</link>
+<guid isPermaLink="false">SVT Nyheter Småland|Lokala nyheter Småland: Clara Adriansson från Kalmar vann junior-SM i tyngdlyftning</guid>
+<pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+<source url="https://eliashejdenberg.github.io/nyhetss-kning/">SVT Nyheter Småland (VIDEO)</source>
+<description>SVT Nyheter Småland (VIDEO) – Kort nyhet i SVT:s lokala sändning kl. 09:33. Adriansson, född 2014, vann 49-kilosklassen vid junior-SM i Göteborg med 35 kg i ryck och 45 kg i stöt, totalt 80 kg, och klarade alla sex försök. Se från 1:36.</description>
+</item>
 <item>
 <title>Värnamo Atletklubb jultävling med debutanter</title>
 <link>https://skillingaryd.nu/varnamo/sport/tyngdlyftning/lyckad-tavling-med-personliga-rekord-och-tva-debutanter/</link>
@@ -238,14 +246,6 @@
 <pubDate>Mon, 26 Oct 2026 06:00:00 +0000</pubDate>
 <source url="https://eliashejdenberg.github.io/nyhetss-kning/">ETC.se</source>
 <description>ETC.se – Intervju med Helene Johage om att Ryssland får VM i tyngdlyftning 2030.</description>
-</item>
-<item>
-<title>Tyngdlyftning: Joen Vikingsson Sjöblom efter Rysslandsbeskedet: ”Inte förvånad”</title>
-<link>https://www.svt.se/sport/tyngdlyftning/joen-vikingsson-sjoblom-efter-rysslandsbeskedet-inte-forvanad</link>
-<guid isPermaLink="false">SVT Nyheter|Tyngdlyftning: Joen Vikingsson Sjöblom efter Rysslandsbeskedet: ”Inte förvånad”</guid>
-<pubDate>Sun, 25 Oct 2026 06:00:00 +0000</pubDate>
-<source url="https://eliashejdenberg.github.io/nyhetss-kning/">SVT Nyheter</source>
-<description>SVT Nyheter</description>
 </item>
 </channel>
 </rss>

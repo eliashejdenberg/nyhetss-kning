@@ -80,9 +80,10 @@ def logga(url, kalla):
 SPELA = '<svg width="9" height="10" viewBox="0 0 9 10" aria-hidden="true" focusable="false"><path d="M0 0l9 5-9 5z" fill="currentColor"/></svg>'
 
 
-def start_etikett(t, klass="start"):
+def start_etikett(t, klass="start", video=False):
+    verb = "Se från" if video else "Lyssna från"
     return (f'<span class="{klass}" title="Inslaget börjar {html.escape(t)} in i sändningen">'
-            f'{SPELA}<span>Lyssna från <b>{html.escape(t)}</b></span></span>') if t else ""
+            f'{SPELA}<span>{verb} <b>{html.escape(t)}</b></span></span>') if t else ""
 
 
 START_CSS = """.start{display:inline-flex;align-items:center;gap:6px;width:max-content;max-width:100%;padding:3px 8px;
@@ -102,8 +103,12 @@ LOGGA_CSS = """<style>
 
 
 def med_starttid(text):
-    return re.sub(r'(<a href="[^"]*"[^>]*data-start="([^"]+)"[^>]*>.*?</a>)',
-                  lambda m: m.group(1) + start_etikett(m.group(2)), text, flags=re.S)
+    def post(m):
+        blk = m.group(0)
+        video = '<span class="lang">VIDEO</span>' in blk
+        return re.sub(r'(<a href="[^"]*"[^>]*data-start="([^"]+)"[^>]*>.*?</a>)',
+                      lambda a: a.group(1) + start_etikett(a.group(2), video=video), blk, count=1, flags=re.S)
+    return re.sub(r'<div class="item">.*?</div></div>', post, text, flags=re.S)
 
 
 def med_loggor(text):
@@ -368,7 +373,7 @@ def rss(name, title, desc, rows):
     for r in rows[:30]:
         dt = datetime.strptime(r["date"], "%Y-%m-%d").replace(hour=6, tzinfo=timezone.utc)
         kalla = r["src"] + (f" ({', '.join(r['lang'])})" if r["lang"] else "")
-        description = kalla + (" – " + r["p"] if r["p"] else "") + (f" Lyssna från {r['start']}." if r["start"] else "")
+        description = kalla + (" – " + r["p"] if r["p"] else "") + (f" {'Se' if 'VIDEO' in r['lang'] else 'Lyssna'} från {r['start']}." if r["start"] else "")
         parts += [
             "<item>",
             f"<title>{html.escape(r['title'])}</title>",
@@ -391,7 +396,7 @@ li = "\n".join(
     f'<li><span class="d">{r["date"]}</span><span class="s">{logga(r["href"], r["src"])}{html.escape(r["src"])}'
     + "".join(f'<span class="lg">{html.escape(x)}</span>' for x in r["lang"]) + '</span>'
     f'<a href="{html.escape(r["href"])}" target="_blank" rel="noopener">{html.escape(r["title"])}</a>'
-    + start_etikett(r["start"]) + '</li>'
+    + start_etikett(r["start"], video="VIDEO" in r["lang"]) + '</li>'
     for r in alla[:20]
 )
 updated = re.search(r"Senast uppdaterad <b>(.*?)</b>", SRC)
