@@ -6,7 +6,15 @@
 <atom:link href="https://eliashejdenberg.github.io/nyhetss-kning/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daglig bevakning av svensk tyngdlyftning i svenska och utländska redaktionella medier.</description>
 <language>sv</language>
-<lastBuildDate>Mon, 07 Dec 2026 05:54:23 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 05:53:25 +0000</lastBuildDate>
+<item>
+<title>Värnamo Atletklubb jultävling med debutanter</title>
+<link>https://skillingaryd.nu/varnamo/sport/tyngdlyftning/lyckad-tavling-med-personliga-rekord-och-tva-debutanter/</link>
+<guid isPermaLink="false">Skillingaryd.nu|Värnamo Atletklubb jultävling med debutanter</guid>
+<pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+<source url="https://eliashejdenberg.github.io/nyhetss-kning/">Skillingaryd.nu</source>
+<description>Skillingaryd.nu</description>
+</item>
 <item>
 <title>Tilde, 22 historisk – vann guld i herrarnas lag-SM</title>
 <link>https://www.expressen.se/tv/sport/tilde-22-historisk-vann-guld-i-herrarnas-lag-sm/</link>
@@ -238,14 +246,6 @@
 <pubDate>Sun, 25 Oct 2026 06:00:00 +0000</pubDate>
 <source url="https://eliashejdenberg.github.io/nyhetss-kning/">SVT Nyheter</source>
 <description>SVT Nyheter</description>
-</item>
-<item>
-<title>Ryssland får arrangera VM i tyngdlyftning: ”Emotionell utpressning”</title>
-<link>https://www.sverigesradio.se/artikel/ryssland-far-arrangera-vm-i-tyngdlyftning</link>
-<guid isPermaLink="false">Sveriges Radio|Ryssland får arrangera VM i tyngdlyftning: ”Emotionell utpressning”</guid>
-<pubDate>Sun, 25 Oct 2026 06:00:00 +0000</pubDate>
-<source url="https://eliashejdenberg.github.io/nyhetss-kning/">Sveriges Radio</source>
-<description>Sveriges Radio</description>
 </item>
 </channel>
 </rss>
