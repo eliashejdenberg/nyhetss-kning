@@ -1,21 +1,49 @@
 {
- "skapad": "2026-12-07T12:52+01:00",
- "sokningar": 116,
+ "skapad": "2026-12-08T06:52+01:00",
+ "sokningar": 117,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
-   "kalla": "Skillingaryd.nu",
-   "rubrik": "Lyckad tävling med personliga rekord och två debutanter",
-   "lank": "https://skillingaryd.nu/varnamo/sport/tyngdlyftning/lyckad-tavling-med-personliga-rekord-och-tva-debutanter/",
-   "datum": "2026-12-07",
+   "kalla": "Sveriges Radio",
+   "rubrik": "Sandra Näslund hakar på grabbarna i skidbacken",
+   "lank": "https://www.sverigesradio.se/artikel/sandra-naslund-jagar-dubbel-och-herrar-far-man-onska-sa",
+   "datum": "2026-12-08",
    "hittad_via": [
-    "allmän",
-    "mästerskap"
+    "Sveriges Radio"
    ],
    "sprak": "",
    "las": false,
    "media": [],
    "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Skillingaryd.nu",
+   "rubrik": "Värnamo Atletklubb jultävling med debutanter",
+   "lank": "https://skillingaryd.nu/varnamo/sport/tyngdlyftning/lyckad-tavling-med-personliga-rekord-och-tva-debutanter/",
+   "datum": "2026-12-07",
+   "hittad_via": [
+    "allmän"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Ventspils",
+   "rubrik": "Before the basketball game, athletes will be congratulated for their success in the world weightlifting championship.",
+   "lank": "https://www.ventspils.lv/en/jaunumi/pilseta/pirms-basketbola-speles-sveiks-sportistus-par-panakumiem-pasaules-cempionata-svarbumbu-celsana/",
+   "datum": "2026-12-07",
+   "hittad_via": [
+    "utländsk"
+   ],
+   "sprak": "ENGELSKA",
+   "las": true,
+   "media": [],
+   "ingress": "Cash prizes will be awarded to:",
+   "utdrag": "Before the basketball game, athletes will be congratulated for their success in the world weightlifting championship — News — Ventspils Home Current events City Before the basketball game, athletes will be congratulated for their success in the world weightlifting championship. seri…",
+   "sportord_i_texten": 11,
+   "hint": "trolig"
   },
   {
    "kalla": "Sveriges Radio",
@@ -33,9 +61,22 @@
    "hint": "kunde inte läsa artikeln"
   },
   {
+   "kalla": "sport-liga.net",
+   "rubrik": "Biathlon. Women’s Relay, ONLINE broadcast of the World Cup in Hochfilzen, Austria: where to watch today",
+   "lank": "https://sport-liga.net/en/biathlon-womens-relay-online-broadcast-of-the-world-cup-in-hochfilzen-austria-where-to-watch-today/",
+   "datum": "2026-12-06",
+   "hittad_via": [
+    "utländsk"
+   ],
+   "sprak": "ENGELSKA",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
    "kalla": "Sveriges Radio",
    "rubrik": "Liv, 14, kvalat till svenska mästerskapen i styrkelyft",
-   "lank": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTjZTM082aTRpa2Y5YU5Fb0JDTmloVDl5SkFfbE9uTnJFS3FES0JaY1NWYTN0OXdTZ0c4UXVBRmNaazV0TmdnQV8xUEd5SmJEejZIbWJ4RWU5UzhVTDFNTUM3S214bGlJeUgwNWdHbTE0aXItdFpJTXFGME9EVmpCRlZzODJJMmFRWlpfZ1RhOWRmNjQ?oc=5",
+   "lank": "https://www.sverigesradio.se/artikel/liv-14-kvalat-till-svenska-masterskapen-i-styrkelyft",
    "datum": "2026-12-05",
    "hittad_via": [
     "mästerskap",
@@ -47,19 +88,6 @@
    "annan_sport": [
     "styrkelyft"
    ],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Västerbottens-Kuriren",
-   "rubrik": "Frisörernas knep: Så skapar du wow-effekt i ditt gråa hår – nya trenden grey blending",
-   "lank": "https://www.vk.se/2026-12-05/frisorernas-knep-sa-skapar-du-wow-effekt-i-ditt-graa-har-nya-trenden-grey-blending-4ef6a",
-   "datum": "2026-12-05",
-   "hittad_via": [
-    "lyftare (bara namn)"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
    "hint": "kunde inte läsa artikeln"
   },
   {
@@ -106,6 +134,24 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Tidigare landslagsspelare hittad död",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/tidigare-landslagsspelare-hittad-dod/",
+   "datum": "2026-12-07",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Krockar med domaren – stängs av tre matcher",
+   "lank": "https://www.expressen.se/tv/sport/hockey/krockar-med-domaren-stangs-av-tre-matcher/",
+   "datum": "2026-12-07",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "100 år av fotbollshistoria – jämnas med marken",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/100-ar-av-fotbollshistoria-jamnas-med-marken/",
+   "datum": "2026-12-07",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Kaoset i Manchester: ”Finns ingen mer fucked upp plats”",
    "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/kaoset-i-manchester-finns-ingen-mer-fucked-upp-plats/",
@@ -201,34 +247,25 @@
    "lank": "https://www.expressen.se/tv/sport/fotboll/premier-league/fansen-rasande-stoppar-uniteds-spelarbuss/",
    "datum": "2026-12-05",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Linn Svahn historisk: ”Ingen annan bryr sig”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/linn-svahn-historisk-ingen-annan-bryr-sig/",
-   "datum": "2026-12-05",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Vem i landslaget skulle göra bäst ifrån sig på Harvard?",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/vem-i-landslaget-skulle-gora-bast-ifran-sig-pa-harvard/",
-   "datum": "2026-12-05",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Expressen Fotbolls tips inför Stryktipset 5 december",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/expressen-fotbolls-tips-infor-stryktipset-5-december/",
-   "datum": "2026-12-05",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
   {
-   "kalla": "Ystads Allehanda",
-   "rubrik": "Diskuskastaren Ricky Bruch: ”Skulle vara bäst i allting”",
-   "lank": "https://www.ystadsallehanda.se/familj/diskus-ikonen-ricky-bruch-skulle-vara-bast-i-allting/",
-   "datum": "2026-12-05",
+   "kalla": "TV4 Nyheterna",
+   "rubrik": "Efter VM-succén – så laddar Vanessa Kamga inför OS",
+   "lank": "https://www.tv4.se/klipp/va/61718c1831ff7bab27eb/efter-vm-succen-sa-laddar-vanessa-kamga-infor-os",
+   "datum": "2026-12-07",
    "hittad_via": [
-    "allmän"
+    "lyftare (bara namn)"
+   ]
+  },
+  {
+   "kalla": "Borås Tidning",
+   "rubrik": "Målfest för Fristad hemma mot IBK Vänersborg",
+   "lank": "https://www.bt.se/sport/fristad-utklassade-ibk-vanersborg-pa-hemmaplan/",
+   "datum": "2026-12-06",
+   "hittad_via": [
+    "lyftare (bara namn)"
    ]
   },
   {
@@ -243,19 +280,10 @@
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Hela Sverige har bidragit – 71,5 miljoner kronor till Musikhjälpen",
-   "lank": "https://press.sverigesradio.se/post/hela-sverige-har-bidragit-71-5-miljoner-kronor-till-musikhjalpen",
-   "datum": "2026-12-06",
+   "lank": "https://om.sverigesradio.se/post/hela-sverige-har-bidragit-71-5-miljoner-kronor-till-musikhjalp-1",
+   "datum": "2026-12-07",
    "hittad_via": [
     "Sveriges Radio: Ahlm"
-   ]
-  },
-  {
-   "kalla": "sport-liga.net",
-   "rubrik": "Biathlon. Women’s Relay, ONLINE broadcast of the World Cup in Hochfilzen, Austria: where to watch today",
-   "lank": "https://sport-liga.net/en/biathlon-womens-relay-online-broadcast-of-the-world-cup-in-hochfilzen-austria-where-to-watch-today/",
-   "datum": "2026-12-06",
-   "hittad_via": [
-    "utländsk"
    ]
   }
  ],
