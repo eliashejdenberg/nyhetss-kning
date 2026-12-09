@@ -1,30 +1,27 @@
 {
- "skapad": "2026-12-09T06:52+01:00",
- "sokningar": 118,
+ "skapad": "2026-12-09T16:12+01:00",
+ "sokningar": 119,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
-   "kalla": "Falköpings Tidning",
-   "rubrik": "Två FAIK:are lyste klarast vid junior-SM",
-   "lank": "https://www.falkopingstidning.se/sport/romeo-och-fanny-lyste-klarast-vid-junior-sm-i-goteborg/",
-   "datum": "2026-12-08",
+   "kalla": "Sveriges Radio",
+   "rubrik": "Axel Millroth från Uppsala siktar mot OS i Sydney 2032",
+   "lank": "https://www.sverigesradio.se/artikel/axel-millroth-fran-uppsala-siktar-mot-os-i-sydney-2032",
+   "datum": "2026-12-09",
    "hittad_via": [
     "mästerskap",
     "lyftare",
-    "lyftare (bara namn)"
+    "lyftare (bara namn)",
+    "Sveriges Radio",
+    "Sveriges Radio: Millroth"
    ],
    "sprak": "",
-   "las": true,
+   "las": false,
    "media": [],
    "namn": [
-    "Fanny Köhler",
-    "Simon Lang",
-    "Romeo Vergara"
+    "Axel Millroth"
    ],
-   "ingress": "Det var två lyftare från Falköpings AIK som blev de stora namnen vid junior-SM i Göteborg den gångna helgen.",
-   "utdrag": "…att din app ska fortsätta fungera som det är tänkt behöver du uppdatera till nyaste versionen. Klicka på knappen för att uppdatera! Uppdatera nu! Annons Annons Annons Det var två lyftare från Falköpings AIK som blev de stora namnen vid junior-SM i Göteborg den gångna helgen. Tillsammans tog Romeo Vergara och Fanny Köhler fem guld och ett silver. Olof Darius Text O…",
-   "sportord_i_texten": 10,
-   "hint": "trolig"
+   "hint": "kunde inte läsa artikeln"
   },
   {
    "kalla": "Sveriges Radio",
@@ -68,10 +65,59 @@
    "utdrag": "Before the basketball game, athletes were congratulated on their success in the world weightlifting championship — News — Ventspils Home Current events City Before the basketball game, athletes were congratulated on their success in the world weightlifting championship seriousne…",
    "sportord_i_texten": 11,
    "hint": "trolig"
+  },
+  {
+   "kalla": "Armenpress",
+   "rubrik": "Football Federation announces 2026 Futsal Player and Coach of the Year winners",
+   "lank": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6MnBrMVdrWHFpQU1fSmFOa1pVZTZUMUYtb19tUmc2VDZEMEhIOElVU2pzYXRSaC1fUmVrYTFZUGVkMGlwS3NSc1V3Q3VIeTU3RmNENzVCNNIBV0FVX3lxTFB6MnBrMVdrWHFpQU1fSmFOa1pVZTZUMUYtb19tUmc2VDZEMEhIOElVU2pzYXRSaC1fUmVrYTFZUGVkMGlwS3NSc1V3Q3VIeTU3RmNENzVCNA?oc=5",
+   "datum": "2026-12-08",
+   "hittad_via": [
+    "utländsk"
+   ],
+   "sprak": "ENGELSKA",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Kommer Ivar Stenberg att gå om Mats Sundin? ",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/kommer-ivar-stenberg-att-ga-om-mats-sundin-/",
+   "datum": "2026-12-09",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Ivar Stenberg kommer bräcka Sudden",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/ivar-stenberg-kommer-bracka-sudden/",
+   "datum": "2026-12-09",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Avråder stjärnan från AIK-flytt: ”Håll dig borta från Karlberg”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/avrader-stjarnan-fran-aik-flytt-hall-dig-borta-fran-karlberg/",
+   "datum": "2026-12-09",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Gabriel Kohonen: ”Det ligger varmt om hjärtat”",
+   "lank": "https://www.expressen.se/tv/sport/innebandy/gabriel-kohonen-det-ligger-varmt-om-hjartat/",
+   "datum": "2026-12-09",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Förvåningen: Dyker upp i Frölundatröja",
+   "lank": "https://www.expressen.se/tv/sport/hockey/forvaningen-dyker-upp-i-frolundatroja/",
+   "datum": "2026-12-09",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Hockeyspelare utnyttjade av svensk: ”Obehagligt”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeyspelare-utnyttjade-av-svensk-obehagligt/",
+   "datum": "2026-12-09",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Moa Ilar inför snökaoset i Davos och loppet hon aldrig ville åka igen",
    "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/moa-ilar-infor-snokaoset-i-davos-och-loppet-hon-aldrig-ville-aka-igen/",
@@ -155,36 +201,6 @@
    "lank": "https://www.expressen.se/tv/sport/trav/miljardarens-nya-hobby-sla-lennart/",
    "datum": "2026-12-06",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "De ställs Potters landslag mot i EM-kvalet",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/de-stalls-potters-landslag-mot-i-em-kvalet/",
-   "datum": "2026-12-06",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Skidsnack: Sågar bilderna på norska stjärnan: ”Idiotiskt”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/skidsnack-sagar-bilderna-panorska-stjarnan-idiotiskt/",
-   "datum": "2026-12-06",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Höjdpunkter Örgryte – Varberg: 3-1",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/highlights/hojdpunkter-orgryte-varberg-3-1/",
-   "datum": "2026-12-06",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Dubbla kraschen: ”Det var skitkul”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/dubbla-kraschen-det-var-skitkul/",
-   "datum": "2026-12-06",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Här smäller det utanför spelarens bostad inför ödeskvalet",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/har-smaller-det-utanfor-spelarens-bostad-infor-odeskvalet/",
-   "datum": "2026-12-06",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
@@ -193,15 +209,6 @@
    "rubrik": "Efter VM-succén – så laddar Vanessa Kamga inför OS",
    "lank": "https://www.tv4.se/klipp/va/61718c1831ff7bab27eb/efter-vm-succen-sa-laddar-vanessa-kamga-infor-os",
    "datum": "2026-12-07",
-   "hittad_via": [
-    "lyftare (bara namn)"
-   ]
-  },
-  {
-   "kalla": "Borås Tidning",
-   "rubrik": "Målfest för Fristad hemma mot IBK Vänersborg",
-   "lank": "https://www.bt.se/sport/fristad-utklassade-ibk-vanersborg-pa-hemmaplan/",
-   "datum": "2026-12-06",
    "hittad_via": [
     "lyftare (bara namn)"
    ]
@@ -231,24 +238,6 @@
    "datum": "2026-12-07",
    "hittad_via": [
     "Sveriges Radio: Ahlm"
-   ]
-  },
-  {
-   "kalla": "Armenpress",
-   "rubrik": "Football Federation announces 2026 Futsal Player and Coach of the Year winners",
-   "lank": "https://armenpress.am/en/article/1267746/amp",
-   "datum": "2026-12-08",
-   "hittad_via": [
-    "utländsk"
-   ]
-  },
-  {
-   "kalla": "sport-liga.net",
-   "rubrik": "Biathlon. Women’s Relay, ONLINE broadcast of the World Cup in Hochfilzen, Austria: where to watch today",
-   "lank": "https://sport-liga.net/en/biathlon-womens-relay-online-broadcast-of-the-world-cup-in-hochfilzen-austria-where-to-watch-today/",
-   "datum": "2026-12-06",
-   "hittad_via": [
-    "utländsk"
    ]
   }
  ],
