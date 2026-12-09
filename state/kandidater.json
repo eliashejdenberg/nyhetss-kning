@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-08T14:33+01:00",
+ "skapad": "2026-12-09T06:52+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -41,19 +41,6 @@
   },
   {
    "kalla": "Sveriges Radio",
-   "rubrik": "Sveriges Radio-bloggen: P3-lyssningen toppar när Musikhjälpen engagerade för psykisk hälsa i krig och kris",
-   "lank": "https://om.sverigesradio.se/post/sveriges-radio-bloggen-p3-lyssningen-toppar-nar-musikhjalpen-eng",
-   "datum": "2026-12-08",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
    "rubrik": "Direktrapport | Senaste nytt om läget i Jämtland",
    "lank": "https://www.sverigesradio.se/artikel/direktrapport-senaste-nytt-om-laget-i-jamtland",
    "datum": "2026-12-08",
@@ -67,67 +54,48 @@
    "liveflode": true
   },
   {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Hela Sverige har bidragit – 71,5 miljoner kronor till Musikhjälpen",
-   "lank": "https://om.sverigesradio.se/post/hela-sverige-har-bidragit-71-5-miljoner-kronor-till-musikhjalp-1",
-   "datum": "2026-12-07",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
    "kalla": "Ventspils",
-   "rubrik": "Before the basketball game, athletes will be congratulated for their success in the world weightlifting championship.",
-   "lank": "https://www.ventspils.lv/en/jaunumi/pilseta/pirms-basketbola-speles-sveiks-sportistus-par-panakumiem-pasaules-cempionata-svarbumbu-celsana/",
-   "datum": "2026-12-07",
+   "rubrik": "Before the basketball game, athletes were congratulated on their success in the world weightlifting championship",
+   "lank": "https://www.ventspils.lv/en/jaunumi/pilseta/pirms-basketbola-speles-sveica-sportistus-par-panakumiem-pasaules-cempionata-svarbumbu-celsana/",
+   "datum": "2026-12-08",
    "hittad_via": [
     "utländsk"
    ],
    "sprak": "ENGELSKA",
    "las": true,
    "media": [],
-   "ingress": "Cash prizes will be awarded to:",
-   "utdrag": "Before the basketball game, athletes will be congratulated for their success in the world weightlifting championship — News — Ventspils Home Current events City Before the basketball game, athletes will be congratulated for their success in the world weightlifting championship. seri…",
+   "ingress": "The following were honored with cash prizes:",
+   "utdrag": "Before the basketball game, athletes were congratulated on their success in the world weightlifting championship — News — Ventspils Home Current events City Before the basketball game, athletes were congratulated on their success in the world weightlifting championship seriousne…",
    "sportord_i_texten": 11,
    "hint": "trolig"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Hårdrock i P4 Extramaterial",
-   "lank": "https://www.sverigesradio.se/avsnitt/hardrock-i-p4-extramaterial--10",
-   "datum": "2026-12-06",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [
-    "LJUD"
-   ],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Hårdrock i P4 Gör plats för hårdrockens starkaste sångare",
-   "lank": "https://www.sverigesradio.se/avsnitt/hardrock-i-p4-gor-plats-for-hardrockens-starkaste-sangare",
-   "datum": "2026-12-05",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [
-    "LJUD"
-   ],
-   "hint": "kunde inte läsa artikeln"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Moa Ilar inför snökaoset i Davos och loppet hon aldrig ville åka igen",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/moa-ilar-infor-snokaoset-i-davos-och-loppet-hon-aldrig-ville-aka-igen/",
+   "datum": "2026-12-09",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Höjdpunkter Sandviken – Edsbyn: 9–1",
+   "lank": "https://www.expressen.se/tv/sport/bandy/hojdpunkter-sandviken-edsbyn-9-1/",
+   "datum": "2026-12-08",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Här är domstolen bakom kaoset – skakas av dolda lyxresorna",
+   "lank": "https://www.expressen.se/tv/sport/hockey/har-ar-domstolen-bakom-kaoset-skakas-av-dolda-lyxresorna/",
+   "datum": "2026-12-08",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Kuskens pik mot ägarna – valde SHL före V75: ”De kan avgå”",
+   "lank": "https://www.expressen.se/tv/sport/trav/kuskens-pik-mot-agarna-valde-shl-fore-v75-de-kan-avga/",
+   "datum": "2026-12-08",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Sågar tidigare MFF-ledningen: “Kalkyler som ett dagisbarn kunde se igenom”",
    "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/sagar-tidigare-mff-ledningen-kalkyler-som-ett-dagisbarn-kunde-se-igenom/",
@@ -217,30 +185,6 @@
    "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/har-smaller-det-utanfor-spelarens-bostad-infor-odeskvalet/",
    "datum": "2026-12-06",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Northug: ”Om någon vill ge mig fler blåtiror, välkommen Calle”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/northug-om-nagon-vill-ge-mig-fler-blatiror-valkommen-calle/",
-   "datum": "2026-12-06",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Julen (eller Expressen) kom tidigt till Jonathan Dahlén i Schweiz",
-   "lank": "https://www.expressen.se/tv/sport/hockey/julen-eller-expressen-kom-tidigt-till-jonathan-dahlen-i-schweiz/",
-   "datum": "2026-12-06",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hyllar Milan Sundström: ”Har inte ord nog”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hyllar-milan-sundstrom-har-inte-ord-nog/",
-   "datum": "2026-12-06",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "VM-platsen säkrad: ”De yngre får steppa upp”",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/landslaget/vm-platsen-sakrad-de-yngre-far-steppa-upp/",
-   "datum": "2026-12-05",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
@@ -269,6 +213,33 @@
    "datum": "2026-12-06",
    "hittad_via": [
     "lyftare (bara namn)"
+   ]
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Sveriges Radio-bloggen: P3-lyssningen toppar när Musikhjälpen engagerade för psykisk hälsa i krig och kris",
+   "lank": "https://om.sverigesradio.se/post/sveriges-radio-bloggen-p3-lyssningen-toppar-nar-musikhjalpen-eng",
+   "datum": "2026-12-08",
+   "hittad_via": [
+    "Sveriges Radio: Ahlm"
+   ]
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Hela Sverige har bidragit – 71,5 miljoner kronor till Musikhjälpen",
+   "lank": "https://om.sverigesradio.se/post/hela-sverige-har-bidragit-71-5-miljoner-kronor-till-musikhjalp-1",
+   "datum": "2026-12-07",
+   "hittad_via": [
+    "Sveriges Radio: Ahlm"
+   ]
+  },
+  {
+   "kalla": "Armenpress",
+   "rubrik": "Football Federation announces 2026 Futsal Player and Coach of the Year winners",
+   "lank": "https://armenpress.am/en/article/1267746/amp",
+   "datum": "2026-12-08",
+   "hittad_via": [
+    "utländsk"
    ]
   },
   {
