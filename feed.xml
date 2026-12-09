@@ -6,7 +6,15 @@
 <atom:link href="https://eliashejdenberg.github.io/nyhetss-kning/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daglig bevakning av svensk tyngdlyftning i svenska och utländska redaktionella medier.</description>
 <language>sv</language>
-<lastBuildDate>Wed, 09 Dec 2026 05:53:03 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 14:56:22 +0000</lastBuildDate>
+<item>
+<title>Starkt år för 17-årige Axel – siktar mot OS 2032</title>
+<link>https://www.sverigesradio.se/artikel/9358046</link>
+<guid isPermaLink="false">Sveriges Radio|Starkt år för 17-årige Axel – siktar mot OS 2032</guid>
+<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<source url="https://eliashejdenberg.github.io/nyhetss-kning/">Sveriges Radio (LJUD)</source>
+<description>Sveriges Radio (LJUD) – P4 Uppland. 17-årige tyngdlyftaren Axel Millroth från Uppsala har bland annat tagit guld på ungdoms-SM och satt nordiska ungdomsrekord det senaste året. Målet är OS i Brisbane 2032.</description>
+</item>
 <item>
 <title>Två FAIK:are lyste klarast vid junior-SM</title>
 <link>https://www.falkopingstidning.se/sport/romeo-och-fanny-lyste-klarast-vid-junior-sm-i-goteborg/</link>
@@ -238,14 +246,6 @@
 <pubDate>Mon, 26 Oct 2026 06:00:00 +0000</pubDate>
 <source url="https://eliashejdenberg.github.io/nyhetss-kning/">Expressen</source>
 <description>Expressen</description>
-</item>
-<item>
-<title>Somar Al Naher: Min älskade sport släpper in Putin i värmen</title>
-<link>https://www.etc.se/ledare/min-aelskade-sport-slaepper-in-putin-i-vaermen</link>
-<guid isPermaLink="false">ETC.se|Somar Al Naher: Min älskade sport släpper in Putin i värmen</guid>
-<pubDate>Mon, 26 Oct 2026 06:00:00 +0000</pubDate>
-<source url="https://eliashejdenberg.github.io/nyhetss-kning/">ETC.se</source>
-<description>ETC.se – Krönika.</description>
 </item>
 </channel>
 </rss>
