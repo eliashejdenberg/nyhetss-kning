@@ -6,7 +6,15 @@
 <atom:link href="https://eliashejdenberg.github.io/nyhetss-kning/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daglig bevakning av svensk tyngdlyftning i svenska och utländska redaktionella medier.</description>
 <language>sv</language>
-<lastBuildDate>Tue, 08 Dec 2026 17:33:31 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 05:53:03 +0000</lastBuildDate>
+<item>
+<title>Två FAIK:are lyste klarast vid junior-SM</title>
+<link>https://www.falkopingstidning.se/sport/romeo-och-fanny-lyste-klarast-vid-junior-sm-i-goteborg/</link>
+<guid isPermaLink="false">Falköpings Tidning|Två FAIK:are lyste klarast vid junior-SM</guid>
+<pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+<source url="https://eliashejdenberg.github.io/nyhetss-kning/">Falköpings Tidning</source>
+<description>Falköpings Tidning – Romeo Vergara och Fanny Köhler från Falköpings AIK tog tillsammans fem guld och ett silver vid junior-SM i Göteborg.</description>
+</item>
 <item>
 <title>Lokala nyheter Småland: Clara Adriansson från Kalmar vann junior-SM i tyngdlyftning</title>
 <link>https://www.svtplay.se/video/K5dn6aa/lokala-nyheter-smaland/idag-09-33</link>
@@ -238,14 +246,6 @@
 <pubDate>Mon, 26 Oct 2026 06:00:00 +0000</pubDate>
 <source url="https://eliashejdenberg.github.io/nyhetss-kning/">ETC.se</source>
 <description>ETC.se – Krönika.</description>
-</item>
-<item>
-<title>VM till Ryssland: ”Propagandacirkus”</title>
-<link>https://www.etc.se/inrikes/vm-till-ryssland-propagandacirkus</link>
-<guid isPermaLink="false">ETC.se|VM till Ryssland: ”Propagandacirkus”</guid>
-<pubDate>Mon, 26 Oct 2026 06:00:00 +0000</pubDate>
-<source url="https://eliashejdenberg.github.io/nyhetss-kning/">ETC.se</source>
-<description>ETC.se – Intervju med Helene Johage om att Ryssland får VM i tyngdlyftning 2030.</description>
 </item>
 </channel>
 </rss>
