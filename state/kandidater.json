@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-10T06:52+01:00",
- "sokningar": 119,
+ "skapad": "2026-12-10T18:04+01:00",
+ "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
@@ -50,26 +50,34 @@
    "media": [],
    "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
    "liveflode": true
-  },
-  {
-   "kalla": "Ventspils",
-   "rubrik": "Before the basketball game, athletes were congratulated on their success in the world weightlifting championship",
-   "lank": "https://www.ventspils.lv/en/jaunumi/pilseta/pirms-basketbola-speles-sveica-sportistus-par-panakumiem-pasaules-cempionata-svarbumbu-celsana/",
-   "datum": "2026-12-08",
-   "hittad_via": [
-    "utländsk"
-   ],
-   "sprak": "ENGELSKA",
-   "las": true,
-   "media": [],
-   "ingress": "The following were honored with cash prizes:",
-   "utdrag": "Before the basketball game, athletes were congratulated on their success in the world weightlifting championship — News — Ventspils Home Current events City Before the basketball game, athletes were congratulated on their success in the world weightlifting championship seriousne…",
-   "sportord_i_texten": 11,
-   "hint": "trolig"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Sågningen av Tony Gustavsson: ”Ingenting har varit särskilt bra”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/sagningen-av-tony-gustavsson-ingenting-har-varit-sarskilt-bra/",
+   "datum": "2026-12-10",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Arsenals kollaps mot Real sätter spår: ”Ballongen sprack”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/arsenals-kollaps-mot-real-satter-spar-ballongen-sprack/",
+   "datum": "2026-12-10",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Studentens AI-mall gav miljonvinst: ”Mall i Excel”",
+   "lank": "https://www.expressen.se/tv/sport/trav/studentens-ai-mall-gav-miljonvinst-mall-i-excel/",
+   "datum": "2026-12-10",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Edvinssons drag – tog ut hela laget på middag",
+   "lank": "https://www.expressen.se/tv/sport/hockey/edvinssons-drag-tog-ut-hela-laget-pa-middag/",
+   "datum": "2026-12-10",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "CS-laget tvingas bänka hela laget ",
    "lank": "https://www.expressen.se/tv/sport/e-sport/cs-laget-tvingas-banka-hela-laget-/",
@@ -165,42 +173,9 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/krockar-med-domaren-stangs-av-tre-matcher/",
    "datum": "2026-12-07",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "100 år av fotbollshistoria – jämnas med marken",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/100-ar-av-fotbollshistoria-jamnas-med-marken/",
-   "datum": "2026-12-07",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Kaoset i Manchester: ”Finns ingen mer fucked upp plats”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/kaoset-i-manchester-finns-ingen-mer-fucked-upp-plats/",
-   "datum": "2026-12-07",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "“Vad fan glor ni på? Har ni ingen tv hemma?”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/vad-fan-glor-ni-pa-har-ni-ingen-tv-hemma/",
-   "datum": "2026-12-07",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Målvakten gjorde mål – blir historisk",
-   "lank": "https://www.expressen.se/tv/sport/hockey/shl/malvakten-gjorde-mal-blir-historisk/",
-   "datum": "2026-12-07",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
-  {
-   "kalla": "TV4 Nyheterna",
-   "rubrik": "Efter VM-succén – så laddar Vanessa Kamga inför OS",
-   "lank": "https://www.tv4.se/klipp/va/61718c1831ff7bab27eb/efter-vm-succen-sa-laddar-vanessa-kamga-infor-os",
-   "datum": "2026-12-07",
-   "hittad_via": [
-    "lyftare (bara namn)"
-   ]
-  },
   {
    "kalla": "TV4 Nyheterna",
    "rubrik": "Jennifer Andersson - \"Du finns inom mig - Tarzan\" (Videoaudition Idol 2016)",
@@ -215,15 +190,6 @@
    "rubrik": "Sveriges Radio-bloggen: P3-lyssningen toppar när Musikhjälpen engagerade för psykisk hälsa i krig och kris",
    "lank": "https://om.sverigesradio.se/post/sveriges-radio-bloggen-p3-lyssningen-toppar-nar-musikhjalpen-eng",
    "datum": "2026-12-08",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ]
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Hela Sverige har bidragit – 71,5 miljoner kronor till Musikhjälpen",
-   "lank": "https://om.sverigesradio.se/post/hela-sverige-har-bidragit-71-5-miljoner-kronor-till-musikhjalp-1",
-   "datum": "2026-12-07",
    "hittad_via": [
     "Sveriges Radio: Ahlm"
    ]
