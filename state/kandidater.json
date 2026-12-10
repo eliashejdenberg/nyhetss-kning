@@ -1,14 +1,15 @@
 {
- "skapad": "2026-12-09T16:12+01:00",
+ "skapad": "2026-12-10T06:52+01:00",
  "sokningar": 119,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
    "kalla": "Sveriges Radio",
-   "rubrik": "Axel Millroth från Uppsala siktar mot OS i Sydney 2032",
+   "rubrik": "Axel Millroth från Uppsala siktar mot OS 2032",
    "lank": "https://www.sverigesradio.se/artikel/axel-millroth-fran-uppsala-siktar-mot-os-i-sydney-2032",
    "datum": "2026-12-09",
    "hittad_via": [
+    "allmän",
     "mästerskap",
     "lyftare",
     "lyftare (bara namn)",
@@ -65,23 +66,16 @@
    "utdrag": "Before the basketball game, athletes were congratulated on their success in the world weightlifting championship — News — Ventspils Home Current events City Before the basketball game, athletes were congratulated on their success in the world weightlifting championship seriousne…",
    "sportord_i_texten": 11,
    "hint": "trolig"
-  },
-  {
-   "kalla": "Armenpress",
-   "rubrik": "Football Federation announces 2026 Futsal Player and Coach of the Year winners",
-   "lank": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6MnBrMVdrWHFpQU1fSmFOa1pVZTZUMUYtb19tUmc2VDZEMEhIOElVU2pzYXRSaC1fUmVrYTFZUGVkMGlwS3NSc1V3Q3VIeTU3RmNENzVCNNIBV0FVX3lxTFB6MnBrMVdrWHFpQU1fSmFOa1pVZTZUMUYtb19tUmc2VDZEMEhIOElVU2pzYXRSaC1fUmVrYTFZUGVkMGlwS3NSc1V3Q3VIeTU3RmNENzVCNA?oc=5",
-   "datum": "2026-12-08",
-   "hittad_via": [
-    "utländsk"
-   ],
-   "sprak": "ENGELSKA",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "CS-laget tvingas bänka hela laget ",
+   "lank": "https://www.expressen.se/tv/sport/e-sport/cs-laget-tvingas-banka-hela-laget-/",
+   "datum": "2026-12-09",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Kommer Ivar Stenberg att gå om Mats Sundin? ",
    "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/kommer-ivar-stenberg-att-ga-om-mats-sundin-/",
@@ -195,12 +189,6 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/shl/malvakten-gjorde-mal-blir-historisk/",
    "datum": "2026-12-07",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Miljardärens nya hobby: ”Slå Lennart”",
-   "lank": "https://www.expressen.se/tv/sport/trav/miljardarens-nya-hobby-sla-lennart/",
-   "datum": "2026-12-06",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
@@ -214,10 +202,10 @@
    ]
   },
   {
-   "kalla": "Borås Tidning",
-   "rubrik": "Lite böter skrämmer inte Boråslagets poänggörare",
-   "lank": "https://www.bt.se/sport/lite-boter-skrammer-inte-fristads-skyttedrottning/",
-   "datum": "2026-12-06",
+   "kalla": "TV4 Nyheterna",
+   "rubrik": "Jennifer Andersson - \"Du finns inom mig - Tarzan\" (Videoaudition Idol 2016)",
+   "lank": "https://www.tv4.se/klipp/va/20241298/jennifer-andersson-du-finns-inom-mig-tarzan-videoaudition-idol-2016",
+   "datum": "2026-12-08",
    "hittad_via": [
     "lyftare (bara namn)"
    ]
@@ -238,6 +226,15 @@
    "datum": "2026-12-07",
    "hittad_via": [
     "Sveriges Radio: Ahlm"
+   ]
+  },
+  {
+   "kalla": "Armenpress",
+   "rubrik": "Football Federation announces 2026 Futsal Player and Coach of the Year winners",
+   "lank": "https://armenpress.am/en/article/1267746/amp",
+   "datum": "2026-12-08",
+   "hittad_via": [
+    "utländsk"
    ]
   }
  ],
