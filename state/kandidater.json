@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-10T18:04+01:00",
+ "skapad": "2026-12-11T06:54+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -23,37 +23,16 @@
     "Axel Millroth"
    ],
    "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Sandra Näslund hakar på grabbarna i skidbacken",
-   "lank": "https://www.sverigesradio.se/artikel/sandra-naslund-jagar-dubbel-och-herrar-far-man-onska-sa",
-   "datum": "2026-12-08",
-   "hittad_via": [
-    "Sveriges Radio"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Direktrapport | Senaste nytt om läget i Jämtland",
-   "lank": "https://www.sverigesradio.se/artikel/direktrapport-senaste-nytt-om-laget-i-jamtland",
-   "datum": "2026-12-08",
-   "hittad_via": [
-    "Sveriges Radio: Nordgren"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
-   "liveflode": true
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Bisarra scenerna: Sexljud under presskonferensen ",
+   "lank": "https://www.expressen.se/tv/sport/bisarra-scenerna-sexljud-under-presskonferensen-/",
+   "datum": "2026-12-10",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Sågningen av Tony Gustavsson: ”Ingenting har varit särskilt bra”",
    "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/sagningen-av-tony-gustavsson-ingenting-har-varit-sarskilt-bra/",
@@ -160,18 +139,6 @@
    "rubrik": " Rasar mot tidigare Malmöledningen: ”Har ljugit”",
    "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/-rasar-mot-tidigare-malmoledningen-har-ljugit/",
    "datum": "2026-12-08",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Tidigare landslagsspelare hittad död",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/tidigare-landslagsspelare-hittad-dod/",
-   "datum": "2026-12-07",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Krockar med domaren – stängs av tre matcher",
-   "lank": "https://www.expressen.se/tv/sport/hockey/krockar-med-domaren-stangs-av-tre-matcher/",
-   "datum": "2026-12-07",
    "nämner_tyngdlyftning": false
   }
  ],
