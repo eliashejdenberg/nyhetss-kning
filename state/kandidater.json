@@ -1,15 +1,27 @@
 {
- "skapad": "2026-12-11T06:54+01:00",
+ "skapad": "2026-12-11T19:29+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Jämtlands gymnasium lussar i kyrkan sedan över 30 år",
+   "lank": "https://www.sverigesradio.se/artikel/jamtlands-gymnasium-lussar-i-kyrkan-sedan-over-30-ar",
+   "datum": "2026-12-11",
+   "hittad_via": [
+    "Sveriges Radio: Bergkvist"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Axel Millroth från Uppsala siktar mot OS 2032",
    "lank": "https://www.sverigesradio.se/artikel/axel-millroth-fran-uppsala-siktar-mot-os-i-sydney-2032",
    "datum": "2026-12-09",
    "hittad_via": [
-    "allmän",
     "mästerskap",
     "lyftare",
     "lyftare (bara namn)",
@@ -27,6 +39,42 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Publikfiasko i Polen: ”Besviken”",
+   "lank": "https://www.expressen.se/tv/sport/handboll/publikfiasko-i-polen-besviken/",
+   "datum": "2026-12-11",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Draget inför stormötet på Stryktipset: ”Ta bort krysset”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/draget-infor-stormotet-pa-stryktipset-ta-bort-krysset/",
+   "datum": "2026-12-11",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Statistiken avslöjar storklubbarna: “Ett fruktansvärt underbetyg”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/statistiken-avslojar-storklubbarna-ett-fruktansvart-underbetyg/",
+   "datum": "2026-12-11",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Rönnberg är redo om Tre Kronor ringer",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/ronnberg-ar-redo-om-tre-kronor-ringer/",
+   "datum": "2026-12-11",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Hockeybilen: Roger Rönnbergs löfte till Tre Kronor",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hockeybilen-roger-ronnbergs-lofte-till-tre-kronor/",
+   "datum": "2026-12-11",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Guldhjälten hyllar svenska traditionen: ”Helt besatt”",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/guldhjalten-hyllar-svenska-traditionen-helt-besatt/",
+   "datum": "2026-12-11",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Bisarra scenerna: Sexljud under presskonferensen ",
    "lank": "https://www.expressen.se/tv/sport/bisarra-scenerna-sexljud-under-presskonferensen-/",
@@ -110,66 +158,8 @@
    "lank": "https://www.expressen.se/tv/sport/bandy/hojdpunkter-sandviken-edsbyn-9-1/",
    "datum": "2026-12-08",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Här är domstolen bakom kaoset – skakas av dolda lyxresorna",
-   "lank": "https://www.expressen.se/tv/sport/hockey/har-ar-domstolen-bakom-kaoset-skakas-av-dolda-lyxresorna/",
-   "datum": "2026-12-08",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Kuskens pik mot ägarna – valde SHL före V75: ”De kan avgå”",
-   "lank": "https://www.expressen.se/tv/sport/trav/kuskens-pik-mot-agarna-valde-shl-fore-v75-de-kan-avga/",
-   "datum": "2026-12-08",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Sågar tidigare MFF-ledningen: “Kalkyler som ett dagisbarn kunde se igenom”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/sagar-tidigare-mff-ledningen-kalkyler-som-ett-dagisbarn-kunde-se-igenom/",
-   "datum": "2026-12-08",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Freeskitalangen slog Tjäder - siktar mot OS",
-   "lank": "https://www.expressen.se/tv/sport/vintersport/freeskitalangen-slog-tjader-siktar-mot-os/",
-   "datum": "2026-12-08",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": " Rasar mot tidigare Malmöledningen: ”Har ljugit”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/-rasar-mot-tidigare-malmoledningen-har-ljugit/",
-   "datum": "2026-12-08",
-   "nämner_tyngdlyftning": false
   }
  ],
- "troligen_inte": [
-  {
-   "kalla": "TV4 Nyheterna",
-   "rubrik": "Jennifer Andersson - \"Du finns inom mig - Tarzan\" (Videoaudition Idol 2016)",
-   "lank": "https://www.tv4.se/klipp/va/20241298/jennifer-andersson-du-finns-inom-mig-tarzan-videoaudition-idol-2016",
-   "datum": "2026-12-08",
-   "hittad_via": [
-    "lyftare (bara namn)"
-   ]
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Sveriges Radio-bloggen: P3-lyssningen toppar när Musikhjälpen engagerade för psykisk hälsa i krig och kris",
-   "lank": "https://om.sverigesradio.se/post/sveriges-radio-bloggen-p3-lyssningen-toppar-nar-musikhjalpen-eng",
-   "datum": "2026-12-08",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ]
-  },
-  {
-   "kalla": "Armenpress",
-   "rubrik": "Football Federation announces 2026 Futsal Player and Coach of the Year winners",
-   "lank": "https://armenpress.am/en/article/1267746/amp",
-   "datum": "2026-12-08",
-   "hittad_via": [
-    "utländsk"
-   ]
-  }
- ],
+ "troligen_inte": [],
  "fel": []
 }
