@@ -1,8 +1,37 @@
 {
- "skapad": "2026-12-12T06:53+01:00",
- "sokningar": 118,
+ "skapad": "2026-12-12T18:07+01:00",
+ "sokningar": 119,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Enorma hundar gick i julparad genom Göteborg",
+   "lank": "https://www.sverigesradio.se/artikel/enorma-hundar-gick-i-julparad-genom-goteborg",
+   "datum": "2026-12-12",
+   "hittad_via": [
+    "Sveriges Radio: Ahlm"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Philippine News Agency",
+   "rubrik": "Filipino lifters bag 2 gold, 4 bronze medals at Olympic qualifier",
+   "lank": "https://www.pna.gov.ph/article/filipino-lifters-bag-2-gold-4-bronze-medals-at-olympic-qualifier",
+   "datum": "2026-12-12",
+   "hittad_via": [
+    "utländsk"
+   ],
+   "sprak": "ENGELSKA",
+   "las": true,
+   "media": [],
+   "ingress": "MANILA – The Philippine weightlifting team will come home with six medals from the 1st International Weightlifting Federation (IWF) qualifier for the 2028 Lo...",
+   "utdrag": "…dals at Olympic qualifier | Philippine News Agency SPORTS Filipino lifters bag 2 gold, 4 bronze medals at Olympic qualifier Dec 12, 2026 5:10 PM GMT+8 Rose Jean Ramos and Samahang Weightlifting ng Pilipinas president Monico Puentevella (3rd and 4th from left) with national coaches at the 1st International Weightlifting Federation qualifier for the 2028 Los Angeles Olympi…",
+   "sportord_i_texten": 16,
+   "hint": "trolig"
+  },
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Jämtlands gymnasium lussar i kyrkan sedan över 30 år",
@@ -15,30 +44,28 @@
    "las": false,
    "media": [],
    "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Axel Millroth från Uppsala siktar mot OS 2032",
-   "lank": "https://www.sverigesradio.se/artikel/axel-millroth-fran-uppsala-siktar-mot-os-i-sydney-2032",
-   "datum": "2026-12-09",
-   "hittad_via": [
-    "mästerskap",
-    "lyftare",
-    "lyftare (bara namn)",
-    "Sveriges Radio",
-    "Sveriges Radio: Millroth"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "namn": [
-    "Axel Millroth"
-   ],
-   "hint": "kunde inte läsa artikeln"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Utslagen i sprintkvalet: ”Vill bara härifrån”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/utslagen-i-sprintkvalet-vill-bara-harifran/",
+   "datum": "2026-12-12",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Heinos hockey: Han är spelartypen alla sportchefer borde leta efter!",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/heinos-hockey-han-ar-spelartypen-alla-sportchefer-borde-leta-efter/",
+   "datum": "2026-12-12",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Wassberg säljer pistmaskinen: ”Den är helt okej”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/wassberg-saljer-pistmaskinen-den-ar-helt-okej/",
+   "datum": "2026-12-12",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Skidsnack: Försvunnen efter filmen på lavinen: ”Orolig”",
    "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/skidsnack-forsvunnen-efter-filmen-pa-lavinen-orolig/",
@@ -138,24 +165,6 @@
   {
    "rubrik": "Avråder stjärnan från AIK-flytt: ”Håll dig borta från Karlberg”",
    "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/avrader-stjarnan-fran-aik-flytt-hall-dig-borta-fran-karlberg/",
-   "datum": "2026-12-09",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Gabriel Kohonen: ”Det ligger varmt om hjärtat”",
-   "lank": "https://www.expressen.se/tv/sport/innebandy/gabriel-kohonen-det-ligger-varmt-om-hjartat/",
-   "datum": "2026-12-09",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Förvåningen: Dyker upp i Frölundatröja",
-   "lank": "https://www.expressen.se/tv/sport/hockey/forvaningen-dyker-upp-i-frolundatroja/",
-   "datum": "2026-12-09",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hockeyspelare utnyttjade av svensk: ”Obehagligt”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeyspelare-utnyttjade-av-svensk-obehagligt/",
    "datum": "2026-12-09",
    "nämner_tyngdlyftning": false
   }
