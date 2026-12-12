@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-11T19:29+01:00",
+ "skapad": "2026-12-12T06:53+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -39,6 +39,18 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Skidsnack: Försvunnen efter filmen på lavinen: ”Orolig”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/skidsnack-forsvunnen-efter-filmen-pa-lavinen-orolig/",
+   "datum": "2026-12-11",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Ursäkten – efter svenska succén",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/ursakten-efter-svenska-succen/",
+   "datum": "2026-12-11",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Publikfiasko i Polen: ”Besviken”",
    "lank": "https://www.expressen.se/tv/sport/handboll/publikfiasko-i-polen-besviken/",
@@ -146,20 +158,18 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/hockeyspelare-utnyttjade-av-svensk-obehagligt/",
    "datum": "2026-12-09",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Moa Ilar inför snökaoset i Davos och loppet hon aldrig ville åka igen",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/moa-ilar-infor-snokaoset-i-davos-och-loppet-hon-aldrig-ville-aka-igen/",
-   "datum": "2026-12-09",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Höjdpunkter Sandviken – Edsbyn: 9–1",
-   "lank": "https://www.expressen.se/tv/sport/bandy/hojdpunkter-sandviken-edsbyn-9-1/",
-   "datum": "2026-12-08",
-   "nämner_tyngdlyftning": false
   }
  ],
- "troligen_inte": [],
+ "troligen_inte": [
+  {
+   "kalla": "SVT Nyheter",
+   "rubrik": "Nya landsbygdsministern: Mer måste gå tillbaka till länet",
+   "lank": "https://www.svt.se/nyheter/lokalt/jamtland/nya-landsbygdsministern-mer-maste-ga-tillbaka-till-lanet",
+   "datum": "2026-12-10",
+   "hittad_via": [
+    "mästerskap"
+   ]
+  }
+ ],
  "fel": []
 }
