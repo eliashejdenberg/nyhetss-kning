@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-12T18:07+01:00",
+ "skapad": "2026-12-13T06:53+01:00",
  "sokningar": 119,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -48,6 +48,24 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Förbundskaptenen Thomas Brottman om semifinalen",
+   "lank": "https://www.expressen.se/tv/sport/innebandy/forbundskaptenen-thomas-brottman-om-semifinalen/",
+   "datum": "2026-12-12",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Skidsnack: Kuppen – mitt i natten: ”Kommer ta hus i helvete”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/skidsnack-kuppen-mitt-i-natten-kommer-ta-hus-i-helvete/",
+   "datum": "2026-12-12",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Svahn historisk: ”Om ni får pengar så är väl ni nöjda”",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/svahn-historisk-om-ni-far-pengar-sa-ar-val-ni-nojda/",
+   "datum": "2026-12-12",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Utslagen i sprintkvalet: ”Vill bara härifrån”",
    "lank": "https://www.expressen.se/tv/sport/langdskidor/utslagen-i-sprintkvalet-vill-bara-harifran/",
@@ -143,42 +161,8 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/edvinssons-drag-tog-ut-hela-laget-pa-middag/",
    "datum": "2026-12-10",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "CS-laget tvingas bänka hela laget ",
-   "lank": "https://www.expressen.se/tv/sport/e-sport/cs-laget-tvingas-banka-hela-laget-/",
-   "datum": "2026-12-09",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Kommer Ivar Stenberg att gå om Mats Sundin? ",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/kommer-ivar-stenberg-att-ga-om-mats-sundin-/",
-   "datum": "2026-12-09",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Ivar Stenberg kommer bräcka Sudden",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/ivar-stenberg-kommer-bracka-sudden/",
-   "datum": "2026-12-09",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Avråder stjärnan från AIK-flytt: ”Håll dig borta från Karlberg”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/avrader-stjarnan-fran-aik-flytt-hall-dig-borta-fran-karlberg/",
-   "datum": "2026-12-09",
-   "nämner_tyngdlyftning": false
   }
  ],
- "troligen_inte": [
-  {
-   "kalla": "SVT Nyheter",
-   "rubrik": "Nya landsbygdsministern: Mer måste gå tillbaka till länet",
-   "lank": "https://www.svt.se/nyheter/lokalt/jamtland/nya-landsbygdsministern-mer-maste-ga-tillbaka-till-lanet",
-   "datum": "2026-12-10",
-   "hittad_via": [
-    "mästerskap"
-   ]
-  }
- ],
+ "troligen_inte": [],
  "fel": []
 }
