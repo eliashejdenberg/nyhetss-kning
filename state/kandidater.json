@@ -1,8 +1,21 @@
 {
- "skapad": "2026-12-14T06:54+01:00",
+ "skapad": "2026-12-14T18:47+01:00",
  "sokningar": 119,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Västerbottens-Kuriren",
+   "rubrik": "Har lämnat Umeå: ”Blandade känslor”",
+   "lank": "https://www.vk.se/2026-12-14/dubbla-medaljer-i-lag-sm-kanns-valdigt-bra-d5682",
+   "datum": "2026-12-14",
+   "hittad_via": [
+    "mästerskap"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Lavinartad ökning: Fler transpersoner anmäler diskriminering",
@@ -10,6 +23,19 @@
    "datum": "2026-12-14",
    "hittad_via": [
     "Sveriges Radio"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "LÄRARHANDLEDNING",
+   "lank": "https://www.sverigesradio.se/diverse/appdata/isidor/files/4947/ae7b72ae-5dd2-4319-8cfc-e2585972a993.pdf",
+   "datum": "2026-12-14",
+   "hittad_via": [
+    "Sveriges Radio: Ahlm"
    ],
    "sprak": "",
    "las": false,
@@ -33,21 +59,6 @@
    "hint": "trolig"
   },
   {
-   "kalla": "sport-liga.net",
-   "rubrik": "Biathlon. Women’s mass start, LIVE broadcast of the World Cup in Annecy, France 2026, where to watch",
-   "lank": "https://sport-liga.net/en/biathlon-womens-mass-start-live-broadcast-of-the-world-cup-in-annecy-france-2026-where-to-watch/",
-   "datum": "2026-12-13",
-   "hittad_via": [
-    "utländsk"
-   ],
-   "sprak": "ENGELSKA",
-   "las": true,
-   "media": [],
-   "ingress": "On December 13, at the “Sylvie Becaert” biathlon stadium in Annecy (France), where the 3rd stage of the 2025/26 Biathlon World Cup season is nearing its con",
-   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
-   "liveflode": true
-  },
-  {
    "kalla": "Sveriges Radio",
    "rubrik": "Enorma hundar gick i julparad genom Göteborg",
    "lank": "https://www.sverigesradio.se/artikel/enorma-hundar-gick-i-julparad-genom-goteborg",
@@ -59,36 +70,46 @@
    "las": false,
    "media": [],
    "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Musiken som spelas i P4 – riks och lokalt",
-   "lank": "https://www.sverigesradio.se/artikel/p4s-spellistor-musiken-i-sveriges-storsta-radiokanal",
-   "datum": "2026-12-11",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Jämtlands gymnasium lussar i kyrkan sedan över 30 år",
-   "lank": "https://www.sverigesradio.se/artikel/jamtlands-gymnasium-lussar-i-kyrkan-sedan-over-30-ar",
-   "datum": "2026-12-11",
-   "hittad_via": [
-    "Sveriges Radio: Bergkvist"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Djurgården förlänger med Bo Hegland: ”Signalerar att han inte säljs i vinter”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/djurgarden-forlanger-med-bo-hegland-signalerar-att-han-inte-saljs-i-vinter/",
+   "datum": "2026-12-14",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Olof Mellberg tar över U21: ”Sluta gå till MLS. Alla!”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/olof-mellberg-tar-over-u21-sluta-ga-till-mls-alla/",
+   "datum": "2026-12-14",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Succétränaren går under radarn: ”Får bära mig härifrån”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/succetranaren-gar-under-radarn-far-bara-mig-harifran/",
+   "datum": "2026-12-14",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "SHL:s största (och bästa?) bråkstakar",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/shls-storsta-och-basta-brakstakar/",
+   "datum": "2026-12-14",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Hockeypuls: Roberto Carlos-kroppen",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hockeypuls-roberto-carlos-kroppen/",
+   "datum": "2026-12-14",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Emil Hallqvist-Johansson kan ha gjort sitt i landslaget",
+   "lank": "https://www.expressen.se/tv/sport/innebandy/emil-hallqvist-johansson-kan-ha-gjort-sitt-i-landslaget/",
+   "datum": "2026-12-14",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Golfare döms för misshandel – efter missad putt",
    "lank": "https://www.expressen.se/tv/sport/golf/golfare-doms-for-misshandel-efter-missad-putt/",
@@ -172,45 +193,19 @@
    "lank": "https://www.expressen.se/tv/sport/langdskidor/utslagen-i-sprintkvalet-vill-bara-harifran/",
    "datum": "2026-12-12",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Heinos hockey: Han är spelartypen alla sportchefer borde leta efter!",
-   "lank": "https://www.expressen.se/tv/sport/hockey/shl/heinos-hockey-han-ar-spelartypen-alla-sportchefer-borde-leta-efter/",
-   "datum": "2026-12-12",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Wassberg säljer pistmaskinen: ”Den är helt okej”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/wassberg-saljer-pistmaskinen-den-ar-helt-okej/",
-   "datum": "2026-12-12",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Skidsnack: Försvunnen efter filmen på lavinen: ”Orolig”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/skidsnack-forsvunnen-efter-filmen-pa-lavinen-orolig/",
-   "datum": "2026-12-11",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Ursäkten – efter svenska succén",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/ursakten-efter-svenska-succen/",
-   "datum": "2026-12-11",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Publikfiasko i Polen: ”Besviken”",
-   "lank": "https://www.expressen.se/tv/sport/handboll/publikfiasko-i-polen-besviken/",
-   "datum": "2026-12-11",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Draget inför stormötet på Stryktipset: ”Ta bort krysset”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/draget-infor-stormotet-pa-stryktipset-ta-bort-krysset/",
-   "datum": "2026-12-11",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
+  {
+   "kalla": "Åbo Underrättelser",
+   "rubrik": "Pargaskillen Lukas, 13, knep VM-silver i Skottland",
+   "lank": "https://www.abounderrattelser.fi/artikel/pargaskillen-lukas-13-knep-vm-silver-i-skottland/",
+   "datum": "2026-12-14",
+   "hittad_via": [
+    "allmän",
+    "mästerskap"
+   ]
+  },
   {
    "kalla": "TV4 Nyheterna",
    "rubrik": "Jennifer Andersson - \"Du finns inom mig - Tarzan\" (Videoaudition Idol 2016)",
