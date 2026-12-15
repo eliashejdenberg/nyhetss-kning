@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-15T06:54+01:00",
- "sokningar": 119,
+ "skapad": "2026-12-15T22:57+01:00",
+ "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
@@ -17,25 +17,26 @@
    "hint": "kunde inte läsa artikeln"
   },
   {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Senaste nytt från Kalmar län",
+   "lank": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
+   "datum": "2026-12-15",
+   "hittad_via": [
+    "Sveriges Radio: Koskela"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
+   "liveflode": true
+  },
+  {
    "kalla": "Västerbottens-Kuriren",
    "rubrik": "Har lämnat Umeå: ”Blandade känslor”",
    "lank": "https://www.vk.se/2026-12-14/dubbla-medaljer-i-lag-sm-kanns-valdigt-bra-d5682",
    "datum": "2026-12-14",
    "hittad_via": [
     "mästerskap"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Lavinartad ökning: Fler transpersoner anmäler diskriminering",
-   "lank": "https://www.sverigesradio.se/artikel/fler-transpersoner-anmaler-diskriminering",
-   "datum": "2026-12-14",
-   "hittad_via": [
-    "Sveriges Radio"
    ],
    "sprak": "",
    "las": false,
@@ -56,37 +57,47 @@
    "hint": "kunde inte läsa artikeln"
   },
   {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Enorma hundar gick i julparad genom Göteborg",
-   "lank": "https://www.sverigesradio.se/artikel/enorma-hundar-gick-i-julparad-genom-goteborg",
-   "datum": "2026-12-12",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Philippine News Agency",
-   "rubrik": "Filipino lifters bag 2 gold, 4 bronze medals at Olympic qualifier",
-   "lank": "https://www.pna.gov.ph/article/filipino-lifters-bag-2-gold-4-bronze-medals-at-olympic-qualifier",
-   "datum": "2026-12-12",
+   "kalla": "sport-liga.net",
+   "rubrik": "Biathlon. Women’s mass start, LIVE broadcast of the World Cup in Annecy, France 2026, where to watch",
+   "lank": "https://sport-liga.net/en/biathlon-womens-mass-start-live-broadcast-of-the-world-cup-in-annecy-france-2026-where-to-watch/",
+   "datum": "2026-12-13",
    "hittad_via": [
     "utländsk"
    ],
    "sprak": "ENGELSKA",
    "las": true,
    "media": [],
-   "ingress": "MANILA – The Philippine weightlifting team will come home with six medals from the 1st International Weightlifting Federation (IWF) qualifier for the 2028 Lo...",
-   "utdrag": "…dals at Olympic qualifier | Philippine News Agency SPORTS Filipino lifters bag 2 gold, 4 bronze medals at Olympic qualifier Dec 12, 2026 5:10 PM GMT+8 Rose Jean Ramos and Samahang Weightlifting ng Pilipinas president Monico Puentevella (3rd and 4th from left) with national coaches at the 1st International Weightlifting Federation qualifier for the 2028 Los Angeles Olympi…",
-   "sportord_i_texten": 16,
-   "hint": "trolig"
+   "ingress": "On December 13, at the “Sylvie Becaert” biathlon stadium in Annecy (France), where the 3rd stage of the 2025/26 Biathlon World Cup season is nearing its con",
+   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
+   "liveflode": true
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Tårar efter missad medalj – nära skräll",
+   "lank": "https://www.expressen.se/tv/sport/handboll/tarar-efter-missad-medalj-nara-skrall/",
+   "datum": "2026-12-15",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Floyd Mayweather krävs på 150 miljoner kronor",
+   "lank": "https://www.expressen.se/tv/sport/floyd-mayweather-kravs-pa-150-miljoner-kronor/",
+   "datum": "2026-12-15",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Beskedet till AIK-fansen: ”Bara att ställa in sig på ett nytt mellanår”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/beskedet-till-aik-fansen-bara-att-stalla-in-sig-pa-ett-nytt-mellanar/",
+   "datum": "2026-12-15",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Ritualen innan match: ”Om man ser bra ut spelar man bra”",
+   "lank": "https://www.expressen.se/tv/sport/handboll/ritualen-innan-match-om-man-ser-bra-ut-spelar-man-bra/",
+   "datum": "2026-12-15",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "SVT-experten avslöjar – så får han skidåkarna att prata",
    "lank": "https://www.expressen.se/tv/sport/langdskidor/svt-experten-avslojar-sa-far-han-skidakarna-att-prata/",
@@ -182,32 +193,19 @@
    "lank": "https://www.expressen.se/tv/sport/langdskidor/jatteblundern-gick-i-mal-ett-varv-for-tidigt/",
    "datum": "2026-12-13",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Kärleksboomen: Hel femma på läktaren",
-   "lank": "https://www.expressen.se/tv/sport/innebandy/karleksboomen-hel-femma-pa-laktaren/",
-   "datum": "2026-12-13",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Åsnan Gozo leder Åbys luciatåg 2026",
-   "lank": "https://www.expressen.se/tv/sport/trav/asnan-gozo-leder-abys-luciatag-2026/",
-   "datum": "2026-12-13",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Förbundskaptenen Thomas Brottman om semifinalen",
-   "lank": "https://www.expressen.se/tv/sport/innebandy/forbundskaptenen-thomas-brottman-om-semifinalen/",
-   "datum": "2026-12-12",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Skidsnack: Kuppen – mitt i natten: ”Kommer ta hus i helvete”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/skidsnack-kuppen-mitt-i-natten-kommer-ta-hus-i-helvete/",
-   "datum": "2026-12-12",
-   "nämner_tyngdlyftning": false
   }
  ],
- "troligen_inte": [],
+ "troligen_inte": [
+  {
+   "kalla": "Åbo Underrättelser",
+   "rubrik": "Pargaskillen Lukas, 13, knep VM-silver i Skottland",
+   "lank": "https://www.abounderrattelser.fi/artikel/pargaskillen-lukas-13-knep-vm-silver-i-skottland/",
+   "datum": "2026-12-14",
+   "hittad_via": [
+    "allmän",
+    "mästerskap"
+   ]
+  }
+ ],
  "fel": []
 }
