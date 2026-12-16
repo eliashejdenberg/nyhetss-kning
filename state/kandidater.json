@@ -1,21 +1,8 @@
 {
- "skapad": "2026-12-15T22:57+01:00",
+ "skapad": "2026-12-16T06:54+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Riksförbundet: Backlash i samhället mot transpersoner",
-   "lank": "https://www.sverigesradio.se/artikel/riksforbundet-backlash-i-samhallet-mot-transpersoner",
-   "datum": "2026-12-15",
-   "hittad_via": [
-    "Sveriges Radio"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Senaste nytt från Kalmar län",
@@ -55,25 +42,16 @@
    "las": false,
    "media": [],
    "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "sport-liga.net",
-   "rubrik": "Biathlon. Women’s mass start, LIVE broadcast of the World Cup in Annecy, France 2026, where to watch",
-   "lank": "https://sport-liga.net/en/biathlon-womens-mass-start-live-broadcast-of-the-world-cup-in-annecy-france-2026-where-to-watch/",
-   "datum": "2026-12-13",
-   "hittad_via": [
-    "utländsk"
-   ],
-   "sprak": "ENGELSKA",
-   "las": true,
-   "media": [],
-   "ingress": "On December 13, at the “Sylvie Becaert” biathlon stadium in Annecy (France), where the 3rd stage of the 2025/26 Biathlon World Cup season is nearing its con",
-   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
-   "liveflode": true
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Vallaboden: Calle Halfvarsson med kniven i halsen",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/calle-halfvarsson-med-kniven-i-halsen/",
+   "datum": "2026-12-16",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Tårar efter missad medalj – nära skräll",
    "lank": "https://www.expressen.se/tv/sport/handboll/tarar-efter-missad-medalj-nara-skrall/",
@@ -185,12 +163,6 @@
   {
    "rubrik": "Martin Plüss: ”Jag värvar bara svenska spelare”",
    "lank": "https://www.expressen.se/tv/sport/hockey/martin-pluss-jag-varvar-bara-svenska-spelare/",
-   "datum": "2026-12-13",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Jätteblundern: Gick i mål ett varv för tidigt",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/jatteblundern-gick-i-mal-ett-varv-for-tidigt/",
    "datum": "2026-12-13",
    "nämner_tyngdlyftning": false
   }
