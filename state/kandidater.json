@@ -1,13 +1,13 @@
 {
- "skapad": "2026-12-16T06:54+01:00",
- "sokningar": 118,
+ "skapad": "2026-12-16T14:40+01:00",
+ "sokningar": 119,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Senaste nytt från Kalmar län",
    "lank": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
-   "datum": "2026-12-15",
+   "datum": "2026-12-16",
    "hittad_via": [
     "Sveriges Radio: Koskela"
    ],
@@ -16,6 +16,22 @@
    "media": [],
    "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
    "liveflode": true
+  },
+  {
+   "kalla": "Ventspils",
+   "rubrik": "Ventspils weightlifters compete in Olympic qualification competitions — News",
+   "lank": "https://www.ventspils.lv/en/jaunumi/sports/ventspils-svarcelaji-starte-olimpiskas-kvalifikacijas-sacensibas/",
+   "datum": "2026-12-16",
+   "hittad_via": [
+    "utländsk"
+   ],
+   "sprak": "ENGELSKA",
+   "las": true,
+   "media": [],
+   "ingress": "In the women's weight category up to 69 kilograms, Rebeka Ibrahima reached a total of 217 kilograms in the snatch. In the snatch, the Ventspils resident successfully lifted 96 and 99 kilograms.",
+   "utdrag": "Ventspils weightlifters compete in Olympic qualification competitions — News — Ventspils Home Current events Sports Ventspils weightlifters compete in Olympic qualification competitions Today Author: Spo…",
+   "sportord_i_texten": 11,
+   "hint": "trolig"
   },
   {
    "kalla": "Västerbottens-Kuriren",
@@ -46,6 +62,18 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Zibanejad har blivit tvåbarnsfar: ”Första julen alla fyra”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/zibanejad-har-blivit-tvabarnsfar-forsta-julen-alla-fyra/",
+   "datum": "2026-12-16",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Här anländer Törnqvist och Pieters till Överdomstolen",
+   "lank": "https://www.expressen.se/tv/sport/trav/har-anlander-tornqvist-och-pieters-till-overdomstolen/",
+   "datum": "2026-12-16",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Vallaboden: Calle Halfvarsson med kniven i halsen",
    "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/calle-halfvarsson-med-kniven-i-halsen/",
@@ -151,18 +179,6 @@
   {
    "rubrik": "Tyskan vann efter dopingdomen: ”Svårt att unna henne”",
    "lank": "https://www.expressen.se/tv/sport/langdskidor/tyskan-vann-efter-dopingdomen-svart-att-unna-henne/",
-   "datum": "2026-12-13",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Asplund trivs i Schweiz: ”Bästa platsen i världen”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/asplund-trivs-i-schweiz-basta-platsen-i-varlden/",
-   "datum": "2026-12-13",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Martin Plüss: ”Jag värvar bara svenska spelare”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/martin-pluss-jag-varvar-bara-svenska-spelare/",
    "datum": "2026-12-13",
    "nämner_tyngdlyftning": false
   }
