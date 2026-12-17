@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-17T06:54+01:00",
+ "skapad": "2026-12-17T09:43+01:00",
  "sokningar": 120,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -57,19 +57,6 @@
    "hint": "trolig"
   },
   {
-   "kalla": "Västerbottens-Kuriren",
-   "rubrik": "Har lämnat Umeå: ”Blandade känslor”",
-   "lank": "https://www.vk.se/2026-12-14/dubbla-medaljer-i-lag-sm-kanns-valdigt-bra-d5682",
-   "datum": "2026-12-14",
-   "hittad_via": [
-    "mästerskap"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
    "kalla": "Sveriges Radio",
    "rubrik": "LÄRARHANDLEDNING",
    "lank": "https://www.sverigesradio.se/diverse/appdata/isidor/files/4947/ae7b72ae-5dd2-4319-8cfc-e2585972a993.pdf",
@@ -85,6 +72,12 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Expressen sänder damallsvenskan",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/damallsvenskan/expressen-sander-damallsvenskan/",
+   "datum": "2026-12-17",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Hyllas av lagkamraterna: ”Sånt som inte syns”",
    "lank": "https://www.expressen.se/tv/sport/handboll/hyllas-av-lagkamraterna-sant-som-inte-syns/",
@@ -196,12 +189,6 @@
   {
    "rubrik": "Hockeypuls: Roberto Carlos-kroppen",
    "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hockeypuls-roberto-carlos-kroppen/",
-   "datum": "2026-12-14",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Emil Hallqvist-Johansson kan ha gjort sitt i landslaget",
-   "lank": "https://www.expressen.se/tv/sport/innebandy/emil-hallqvist-johansson-kan-ha-gjort-sitt-i-landslaget/",
    "datum": "2026-12-14",
    "nämner_tyngdlyftning": false
   }
