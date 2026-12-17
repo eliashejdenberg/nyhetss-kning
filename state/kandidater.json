@@ -1,8 +1,31 @@
 {
- "skapad": "2026-12-16T14:40+01:00",
- "sokningar": 119,
+ "skapad": "2026-12-17T06:54+01:00",
+ "sokningar": 120,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Yle",
+   "rubrik": "Jannike Bäckström, 23, tillåter sig själv att vila för första gången på tio år",
+   "lank": "https://yle.fi/a/7-10109044",
+   "datum": "2026-12-16",
+   "hittad_via": [
+    "allmän",
+    "mästerskap"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [
+    "VIDEO"
+   ],
+   "ingress": "Under ett drygt decennium har tyngdlyftningen format Jannike Bäckströms vardag, vänskapskrets, tankar och identitet. Nu kan det plötsligt vara över.",
+   "utdrag": "…verkligen en del av vem jag är. Det känns nästan som att slänga bort en del av mig själv om jag slutar, säger hon i Sportlivs intervju . Hon var bara tolv år när hon klev in i en tyngdlyftningssal för första gången. Sedan dess har hon varit ”tyngdlyftaren Jannike”. Nu vid en ålder på 23 år har hon kommit till en punkt där det inte känns lika självklart som tidigare att fort…",
+   "sportord_i_texten": 17,
+   "annan_sport": [
+    "crossfit",
+    "knäböj"
+   ],
+   "hint": "trolig"
+  },
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Senaste nytt från Kalmar län",
@@ -62,6 +85,36 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Hyllas av lagkamraterna: ”Sånt som inte syns”",
+   "lank": "https://www.expressen.se/tv/sport/handboll/hyllas-av-lagkamraterna-sant-som-inte-syns/",
+   "datum": "2026-12-16",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Ronaldo får sällskap av sonen i Al-Nassr",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/ronaldo-far-sallskap-av-sonen-i-al-nassr/",
+   "datum": "2026-12-16",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Golf och ridsport kan försvinna från OS",
+   "lank": "https://www.expressen.se/tv/sport/golf/golf-och-ridsport-kan-forsvinna-fran-os/",
+   "datum": "2026-12-16",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Advokaten efter första förhandlingsdagen: ”Oerhört olyckligt”",
+   "lank": "https://www.expressen.se/tv/sport/trav/advokaten-efter-forsta-forhandlingsdagen-oerhort-olyckligt/",
+   "datum": "2026-12-16",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "City-soppan påverkar Peps arv: ”Kommer alltid vara befläckad”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/city-soppan-paverkar-peps-arv-kommer-alltid-vara-beflackad/",
+   "datum": "2026-12-16",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Zibanejad har blivit tvåbarnsfar: ”Första julen alla fyra”",
    "lank": "https://www.expressen.se/tv/sport/hockey/zibanejad-har-blivit-tvabarnsfar-forsta-julen-alla-fyra/",
@@ -150,36 +203,6 @@
    "rubrik": "Emil Hallqvist-Johansson kan ha gjort sitt i landslaget",
    "lank": "https://www.expressen.se/tv/sport/innebandy/emil-hallqvist-johansson-kan-ha-gjort-sitt-i-landslaget/",
    "datum": "2026-12-14",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Golfare döms för misshandel – efter missad putt",
-   "lank": "https://www.expressen.se/tv/sport/golf/golfare-doms-for-misshandel-efter-missad-putt/",
-   "datum": "2026-12-13",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Tjeckien tog historiskt guld – sänkte Sverige",
-   "lank": "https://www.expressen.se/tv/sport/innebandy/tjeckien-tog-historiskt-guld-sankte-sverige/",
-   "datum": "2026-12-13",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Skidsnack: Fridas avslöjande – om filmerna med pojkvännen",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/skidsnack-fridas-avslojande-om-filmerna-med-pojkvannen/",
-   "datum": "2026-12-13",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Emma Olsson blindrankar Eslövprofiler",
-   "lank": "https://www.expressen.se/tv/sport/handboll/emma-olsson-blindrankar-eslovprofiler/",
-   "datum": "2026-12-13",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Tyskan vann efter dopingdomen: ”Svårt att unna henne”",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/tyskan-vann-efter-dopingdomen-svart-att-unna-henne/",
-   "datum": "2026-12-13",
    "nämner_tyngdlyftning": false
   }
  ],
