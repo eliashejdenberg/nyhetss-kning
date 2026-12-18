@@ -6,7 +6,15 @@
 <atom:link href="https://eliashejdenberg.github.io/nyhetss-kning/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daglig bevakning av svensk tyngdlyftning i svenska och utländska redaktionella medier.</description>
 <language>sv</language>
-<lastBuildDate>Thu, 17 Dec 2026 05:55:21 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 05:55:17 +0000</lastBuildDate>
+<item>
+<title>Blekingepokalen: 15 idrottare – en vinnare • Rösta på din favorit</title>
+<link>https://www.blt.se/sport/blekingepokalen-15-idrottare-en-vinnare-rosta-pa-din-favorit/</link>
+<guid isPermaLink="false">Blekinge Läns Tidning|Blekingepokalen: 15 idrottare – en vinnare • Rösta på din favorit</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<source url="https://eliashejdenberg.github.io/nyhetss-kning/">Blekinge Läns Tidning</source>
+<description>Blekinge Läns Tidning – Tyngdlyftaren Freya Koskela, 17, från Olofströms FK är en av de nominerade till Blekingepokalen efter sitt första senior-SM-guld i 63 kg med 84 kg i ryck, 104 kg i stöt och 188 kg totalt – samtliga svenska juniorrekord.</description>
+</item>
 <item>
 <title>Starkt år för 17-årige Axel – siktar mot OS 2032</title>
 <link>https://www.sverigesradio.se/play/artikel/9358046</link>
@@ -238,14 +246,6 @@
 <pubDate>Mon, 26 Oct 2026 06:00:00 +0000</pubDate>
 <source url="https://eliashejdenberg.github.io/nyhetss-kning/">Aftonbladet</source>
 <description>Aftonbladet – Samma artikel finns även i Borås Tidning.</description>
-</item>
-<item>
-<title>Ukraina rasar mot beslutet: ”Oacceptabelt”</title>
-<link>https://www.aftonbladet.se/sportbladet/a/d7AgQB/ukraina-rasar-mot-beslutet-oacceptabelt</link>
-<guid isPermaLink="false">Aftonbladet|Ukraina rasar mot beslutet: ”Oacceptabelt”</guid>
-<pubDate>Mon, 26 Oct 2026 06:00:00 +0000</pubDate>
-<source url="https://eliashejdenberg.github.io/nyhetss-kning/">Aftonbladet</source>
-<description>Aftonbladet</description>
 </item>
 </channel>
 </rss>
