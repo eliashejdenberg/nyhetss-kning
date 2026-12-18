@@ -1,29 +1,8 @@
 {
- "skapad": "2026-12-18T06:54+01:00",
- "sokningar": 120,
+ "skapad": "2026-12-18T09:35+01:00",
+ "sokningar": 119,
  "misslyckade_sokningar": 0,
  "kandidater": [
-  {
-   "kalla": "Blekinge Läns Tidning",
-   "rubrik": "Blekingepokalen: 15 idrottare – en vinnare • Rösta på din favorit",
-   "lank": "https://www.blt.se/sport/blekingepokalen-15-idrottare-en-vinnare-rosta-pa-din-favorit/",
-   "datum": "2026-12-17",
-   "hittad_via": [
-    "mästerskap",
-    "lyftare",
-    "lyftare (bara namn)"
-   ],
-   "sprak": "",
-   "las": true,
-   "media": [],
-   "namn": [
-    "Freya Koskela"
-   ],
-   "ingress": "Det har blivit dags att lägga din röst på vem eller vilka som har svarat för 2026 års bästa idrottsprestation.",
-   "utdrag": "…fter tre raka finalsegrar mot Frölunda HC fick den assisterande kaptenen lyfta SM-bucklan. Öppna bild i helskärmsläge Jenny Antonson till höger. Foto: KENTA JÖNSSON Freya Koskela, tyngdlyftning: 17-åringen från Olofströms FK tog sitt första senior-SM-guld, i 63 kg-klassen, via 84 kg i ryck, 104 kg i stöt och totalt 188 kg. Samtliga tre resultat var dessutom svenska junio…",
-   "sportord_i_texten": 3,
-   "hint": "trolig"
-  },
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Senaste nytt från Kalmar län",
@@ -64,6 +43,12 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Erik Karlsson svarar efter stormen: ”Sån jag är”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/erik-karlsson-svarar-efter-stormen-san-jag-ar/",
+   "datum": "2026-12-18",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Milan Sundströms skolkamp – har missat tio (!) prov",
    "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/milan-sundstroms-skolkamp-har-missat-tio--prov/",
