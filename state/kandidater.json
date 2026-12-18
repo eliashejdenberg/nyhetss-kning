@@ -1,8 +1,43 @@
 {
- "skapad": "2026-12-17T09:43+01:00",
+ "skapad": "2026-12-18T06:54+01:00",
  "sokningar": 120,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Blekinge Läns Tidning",
+   "rubrik": "Blekingepokalen: 15 idrottare – en vinnare • Rösta på din favorit",
+   "lank": "https://www.blt.se/sport/blekingepokalen-15-idrottare-en-vinnare-rosta-pa-din-favorit/",
+   "datum": "2026-12-17",
+   "hittad_via": [
+    "mästerskap",
+    "lyftare",
+    "lyftare (bara namn)"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [],
+   "namn": [
+    "Freya Koskela"
+   ],
+   "ingress": "Det har blivit dags att lägga din röst på vem eller vilka som har svarat för 2026 års bästa idrottsprestation.",
+   "utdrag": "…fter tre raka finalsegrar mot Frölunda HC fick den assisterande kaptenen lyfta SM-bucklan. Öppna bild i helskärmsläge Jenny Antonson till höger. Foto: KENTA JÖNSSON Freya Koskela, tyngdlyftning: 17-åringen från Olofströms FK tog sitt första senior-SM-guld, i 63 kg-klassen, via 84 kg i ryck, 104 kg i stöt och totalt 188 kg. Samtliga tre resultat var dessutom svenska junio…",
+   "sportord_i_texten": 3,
+   "hint": "trolig"
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Senaste nytt från Kalmar län",
+   "lank": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
+   "datum": "2026-12-17",
+   "hittad_via": [
+    "Sveriges Radio: Koskela"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
+   "liveflode": true
+  },
   {
    "kalla": "Yle",
    "rubrik": "Jannike Bäckström, 23, tillåter sig själv att vila för första gången på tio år",
@@ -25,53 +60,40 @@
     "knäböj"
    ],
    "hint": "trolig"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Senaste nytt från Kalmar län",
-   "lank": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
-   "datum": "2026-12-16",
-   "hittad_via": [
-    "Sveriges Radio: Koskela"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
-   "liveflode": true
-  },
-  {
-   "kalla": "Ventspils",
-   "rubrik": "Ventspils weightlifters compete in Olympic qualification competitions — News",
-   "lank": "https://www.ventspils.lv/en/jaunumi/sports/ventspils-svarcelaji-starte-olimpiskas-kvalifikacijas-sacensibas/",
-   "datum": "2026-12-16",
-   "hittad_via": [
-    "utländsk"
-   ],
-   "sprak": "ENGELSKA",
-   "las": true,
-   "media": [],
-   "ingress": "In the women's weight category up to 69 kilograms, Rebeka Ibrahima reached a total of 217 kilograms in the snatch. In the snatch, the Ventspils resident successfully lifted 96 and 99 kilograms.",
-   "utdrag": "Ventspils weightlifters compete in Olympic qualification competitions — News — Ventspils Home Current events Sports Ventspils weightlifters compete in Olympic qualification competitions Today Author: Spo…",
-   "sportord_i_texten": 11,
-   "hint": "trolig"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "LÄRARHANDLEDNING",
-   "lank": "https://www.sverigesradio.se/diverse/appdata/isidor/files/4947/ae7b72ae-5dd2-4319-8cfc-e2585972a993.pdf",
-   "datum": "2026-12-14",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Milan Sundströms skolkamp – har missat tio (!) prov",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/milan-sundstroms-skolkamp-har-missat-tio--prov/",
+   "datum": "2026-12-18",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Hotar att tända eld på sig själv – vill prata med lagkaptenen",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/hotar-att-tanda-eld-pa-sig-sjalv-vill-prata-med-lagkaptenen/",
+   "datum": "2026-12-17",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Advokaterna om ”piskrappsfallet”: ”Väldigt förvånad”",
+   "lank": "https://www.expressen.se/tv/sport/trav/advokaterna-om-piskrappsfallet-valdigt-forvanad/",
+   "datum": "2026-12-17",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Advokaterna efter förhandlingen: ”Förvånad om man inte ändrar”",
+   "lank": "https://www.expressen.se/tv/sport/trav/advokaterna-efter-forhandlingen-forvanad-om-man-inte-andrar/",
+   "datum": "2026-12-17",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Castegren om guldmatchen: ”Mest påfrestande jag gjort i hela mitt liv”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/castegren-om-guldmatchen-mest-pafrestande-jag-gjort-i-hela-mitt-liv/",
+   "datum": "2026-12-17",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Expressen sänder damallsvenskan",
    "lank": "https://www.expressen.se/tv/sport/fotboll/damallsvenskan/expressen-sander-damallsvenskan/",
@@ -155,53 +177,19 @@
    "lank": "https://www.expressen.se/tv/sport/langdskidor/svt-experten-avslojar-sa-far-han-skidakarna-att-prata/",
    "datum": "2026-12-15",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Fästmannen förbjuder henne att bära ringen",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/fastmannen-forbjuder-henne-att-bara-ringen/",
-   "datum": "2026-12-14",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Djurgården förlänger med Bo Hegland: ”Signalerar att han inte säljs i vinter”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/djurgarden-forlanger-med-bo-hegland-signalerar-att-han-inte-saljs-i-vinter/",
-   "datum": "2026-12-14",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Olof Mellberg tar över U21: ”Sluta gå till MLS. Alla!”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/olof-mellberg-tar-over-u21-sluta-ga-till-mls-alla/",
-   "datum": "2026-12-14",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Succétränaren går under radarn: ”Får bära mig härifrån”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/shl/succetranaren-gar-under-radarn-far-bara-mig-harifran/",
-   "datum": "2026-12-14",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "SHL:s största (och bästa?) bråkstakar",
-   "lank": "https://www.expressen.se/tv/sport/hockey/shl/shls-storsta-och-basta-brakstakar/",
-   "datum": "2026-12-14",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hockeypuls: Roberto Carlos-kroppen",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hockeypuls-roberto-carlos-kroppen/",
-   "datum": "2026-12-14",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
   {
-   "kalla": "Åbo Underrättelser",
-   "rubrik": "Pargaskillen Lukas, 13, knep VM-silver i Skottland",
-   "lank": "https://www.abounderrattelser.fi/artikel/pargaskillen-lukas-13-knep-vm-silver-i-skottland/",
-   "datum": "2026-12-14",
+   "kalla": "Hudiksvalls Tidning",
+   "rubrik": "Efter EM-debuten: ”Otroligt häftig upplevelse”",
+   "lank": "https://www.ht.se/sport/efter-em-debuten-otroligt-haftig-upplevelse/",
+   "datum": "2026-12-17",
    "hittad_via": [
-    "allmän",
     "mästerskap"
+   ],
+   "annan_sport": [
+    "styrkelyft"
    ]
   }
  ],
