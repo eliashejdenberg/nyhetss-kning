@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-18T09:35+01:00",
+ "skapad": "2026-12-19T06:54+01:00",
  "sokningar": 119,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -7,7 +7,7 @@
    "kalla": "Sveriges Radio",
    "rubrik": "Senaste nytt från Kalmar län",
    "lank": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
-   "datum": "2026-12-17",
+   "datum": "2026-12-18",
    "hittad_via": [
     "Sveriges Radio: Koskela"
    ],
@@ -43,6 +43,54 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "En formel 1-bil med en epa – bröt mot lagen ",
+   "lank": "https://www.expressen.se/tv/sport/formel-1/en-formel-1-bil-med-en-epa-brot-mot-lagen-/",
+   "datum": "2026-12-18",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Edlund slår klubbrekord",
+   "lank": "https://www.expressen.se/tv/sport/bandy/edlund-slar-klubbrekord/",
+   "datum": "2026-12-18",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Snowboardtalangens oväntade merit – med i känd julfilm",
+   "lank": "https://www.expressen.se/tv/sport/vintersport/snowboardtalangens-ovantade-merit-med-i-kand-julfilm/",
+   "datum": "2026-12-18",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Jesper Janssons nya liv: ”Man är gammal”",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/jesper-janssons-nya-liv-man-ar-gammal/",
+   "datum": "2026-12-18",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Se alla matcher från JVM på Expressen ",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/se-alla-matcher-fran-jvm-pa-expressen-/",
+   "datum": "2026-12-18",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Birros varning till svensk fotboll: ”KPI-allsvenskan kommer med ett pris”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/birros-varning-till-svensk-fotboll-kpi-allsvenskan-kommer-med-ett-pris/",
+   "datum": "2026-12-18",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Stryktipset inför omgången 19 december",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/stryktipset_261218/",
+   "datum": "2026-12-18",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Milan Sundströms skolkamp – har missat tio (!) prov",
+   "lank": "https://www.expressen.se/tv/sport/hockey/milan-sundstroms-skolkamp-har-missat-tio--prov/",
+   "datum": "2026-12-18",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Erik Karlsson svarar efter stormen: ”Sån jag är”",
    "lank": "https://www.expressen.se/tv/sport/hockey/erik-karlsson-svarar-efter-stormen-san-jag-ar/",
@@ -114,54 +162,6 @@
    "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/city-soppan-paverkar-peps-arv-kommer-alltid-vara-beflackad/",
    "datum": "2026-12-16",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Zibanejad har blivit tvåbarnsfar: ”Första julen alla fyra”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/zibanejad-har-blivit-tvabarnsfar-forsta-julen-alla-fyra/",
-   "datum": "2026-12-16",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Här anländer Törnqvist och Pieters till Överdomstolen",
-   "lank": "https://www.expressen.se/tv/sport/trav/har-anlander-tornqvist-och-pieters-till-overdomstolen/",
-   "datum": "2026-12-16",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Vallaboden: Calle Halfvarsson med kniven i halsen",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/skidsnack/calle-halfvarsson-med-kniven-i-halsen/",
-   "datum": "2026-12-16",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Tårar efter missad medalj – nära skräll",
-   "lank": "https://www.expressen.se/tv/sport/handboll/tarar-efter-missad-medalj-nara-skrall/",
-   "datum": "2026-12-15",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Floyd Mayweather krävs på 150 miljoner kronor",
-   "lank": "https://www.expressen.se/tv/sport/floyd-mayweather-kravs-pa-150-miljoner-kronor/",
-   "datum": "2026-12-15",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Beskedet till AIK-fansen: ”Bara att ställa in sig på ett nytt mellanår”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/beskedet-till-aik-fansen-bara-att-stalla-in-sig-pa-ett-nytt-mellanar/",
-   "datum": "2026-12-15",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Ritualen innan match: ”Om man ser bra ut spelar man bra”",
-   "lank": "https://www.expressen.se/tv/sport/handboll/ritualen-innan-match-om-man-ser-bra-ut-spelar-man-bra/",
-   "datum": "2026-12-15",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "SVT-experten avslöjar – så får han skidåkarna att prata",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/svt-experten-avslojar-sa-far-han-skidakarna-att-prata/",
-   "datum": "2026-12-15",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
@@ -175,6 +175,15 @@
    ],
    "annan_sport": [
     "styrkelyft"
+   ]
+  },
+  {
+   "kalla": "Hallandsposten",
+   "rubrik": "Senaste nyheterna om Vegetarisk kost",
+   "lank": "https://www.hallandsposten.se/om/vegetarisk-kost-2",
+   "datum": "2026-12-18",
+   "hittad_via": [
+    "Halland"
    ]
   }
  ],
