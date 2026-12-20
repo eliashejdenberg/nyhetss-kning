@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-20T06:54+01:00",
+ "skapad": "2026-12-20T09:33+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -21,6 +21,12 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Hammarbys hyra chockhöjs – på grund av ölen",
+   "lank": "https://www.expressen.se/tv/sport/bandy/hammarbys-hyra-chockhojs-pa-grund-av-olen/",
+   "datum": "2026-12-20",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Marseille straffas stenhårt efter skandalen",
    "lank": "https://www.expressen.se/tv/sport/fotboll/marseille-straffas-stenhart-efter-skandalen/",
@@ -132,12 +138,6 @@
   {
    "rubrik": "Advokaterna efter förhandlingen: ”Förvånad om man inte ändrar”",
    "lank": "https://www.expressen.se/tv/sport/trav/advokaterna-efter-forhandlingen-forvanad-om-man-inte-andrar/",
-   "datum": "2026-12-17",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Castegren om guldmatchen: ”Mest påfrestande jag gjort i hela mitt liv”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/castegren-om-guldmatchen-mest-pafrestande-jag-gjort-i-hela-mitt-liv/",
    "datum": "2026-12-17",
    "nämner_tyngdlyftning": false
   }
