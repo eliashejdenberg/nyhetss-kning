@@ -1,48 +1,62 @@
 {
- "skapad": "2026-12-19T09:15+01:00",
- "sokningar": 119,
+ "skapad": "2026-12-20T06:54+01:00",
+ "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Senaste nytt från Kalmar län",
-   "lank": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
-   "datum": "2026-12-18",
+   "kalla": "Borås Tidning",
+   "rubrik": "DIREKT: 56 – boråsarens ovanliga notering",
+   "lank": "https://www.bt.se/sport/kort-om-sport-stort-och-smatt-fran-lokal-idrott/?ifr-dir-postId=b4a7f8f5-f38b-4bb5-ac98-fe74cafce02b",
+   "datum": "2026-12-20",
    "hittad_via": [
-    "Sveriges Radio: Koskela"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
-   "liveflode": true
-  },
-  {
-   "kalla": "Yle",
-   "rubrik": "Jannike Bäckström, 23, tillåter sig själv att vila för första gången på tio år",
-   "lank": "https://yle.fi/a/7-10109044",
-   "datum": "2026-12-16",
-   "hittad_via": [
-    "allmän",
-    "mästerskap"
+    "lyftare (bara namn)"
    ],
    "sprak": "",
    "las": true,
-   "media": [
-    "VIDEO"
-   ],
-   "ingress": "Under ett drygt decennium har tyngdlyftningen format Jannike Bäckströms vardag, vänskapskrets, tankar och identitet. Nu kan det plötsligt vara över.",
-   "utdrag": "…verkligen en del av vem jag är. Det känns nästan som att slänga bort en del av mig själv om jag slutar, säger hon i Sportlivs intervju . Hon var bara tolv år när hon klev in i en tyngdlyftningssal för första gången. Sedan dess har hon varit ”tyngdlyftaren Jannike”. Nu vid en ålder på 23 år har hon kommit till en punkt där det inte känns lika självklart som tidigare att fort…",
-   "sportord_i_texten": 17,
-   "annan_sport": [
-    "crossfit",
-    "knäböj"
-   ],
-   "hint": "trolig"
+   "media": [],
+   "ingress": "Välkommen till BT-sportens digitala notisspalt. Här rapporterar vi snabba nyheter från all Sjuhäradssport som inte är…",
+   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
+   "liveflode": true
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Marseille straffas stenhårt efter skandalen",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/marseille-straffas-stenhart-efter-skandalen/",
+   "datum": "2026-12-19",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Kritiken mot rullstolsläktaren: ”Besviken”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/kritiken-mot-rullstolslaktaren-besviken/",
+   "datum": "2026-12-19",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Kritiken mot läktaren: ”Är orolig”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/kritiken-mot-laktaren-ar-orolig/",
+   "datum": "2026-12-19",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Matchen flyttas – efter trafikkaoset",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/matchen-flyttas-efter-trafikkaoset/",
+   "datum": "2026-12-19",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Här är julklappen DITT lag behöver ",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/har-ar-julklappen-ditt-lag-behover-/",
+   "datum": "2026-12-19",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "SHL-spelarnas alternativa karriärer: ”Misstänker...”",
+   "lank": "https://www.expressen.se/tv/sport/trav/shl-spelarnas-alternativa-karriarer-misstanker/",
+   "datum": "2026-12-19",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "En formel 1-bil med en epa – bröt mot lagen ",
    "lank": "https://www.expressen.se/tv/sport/formel-1/en-formel-1-bil-med-en-epa-brot-mot-lagen-/",
@@ -125,42 +139,6 @@
    "rubrik": "Castegren om guldmatchen: ”Mest påfrestande jag gjort i hela mitt liv”",
    "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/castegren-om-guldmatchen-mest-pafrestande-jag-gjort-i-hela-mitt-liv/",
    "datum": "2026-12-17",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Expressen sänder damallsvenskan",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/damallsvenskan/expressen-sander-damallsvenskan/",
-   "datum": "2026-12-17",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hyllas av lagkamraterna: ”Sånt som inte syns”",
-   "lank": "https://www.expressen.se/tv/sport/handboll/hyllas-av-lagkamraterna-sant-som-inte-syns/",
-   "datum": "2026-12-16",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Ronaldo får sällskap av sonen i Al-Nassr",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/ronaldo-far-sallskap-av-sonen-i-al-nassr/",
-   "datum": "2026-12-16",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Golf och ridsport kan försvinna från OS",
-   "lank": "https://www.expressen.se/tv/sport/golf/golf-och-ridsport-kan-forsvinna-fran-os/",
-   "datum": "2026-12-16",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Advokaten efter första förhandlingsdagen: ”Oerhört olyckligt”",
-   "lank": "https://www.expressen.se/tv/sport/trav/advokaten-efter-forsta-forhandlingsdagen-oerhort-olyckligt/",
-   "datum": "2026-12-16",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "City-soppan påverkar Peps arv: ”Kommer alltid vara befläckad”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/city-soppan-paverkar-peps-arv-kommer-alltid-vara-beflackad/",
-   "datum": "2026-12-16",
    "nämner_tyngdlyftning": false
   }
  ],
