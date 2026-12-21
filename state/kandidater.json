@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-20T09:33+01:00",
+ "skapad": "2026-12-21T06:54+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -7,7 +7,7 @@
    "kalla": "Borås Tidning",
    "rubrik": "DIREKT: 56 – boråsarens ovanliga notering",
    "lank": "https://www.bt.se/sport/kort-om-sport-stort-och-smatt-fran-lokal-idrott/?ifr-dir-postId=b4a7f8f5-f38b-4bb5-ac98-fe74cafce02b",
-   "datum": "2026-12-20",
+   "datum": "2026-12-19",
    "hittad_via": [
     "lyftare (bara namn)"
    ],
@@ -21,6 +21,30 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Hockeytalangen bor i sin bil: ”Åker rätt ut i skogen och bor bara”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeytalangen-bor-i-sin-bil-aker-ratt-ut-i-skogen-och-bor-bara/",
+   "datum": "2026-12-20",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Vilka svenska spelare har gjort över 100 poäng i NHL? ",
+   "lank": "https://www.expressen.se/tv/sport/hockey/vilka-svenska-spelare-har-gjort-over-100-poang-i-nhl-/",
+   "datum": "2026-12-20",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Kevin Haglunds tårfyllda farväl – efter turbulensen",
+   "lank": "https://www.expressen.se/tv/sport/innebandy/kevin-haglunds-tarfyllda-farval-efter-turbulensen/",
+   "datum": "2026-12-20",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Moa Ilar erkänner – är dummare än Calle Halfvarsson",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/moa-ilar-erkanner-ar-dummare-an-calle-halfvarsson/",
+   "datum": "2026-12-20",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Hammarbys hyra chockhöjs – på grund av ölen",
    "lank": "https://www.expressen.se/tv/sport/bandy/hammarbys-hyra-chockhojs-pa-grund-av-olen/",
@@ -116,45 +140,9 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/erik-karlsson-svarar-efter-stormen-san-jag-ar/",
    "datum": "2026-12-18",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Milan Sundströms skolkamp – har missat tio (!) prov",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/milan-sundstroms-skolkamp-har-missat-tio--prov/",
-   "datum": "2026-12-18",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hotar att tända eld på sig själv – vill prata med lagkaptenen",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/hotar-att-tanda-eld-pa-sig-sjalv-vill-prata-med-lagkaptenen/",
-   "datum": "2026-12-17",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Advokaterna om ”piskrappsfallet”: ”Väldigt förvånad”",
-   "lank": "https://www.expressen.se/tv/sport/trav/advokaterna-om-piskrappsfallet-valdigt-forvanad/",
-   "datum": "2026-12-17",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Advokaterna efter förhandlingen: ”Förvånad om man inte ändrar”",
-   "lank": "https://www.expressen.se/tv/sport/trav/advokaterna-efter-forhandlingen-forvanad-om-man-inte-andrar/",
-   "datum": "2026-12-17",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
-  {
-   "kalla": "Hudiksvalls Tidning",
-   "rubrik": "Efter EM-debuten: ”Otroligt häftig upplevelse”",
-   "lank": "https://www.ht.se/sport/efter-em-debuten-otroligt-haftig-upplevelse/",
-   "datum": "2026-12-17",
-   "hittad_via": [
-    "mästerskap"
-   ],
-   "annan_sport": [
-    "styrkelyft"
-   ]
-  },
   {
    "kalla": "Hallandsposten",
    "rubrik": "Senaste nyheterna om Vegetarisk kost",
