@@ -1,41 +1,8 @@
 {
- "skapad": "2026-12-22T06:54+01:00",
+ "skapad": "2026-12-22T10:19+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
- "kandidater": [
-  {
-   "kalla": "Falu-Kuriren",
-   "rubrik": "Sporten direkt – senaste nytt om lokala sporten",
-   "lank": "https://www.falukuriren.se/sport/sporten-direkt-senaste-nytt-om-lokala-sporten/?ifr-dir-postId=ff883d42-86ef-47b5-849b-830d1494153b&ifr-dir-title=Falu+AK+svensk+m%C3%A4stare+i+lag",
-   "datum": "2026-12-19",
-   "hittad_via": [
-    "allmän",
-    "mästerskap",
-    "lyftare (bara namn)"
-   ],
-   "sprak": "",
-   "las": true,
-   "media": [],
-   "ingress": "Det senaste från den lokala sportens värld.",
-   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
-   "liveflode": true
-  },
-  {
-   "kalla": "Borås Tidning",
-   "rubrik": "DIREKT: 56 – boråsarens ovanliga notering",
-   "lank": "https://www.bt.se/sport/kort-om-sport-stort-och-smatt-fran-lokal-idrott/?ifr-dir-postId=b4a7f8f5-f38b-4bb5-ac98-fe74cafce02b",
-   "datum": "2026-12-19",
-   "hittad_via": [
-    "lyftare (bara namn)"
-   ],
-   "sprak": "",
-   "las": true,
-   "media": [],
-   "ingress": "Välkommen till BT-sportens digitala notisspalt. Här rapporterar vi snabba nyheter från all Sjuhäradssport som inte är…",
-   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
-   "liveflode": true
-  }
- ],
+ "kandidater": [],
  "specialkallor": [],
  "expressen_video": [
   {
@@ -135,6 +102,16 @@
    "nämner_tyngdlyftning": false
   }
  ],
- "troligen_inte": [],
+ "troligen_inte": [
+  {
+   "kalla": "Aftonbladet",
+   "rubrik": "Mondo Duplantis sjukaste kval",
+   "lank": "https://www.aftonbladet.se/podcasts/1435/episode/372755",
+   "datum": "2026-12-21",
+   "hittad_via": [
+    "lyftare (bara namn)"
+   ]
+  }
+ ],
  "fel": []
 }
