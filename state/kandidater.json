@@ -1,8 +1,25 @@
 {
- "skapad": "2026-12-21T10:20+01:00",
+ "skapad": "2026-12-22T06:54+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Falu-Kuriren",
+   "rubrik": "Sporten direkt – senaste nytt om lokala sporten",
+   "lank": "https://www.falukuriren.se/sport/sporten-direkt-senaste-nytt-om-lokala-sporten/?ifr-dir-postId=ff883d42-86ef-47b5-849b-830d1494153b&ifr-dir-title=Falu+AK+svensk+m%C3%A4stare+i+lag",
+   "datum": "2026-12-19",
+   "hittad_via": [
+    "allmän",
+    "mästerskap",
+    "lyftare (bara namn)"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [],
+   "ingress": "Det senaste från den lokala sportens värld.",
+   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
+   "liveflode": true
+  },
   {
    "kalla": "Borås Tidning",
    "rubrik": "DIREKT: 56 – boråsarens ovanliga notering",
@@ -21,6 +38,36 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Fd parasimmaren öppnar upp om morfinmissbruket ",
+   "lank": "https://www.expressen.se/tv/sport/simning/fd-parasimmaren-oppnar-upp-om-morfinmissbruket-/",
+   "datum": "2026-12-22",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Loui Sands nya karriär – lämnat handbollen helt",
+   "lank": "https://www.expressen.se/tv/sport/handboll/loui-sands-nya-karriar-lamnat-handbollen-helt/",
+   "datum": "2026-12-21",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Riveiros utspel efter uppbrottet med AIK: ”I can not continue”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/riveiros-utspel-efter-uppbrottet-med-aik-i-can-not-continue/",
+   "datum": "2026-12-21",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Slår fast: LHC åker ur SHL",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/slar-fast-lhc-aker-ur-shl/",
+   "datum": "2026-12-21",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Hockeypuls: Från Ica till SHL",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hockeypuls-fran-ica-till-shl/",
+   "datum": "2026-12-21",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Hockeytalangen bor i sin bil: ”Åker rätt ut i skogen och bor bara”",
    "lank": "https://www.expressen.se/tv/sport/hockey/hockeytalangen-bor-i-sin-bil-aker-ratt-ut-i-skogen-och-bor-bara/",
@@ -86,72 +133,8 @@
    "lank": "https://www.expressen.se/tv/sport/trav/shl-spelarnas-alternativa-karriarer-misstanker/",
    "datum": "2026-12-19",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "En formel 1-bil med en epa – bröt mot lagen ",
-   "lank": "https://www.expressen.se/tv/sport/formel-1/en-formel-1-bil-med-en-epa-brot-mot-lagen-/",
-   "datum": "2026-12-18",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Edlund slår klubbrekord",
-   "lank": "https://www.expressen.se/tv/sport/bandy/edlund-slar-klubbrekord/",
-   "datum": "2026-12-18",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Snowboardtalangens oväntade merit – med i känd julfilm",
-   "lank": "https://www.expressen.se/tv/sport/vintersport/snowboardtalangens-ovantade-merit-med-i-kand-julfilm/",
-   "datum": "2026-12-18",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Jesper Janssons nya liv: ”Man är gammal”",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/jesper-janssons-nya-liv-man-ar-gammal/",
-   "datum": "2026-12-18",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Se alla matcher från JVM på Expressen ",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/se-alla-matcher-fran-jvm-pa-expressen-/",
-   "datum": "2026-12-18",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Birros varning till svensk fotboll: ”KPI-allsvenskan kommer med ett pris”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/birros-varning-till-svensk-fotboll-kpi-allsvenskan-kommer-med-ett-pris/",
-   "datum": "2026-12-18",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Stryktipset inför omgången 19 december",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/stryktipset_261218/",
-   "datum": "2026-12-18",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Milan Sundströms skolkamp – har missat tio (!) prov",
-   "lank": "https://www.expressen.se/tv/sport/hockey/milan-sundstroms-skolkamp-har-missat-tio--prov/",
-   "datum": "2026-12-18",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Erik Karlsson svarar efter stormen: ”Sån jag är”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/erik-karlsson-svarar-efter-stormen-san-jag-ar/",
-   "datum": "2026-12-18",
-   "nämner_tyngdlyftning": false
   }
  ],
- "troligen_inte": [
-  {
-   "kalla": "Hallandsposten",
-   "rubrik": "Senaste nyheterna om Vegetarisk kost",
-   "lank": "https://www.hallandsposten.se/om/vegetarisk-kost-2",
-   "datum": "2026-12-18",
-   "hittad_via": [
-    "Halland"
-   ]
-  }
- ],
+ "troligen_inte": [],
  "fel": []
 }
