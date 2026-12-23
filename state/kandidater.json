@@ -1,10 +1,52 @@
 {
- "skapad": "2026-12-22T10:19+01:00",
+ "skapad": "2026-12-23T06:54+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Snuvades på SM-guldet: ”Raderade hans nummer”",
+   "lank": "https://www.expressen.se/tv/sport/alpint/snuvades-pa-sm-guldet-raderade-hans-nummer/",
+   "datum": "2026-12-23",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Avslöjar sanningen bakom namnet ",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/avslojar-sanningen-bakom-namnet-/",
+   "datum": "2026-12-23",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Från Ica Kvantum till SHL: ”Lite skillnad”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/fran-ica-kvantum-till-shl-lite-skillnad/",
+   "datum": "2026-12-22",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Flicka kramade spelare – kvinnliga supportrar portas",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/flicka-kramade-spelare-kvinnliga-supportrar-portas/",
+   "datum": "2026-12-22",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Så firar handbollsprofilen jul ",
+   "lank": "https://www.expressen.se/tv/sport/handboll/sa-firar-handbollsprofilen-jul-/",
+   "datum": "2026-12-22",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Gamla kontra nya Djurgården: ”Haveri organisatoriskt”",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/gamla-kontra-nya-djurgarden-haveri-organisatoriskt/",
+   "datum": "2026-12-22",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Före detta parasimmaren öppnar upp om morfinmissbruket ",
+   "lank": "https://www.expressen.se/tv/sport/simning/fore-detta-parasimmaren-oppnar-upp-om-morfinmissbruket-/",
+   "datum": "2026-12-22",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Fd parasimmaren öppnar upp om morfinmissbruket ",
    "lank": "https://www.expressen.se/tv/sport/simning/fd-parasimmaren-oppnar-upp-om-morfinmissbruket-/",
@@ -63,42 +105,6 @@
    "rubrik": "Hammarbys hyra chockhöjs – på grund av ölen",
    "lank": "https://www.expressen.se/tv/sport/bandy/hammarbys-hyra-chockhojs-pa-grund-av-olen/",
    "datum": "2026-12-20",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Marseille straffas stenhårt efter skandalen",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/marseille-straffas-stenhart-efter-skandalen/",
-   "datum": "2026-12-19",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Kritiken mot rullstolsläktaren: ”Besviken”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/shl/kritiken-mot-rullstolslaktaren-besviken/",
-   "datum": "2026-12-19",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Kritiken mot läktaren: ”Är orolig”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/shl/kritiken-mot-laktaren-ar-orolig/",
-   "datum": "2026-12-19",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Matchen flyttas – efter trafikkaoset",
-   "lank": "https://www.expressen.se/tv/sport/hockey/shl/matchen-flyttas-efter-trafikkaoset/",
-   "datum": "2026-12-19",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Här är julklappen DITT lag behöver ",
-   "lank": "https://www.expressen.se/tv/sport/hockey/shl/har-ar-julklappen-ditt-lag-behover-/",
-   "datum": "2026-12-19",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "SHL-spelarnas alternativa karriärer: ”Misstänker...”",
-   "lank": "https://www.expressen.se/tv/sport/trav/shl-spelarnas-alternativa-karriarer-misstanker/",
-   "datum": "2026-12-19",
    "nämner_tyngdlyftning": false
   }
  ],
