@@ -1,7 +1,7 @@
 {
- "skapad": "2026-12-24T06:54+01:00",
+ "skapad": "2026-12-24T10:07+01:00",
  "sokningar": 118,
- "misslyckade_sokningar": 0,
+ "misslyckade_sokningar": 1,
  "kandidater": [
   {
    "kalla": "Sveriges Radio",
@@ -21,6 +21,12 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Årets enda lediga dag – så firar stjärnorna jul: ”En Ferrari”",
+   "lank": "https://www.expressen.se/tv/sport/trav/arets-enda-lediga-dag-sa-firar-stjarnorna-jul-en-ferrari/",
+   "datum": "2026-12-24",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Julklappen från flickvännen – trendigt läppbalsam",
    "lank": "https://www.expressen.se/tv/sport/hockey/jvm/julklappen-fran-flickvannen-trendigt-lappbalsam/",
@@ -130,5 +136,7 @@
    ]
   }
  ],
- "fel": []
+ "fel": [
+  "Google Nyheter: VM tyngdlyftning (sv) – HTTP Error 429: Too Many Requests"
+ ]
 }
