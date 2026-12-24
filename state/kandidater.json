@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-23T09:59+01:00",
+ "skapad": "2026-12-24T06:54+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -21,6 +21,18 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Julklappen från flickvännen – trendigt läppbalsam",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/julklappen-fran-flickvannen-trendigt-lappbalsam/",
+   "datum": "2026-12-23",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": " Kärleken avslöjades – Andersson kräver svar",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/-karleken-avslojades-andersson-kraver-svar/",
+   "datum": "2026-12-23",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Stryktipset inför Boxing Day-omgången den 26 december",
    "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/261222_stryket-boxingday-special/",
@@ -98,46 +110,23 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hockeypuls-fran-ica-till-shl/",
    "datum": "2026-12-21",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hockeytalangen bor i sin bil: ”Åker rätt ut i skogen och bor bara”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeytalangen-bor-i-sin-bil-aker-ratt-ut-i-skogen-och-bor-bara/",
-   "datum": "2026-12-20",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Vilka svenska spelare har gjort över 100 poäng i NHL? ",
-   "lank": "https://www.expressen.se/tv/sport/hockey/vilka-svenska-spelare-har-gjort-over-100-poang-i-nhl-/",
-   "datum": "2026-12-20",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Kevin Haglunds tårfyllda farväl – efter turbulensen",
-   "lank": "https://www.expressen.se/tv/sport/innebandy/kevin-haglunds-tarfyllda-farval-efter-turbulensen/",
-   "datum": "2026-12-20",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Moa Ilar erkänner – är dummare än Calle Halfvarsson",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/moa-ilar-erkanner-ar-dummare-an-calle-halfvarsson/",
-   "datum": "2026-12-20",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hammarbys hyra chockhöjs – på grund av ölen",
-   "lank": "https://www.expressen.se/tv/sport/bandy/hammarbys-hyra-chockhojs-pa-grund-av-olen/",
-   "datum": "2026-12-20",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
   {
-   "kalla": "Aftonbladet",
-   "rubrik": "Mondo Duplantis sjukaste kval",
-   "lank": "https://www.aftonbladet.se/podcasts/1435/episode/372755",
-   "datum": "2026-12-21",
+   "kalla": "SVT Nyheter",
+   "rubrik": "Styrkelyftstalangen Liv, 14, tränar inför sitt första SM",
+   "lank": "https://www.svt.se/nyheter/lokalt/vastmanland/styrkelyftstalangen-liv-14-tranar-infor-sitt-forsta-sm",
+   "datum": "2026-12-24",
    "hittad_via": [
-    "lyftare (bara namn)"
+    "mästerskap"
+   ],
+   "annan_sport": [
+    "bänkpress",
+    "knäböj",
+    "marklyft",
+    "styrkelyft",
+    "styrkelyftet"
    ]
   }
  ],
