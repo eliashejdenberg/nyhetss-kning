@@ -1,8 +1,23 @@
 {
- "skapad": "2026-12-25T06:54+01:00",
+ "skapad": "2026-12-25T10:19+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Juldagsmorgon med Maja och Lina",
+   "lank": "https://www.sverigesradio.se/avsnitt/juldagsmorgon-med-maja-och-lina",
+   "datum": "2026-12-25",
+   "hittad_via": [
+    "Sveriges Radio: Ahlm"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [
+    "LJUD"
+   ],
+   "hint": "kunde inte läsa artikeln"
+  },
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Det stora frågeavsnittet",
@@ -21,6 +36,12 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Hemma hos Anette Norberg ",
+   "lank": "https://www.expressen.se/tv/sport/hemma-hos-anette-norberg-/",
+   "datum": "2026-12-25",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Sam Hallam: ”Ibland är jag arrogant”",
    "lank": "https://www.expressen.se/tv/sport/hockey/sam-hallam-ibland-ar-jag-arrogant/",
