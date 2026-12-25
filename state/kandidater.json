@@ -1,7 +1,7 @@
 {
- "skapad": "2026-12-24T10:07+01:00",
+ "skapad": "2026-12-25T06:54+01:00",
  "sokningar": 118,
- "misslyckade_sokningar": 1,
+ "misslyckade_sokningar": 0,
  "kandidater": [
   {
    "kalla": "Sveriges Radio",
@@ -21,6 +21,24 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Sam Hallam: ”Ibland är jag arrogant”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/sam-hallam-ibland-ar-jag-arrogant/",
+   "datum": "2026-12-25",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Mohamed, 25, är en av världens snabbaste",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/mohamed-25-ar-en-av-varldens-snabbaste/",
+   "datum": "2026-12-24",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "JVM-talangen reagerar på sin look-alike: \"Jag tar den\"",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/jvm-talangen-reagerar-pa-sin-look-alike-jag-tar-den/",
+   "datum": "2026-12-24",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Årets enda lediga dag – så firar stjärnorna jul: ”En Ferrari”",
    "lank": "https://www.expressen.se/tv/sport/trav/arets-enda-lediga-dag-sa-firar-stjarnorna-jul-en-ferrari/",
@@ -92,30 +110,6 @@
    "lank": "https://www.expressen.se/tv/sport/simning/fd-parasimmaren-oppnar-upp-om-morfinmissbruket-/",
    "datum": "2026-12-22",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Loui Sands nya karriär – lämnat handbollen helt",
-   "lank": "https://www.expressen.se/tv/sport/handboll/loui-sands-nya-karriar-lamnat-handbollen-helt/",
-   "datum": "2026-12-21",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Riveiros utspel efter uppbrottet med AIK: ”I can not continue”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/riveiros-utspel-efter-uppbrottet-med-aik-i-can-not-continue/",
-   "datum": "2026-12-21",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Slår fast: LHC åker ur SHL",
-   "lank": "https://www.expressen.se/tv/sport/hockey/shl/slar-fast-lhc-aker-ur-shl/",
-   "datum": "2026-12-21",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hockeypuls: Från Ica till SHL",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hockeypuls-fran-ica-till-shl/",
-   "datum": "2026-12-21",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
@@ -134,9 +128,19 @@
     "styrkelyft",
     "styrkelyftet"
    ]
+  },
+  {
+   "kalla": "Mitt i Stockholm",
+   "rubrik": "Så tränar du som en världsmästare: ”Är värt det”",
+   "lank": "https://www.mitti.se/stockholm/solna/sa-tranar-du-som-en-varldsmastare-ar-vart-det/",
+   "datum": "2026-12-24",
+   "hittad_via": [
+    "mästerskap"
+   ],
+   "annan_sport": [
+    "styrkelyft"
+   ]
   }
  ],
- "fel": [
-  "Google Nyheter: VM tyngdlyftning (sv) – HTTP Error 429: Too Many Requests"
- ]
+ "fel": []
 }
