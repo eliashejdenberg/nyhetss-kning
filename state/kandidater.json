@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-25T10:19+01:00",
+ "skapad": "2026-12-26T06:54+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -17,25 +17,28 @@
     "LJUD"
    ],
    "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Det stora frågeavsnittet",
-   "lank": "https://www.sverigesradio.se/avsnitt/det-stora-frageavsnittet",
-   "datum": "2026-12-22",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [
-    "LJUD"
-   ],
-   "hint": "kunde inte läsa artikeln"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Hockeypuls: Sam Hallam",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hockeypuls-sam-hallam/",
+   "datum": "2026-12-26",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Har med sig nära vännen på hjälmen: \"Kommer sakna honom\"",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/har-med-sig-nara-vannen-pa-hjalmen-kommer-sakna-honom/",
+   "datum": "2026-12-25",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Tre snabba med Hanna Friberg: ”I'm here to stay”",
+   "lank": "https://www.expressen.se/tv/sport/trav/tre-snabba-med-hanna-friberg-im-here-to-stay/",
+   "datum": "2026-12-25",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Hemma hos Anette Norberg ",
    "lank": "https://www.expressen.se/tv/sport/hemma-hos-anette-norberg-/",
@@ -94,42 +97,6 @@
    "rubrik": "Avslöjar sanningen bakom namnet ",
    "lank": "https://www.expressen.se/tv/sport/hockey/jvm/avslojar-sanningen-bakom-namnet-/",
    "datum": "2026-12-23",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Från Ica Kvantum till SHL: ”Lite skillnad”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/shl/fran-ica-kvantum-till-shl-lite-skillnad/",
-   "datum": "2026-12-22",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Flicka kramade spelare – kvinnliga supportrar portas",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/flicka-kramade-spelare-kvinnliga-supportrar-portas/",
-   "datum": "2026-12-22",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Så firar handbollsprofilen jul ",
-   "lank": "https://www.expressen.se/tv/sport/handboll/sa-firar-handbollsprofilen-jul-/",
-   "datum": "2026-12-22",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Gamla kontra nya Djurgården: ”Haveri organisatoriskt”",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/gamla-kontra-nya-djurgarden-haveri-organisatoriskt/",
-   "datum": "2026-12-22",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Före detta parasimmaren öppnar upp om morfinmissbruket ",
-   "lank": "https://www.expressen.se/tv/sport/simning/fore-detta-parasimmaren-oppnar-upp-om-morfinmissbruket-/",
-   "datum": "2026-12-22",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Fd parasimmaren öppnar upp om morfinmissbruket ",
-   "lank": "https://www.expressen.se/tv/sport/simning/fd-parasimmaren-oppnar-upp-om-morfinmissbruket-/",
-   "datum": "2026-12-22",
    "nämner_tyngdlyftning": false
   }
  ],
