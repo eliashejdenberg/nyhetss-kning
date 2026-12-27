@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-26T09:54+01:00",
- "sokningar": 118,
+ "skapad": "2026-12-27T06:54+01:00",
+ "sokningar": 119,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
@@ -17,10 +17,80 @@
     "LJUD"
    ],
    "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "NEWS.am Sport - Ամենը՝ սպորտի մասին",
+   "rubrik": "Armenia's best Weightlifters of 2026",
+   "lank": "https://sport.news.am/en/news/171107",
+   "datum": "2026-12-24",
+   "hittad_via": [
+    "utländsk"
+   ],
+   "sprak": "ENGELSKA",
+   "las": true,
+   "media": [],
+   "ingress": "The Weightlifting Federation of Armenia...",
+   "utdrag": "Armenia's best Weightlifters of 2026 | NEWS.am Sport - All about sports сайта один раз добавьте код загрузчика (media systmes)--> Feed Liverpool let victory slip away (video) The best transfers in the English…",
+   "sportord_i_texten": 9,
+   "hint": "trolig"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Orden om Salming: ”Han var väldigt osjälvisk”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/orden-om-salming-han-var-valdigt-osjalvisk/",
+   "datum": "2026-12-27",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Sverige förlorar JVM-premiären – första på 20 år",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/sverige-forlorar-jvm-premiaren-forsta-pa-20-ar/",
+   "datum": "2026-12-27",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Sverige reducerar två gånger på en minut",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/sverige-reducerar-tva-ganger-pa-en-minut/",
+   "datum": "2026-12-27",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Finland gör mål – efter kritiserade utvisningen",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/finland-gor-mal-efter-kritiserade-utvisningen/",
+   "datum": "2026-12-27",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Så går det för Sverige i JVM",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/sa-gar-det-for-sverige-i-jvm/",
+   "datum": "2026-12-26",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "JVM-puls: Rankar alla lag i JVM",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/jvm-puls-rankar-alla-lag-i-jvm/",
+   "datum": "2026-12-26",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Hur följer Pelle Larsson SBL idag?",
+   "lank": "https://www.expressen.se/tv/sport/basket/hur-foljer-pelle-larsson-sbl-idag/",
+   "datum": "2026-12-26",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Vilda firandet efter när Hammarby förlorade guldet",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/vilda-firandet-efter-nar-hammarby-forlorade-guldet/",
+   "datum": "2026-12-26",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Höjdpunkter IK Sirius–Hammarby: 2–2",
+   "lank": "https://www.expressen.se/tv/sport/bandy/hojdpunkter-ik-sirius-hammarby-2-2/",
+   "datum": "2026-12-26",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Föredetta simhopparens oväntade flytt till sommarstugan ",
    "lank": "https://www.expressen.se/tv/sport/simning/foredetta-simhopparens-ovantade-flytt-till-sommarstugan-/",
@@ -74,55 +144,9 @@
    "lank": "https://www.expressen.se/tv/sport/trav/arets-enda-lediga-dag-sa-firar-stjarnorna-jul-en-ferrari/",
    "datum": "2026-12-24",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Julklappen från flickvännen – trendigt läppbalsam",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/julklappen-fran-flickvannen-trendigt-lappbalsam/",
-   "datum": "2026-12-23",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": " Kärleken avslöjades – Andersson kräver svar",
-   "lank": "https://www.expressen.se/tv/sport/langdskidor/-karleken-avslojades-andersson-kraver-svar/",
-   "datum": "2026-12-23",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Stryktipset inför Boxing Day-omgången den 26 december",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/261222_stryket-boxingday-special/",
-   "datum": "2026-12-23",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Snuvades på SM-guldet: ”Raderade hans nummer”",
-   "lank": "https://www.expressen.se/tv/sport/alpint/snuvades-pa-sm-guldet-raderade-hans-nummer/",
-   "datum": "2026-12-23",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Avslöjar sanningen bakom namnet ",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/avslojar-sanningen-bakom-namnet-/",
-   "datum": "2026-12-23",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
-  {
-   "kalla": "SVT Nyheter",
-   "rubrik": "Styrkelyftstalangen Liv, 14, tränar inför sitt första SM",
-   "lank": "https://www.svt.se/nyheter/lokalt/vastmanland/styrkelyftstalangen-liv-14-tranar-infor-sitt-forsta-sm",
-   "datum": "2026-12-24",
-   "hittad_via": [
-    "mästerskap"
-   ],
-   "annan_sport": [
-    "bänkpress",
-    "knäböj",
-    "marklyft",
-    "styrkelyft",
-    "styrkelyftet"
-   ]
-  },
   {
    "kalla": "Mitt i Stockholm",
    "rubrik": "Så tränar du som en världsmästare: ”Är värt det”",
