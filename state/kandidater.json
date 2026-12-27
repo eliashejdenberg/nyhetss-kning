@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-27T06:54+01:00",
- "sokningar": 119,
+ "skapad": "2026-12-27T10:06+01:00",
+ "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
@@ -17,26 +17,16 @@
     "LJUD"
    ],
    "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "NEWS.am Sport - Ամենը՝ սպորտի մասին",
-   "rubrik": "Armenia's best Weightlifters of 2026",
-   "lank": "https://sport.news.am/en/news/171107",
-   "datum": "2026-12-24",
-   "hittad_via": [
-    "utländsk"
-   ],
-   "sprak": "ENGELSKA",
-   "las": true,
-   "media": [],
-   "ingress": "The Weightlifting Federation of Armenia...",
-   "utdrag": "Armenia's best Weightlifters of 2026 | NEWS.am Sport - All about sports сайта один раз добавьте код загрузчика (media systmes)--> Feed Liverpool let victory slip away (video) The best transfers in the English…",
-   "sportord_i_texten": 9,
-   "hint": "trolig"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Höjdpunkter: Se målen från Sverige–Finland",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/hojdpunkter-se-malen-fran-sverige-finland/",
+   "datum": "2026-12-27",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Orden om Salming: ”Han var väldigt osjälvisk”",
    "lank": "https://www.expressen.se/tv/sport/hockey/orden-om-salming-han-var-valdigt-osjalvisk/",
