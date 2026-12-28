@@ -1,8 +1,77 @@
 {
- "skapad": "2026-12-27T10:06+01:00",
- "sokningar": 118,
+ "skapad": "2026-12-28T06:54+01:00",
+ "sokningar": 121,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Garpenlövs varning efter segern: ”Behövs bättre spel”",
+   "lank": "https://www.sverigesradio.se/artikel/garpenlovs-varning-efter-segern-behovs-battre-spel",
+   "datum": "2026-12-28",
+   "hittad_via": [
+    "Sveriges Radio: Ahlm"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Göteborgs-Posten",
+   "rubrik": "Gick från crossfit till tyngdlyftning – vann SM efter två månader",
+   "lank": "https://www.gp.se/sport/hugo-ottosson-bytte-crossfit-mot-tyngdlyftning-vann-sm-efter-tva-manader.553ad1db-a274-5902-b09a-eaa359329e4a",
+   "datum": "2026-12-27",
+   "hittad_via": [
+    "allmän",
+    "mästerskap",
+    "lyftare",
+    "lyftare (bara namn)"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [],
+   "annan_sport": [
+    "crossfit"
+   ],
+   "hint": "trolig"
+  },
+  {
+   "kalla": "TV4 Nyheterna",
+   "rubrik": "Sara hittade styrkan i tyngdlyftningen",
+   "lank": "https://www.tv4.se/klipp/va/a15bab534d030ac7883e/sara-hittade-styrkan-i-tyngdlyftningen",
+   "datum": "2026-12-27",
+   "hittad_via": [
+    "allmän"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [
+    "VIDEO"
+   ],
+   "ingress": "Tyngdlyftning är något som historiskt sett förknippats med svettiga män och testosteron. Men allt fler kvinnor utövar träningsformen. Journalisten Sara Martinsson har skrivit en personlig bok om st...",
+   "utdrag": "Sara hittade styrkan i tyngdlyftningen Början på sidans innehåll Nyheter från TV4 11 januari 2021 5:42 Sara hittade styrkan i tyngdlyftningen Fler artiklar från Nyheter från TV4 Just nu Ukraina: Attack mot vapenfabrik…",
+   "sportord_i_texten": 2,
+   "hint": "trolig"
+  },
+  {
+   "kalla": "Göteborgs-Posten",
+   "rubrik": "Hammarby fick revansch på Sirius – kvitterade sent",
+   "lank": "https://www.gp.se/sport/hammarby-fick-revansch-pa-sirius-kvitterade-sent.e21d71fd-3ff8-59d6-8c2e-33f9dbeb8657",
+   "datum": "2026-12-26",
+   "hittad_via": [
+    "mästerskap"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [],
+   "ingress": "För knappt en månad sedan möttes Hammarby och Sirius i kampen om SM-guldet i fotboll, där Sirius till slut stod som segrare. Nu drabbade klubbarna samman igen, den här gången i den klassiska annandagsbandyn. Mötet i Uppsala slutade oavgjort, 2–2.",
+   "utdrag": "…it sportens premiärdag. Rättelse: I en tidigare version angavs en felaktig uppgift om bandyns premiärdag. TT Senaste nytt - Sport Ikon pil höger igår 12:42 Gick från crossfit till tyngdlyftning – vann SM 2026-12-26 SVT-profilen: ”Hjärtat slog i halsen” 2026-12-24 Hur mycket minns du av sportåret 2026? 2026-12-23 Så ville agenterna styra elitklubbens spelaraffärer ANNONS",
+   "sportord_i_texten": 1,
+   "annan_sport": [
+    "crossfit"
+   ],
+   "hint": "osäker – nämner tyngdlyftning lite"
+  },
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Juldagsmorgon med Maja och Lina",
@@ -21,6 +90,66 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Sverige vinner mot Slovakien efter Genborgs hattrick",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/sverige-vinner-mot-slovakien-efter-genborgs-hattrick/",
+   "datum": "2026-12-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Höjdpunkter Slovaken–Sverige: 2–5",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/hojdpunkter-slovaken-sverige-2-5/",
+   "datum": "2026-12-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Plumins med en jätteräddning: ”OTROLIGT!”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/plumins-med-en-jatteraddning-otroligt/",
+   "datum": "2026-12-27",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Efter skräckskadan: ”Ren idioti att spela med visir”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/efter-skrackskadan-ren-idioti-att-spela-med-visir/",
+   "datum": "2026-12-27",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Kan bli historisk: ”Hade varit coolt”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/kan-bli-historisk-hade-varit-coolt/",
+   "datum": "2026-12-27",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Gästrin tappade bort guldmedaljen – vilda jakten under festnatten",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/gastrin-tappade-bort-guldmedaljen-vilda-jakten-under-festnatten/",
+   "datum": "2026-12-27",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "JVM-puls: Domarens skämmiga val i JVM",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/jvm-puls-domarens-skammiga-val-i-jvm/",
+   "datum": "2026-12-27",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Hyllar Milan Sundström: ”Extremt högt hockey-IQ”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hyllar-milan-sundstrom-extremt-hogt-hockey-iq/",
+   "datum": "2026-12-27",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "”Red idioti att spela med visir”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/red-idioti-att-spela-med-visir/",
+   "datum": "2026-12-27",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Sverige reducerar två gånger på en minut",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/sverige-reducerar-tva-ganger-pa-en-minut-/",
+   "datum": "2026-12-27",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Höjdpunkter: Se målen från Sverige–Finland",
    "lank": "https://www.expressen.se/tv/sport/hockey/jvm/hojdpunkter-se-malen-fran-sverige-finland/",
@@ -80,75 +209,8 @@
    "lank": "https://www.expressen.se/tv/sport/bandy/hojdpunkter-ik-sirius-hammarby-2-2/",
    "datum": "2026-12-26",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Föredetta simhopparens oväntade flytt till sommarstugan ",
-   "lank": "https://www.expressen.se/tv/sport/simning/foredetta-simhopparens-ovantade-flytt-till-sommarstugan-/",
-   "datum": "2026-12-26",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hockeypuls: Sam Hallam",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hockeypuls-sam-hallam/",
-   "datum": "2026-12-26",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Har med sig nära vännen på hjälmen: \"Kommer sakna honom\"",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/har-med-sig-nara-vannen-pa-hjalmen-kommer-sakna-honom/",
-   "datum": "2026-12-25",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Tre snabba med Hanna Friberg: ”I'm here to stay”",
-   "lank": "https://www.expressen.se/tv/sport/trav/tre-snabba-med-hanna-friberg-im-here-to-stay/",
-   "datum": "2026-12-25",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hemma hos Anette Norberg ",
-   "lank": "https://www.expressen.se/tv/sport/hemma-hos-anette-norberg-/",
-   "datum": "2026-12-25",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Sam Hallam: ”Ibland är jag arrogant”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/sam-hallam-ibland-ar-jag-arrogant/",
-   "datum": "2026-12-25",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Mohamed, 25, är en av världens snabbaste",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/mohamed-25-ar-en-av-varldens-snabbaste/",
-   "datum": "2026-12-24",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "JVM-talangen reagerar på sin look-alike: \"Jag tar den\"",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/jvm-talangen-reagerar-pa-sin-look-alike-jag-tar-den/",
-   "datum": "2026-12-24",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Årets enda lediga dag – så firar stjärnorna jul: ”En Ferrari”",
-   "lank": "https://www.expressen.se/tv/sport/trav/arets-enda-lediga-dag-sa-firar-stjarnorna-jul-en-ferrari/",
-   "datum": "2026-12-24",
-   "nämner_tyngdlyftning": false
   }
  ],
- "troligen_inte": [
-  {
-   "kalla": "Mitt i Stockholm",
-   "rubrik": "Så tränar du som en världsmästare: ”Är värt det”",
-   "lank": "https://www.mitti.se/stockholm/solna/sa-tranar-du-som-en-varldsmastare-ar-vart-det/",
-   "datum": "2026-12-24",
-   "hittad_via": [
-    "mästerskap"
-   ],
-   "annan_sport": [
-    "styrkelyft"
-   ]
-  }
- ],
+ "troligen_inte": [],
  "fel": []
 }
