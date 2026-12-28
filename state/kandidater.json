@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-28T06:54+01:00",
- "sokningar": 121,
+ "skapad": "2026-12-28T11:03+01:00",
+ "sokningar": 119,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
@@ -17,25 +17,6 @@
    "hint": "kunde inte läsa artikeln"
   },
   {
-   "kalla": "Göteborgs-Posten",
-   "rubrik": "Gick från crossfit till tyngdlyftning – vann SM efter två månader",
-   "lank": "https://www.gp.se/sport/hugo-ottosson-bytte-crossfit-mot-tyngdlyftning-vann-sm-efter-tva-manader.553ad1db-a274-5902-b09a-eaa359329e4a",
-   "datum": "2026-12-27",
-   "hittad_via": [
-    "allmän",
-    "mästerskap",
-    "lyftare",
-    "lyftare (bara namn)"
-   ],
-   "sprak": "",
-   "las": true,
-   "media": [],
-   "annan_sport": [
-    "crossfit"
-   ],
-   "hint": "trolig"
-  },
-  {
    "kalla": "TV4 Nyheterna",
    "rubrik": "Sara hittade styrkan i tyngdlyftningen",
    "lank": "https://www.tv4.se/klipp/va/a15bab534d030ac7883e/sara-hittade-styrkan-i-tyngdlyftningen",
@@ -49,47 +30,31 @@
     "VIDEO"
    ],
    "ingress": "Tyngdlyftning är något som historiskt sett förknippats med svettiga män och testosteron. Men allt fler kvinnor utövar träningsformen. Journalisten Sara Martinsson har skrivit en personlig bok om st...",
-   "utdrag": "Sara hittade styrkan i tyngdlyftningen Början på sidans innehåll Nyheter från TV4 11 januari 2021 5:42 Sara hittade styrkan i tyngdlyftningen Fler artiklar från Nyheter från TV4 Just nu Ukraina: Attack mot vapenfabrik…",
+   "utdrag": "Sara hittade styrkan i tyngdlyftningen Början på sidans innehåll Nyheter från TV4 11 januari 2021 5:42 Sara hittade styrkan i tyngdlyftningen Fler artiklar från Nyheter från TV4 USA:s attack mot Kuba Vittnet inifrån Ku…",
    "sportord_i_texten": 2,
    "hint": "trolig"
-  },
-  {
-   "kalla": "Göteborgs-Posten",
-   "rubrik": "Hammarby fick revansch på Sirius – kvitterade sent",
-   "lank": "https://www.gp.se/sport/hammarby-fick-revansch-pa-sirius-kvitterade-sent.e21d71fd-3ff8-59d6-8c2e-33f9dbeb8657",
-   "datum": "2026-12-26",
-   "hittad_via": [
-    "mästerskap"
-   ],
-   "sprak": "",
-   "las": true,
-   "media": [],
-   "ingress": "För knappt en månad sedan möttes Hammarby och Sirius i kampen om SM-guldet i fotboll, där Sirius till slut stod som segrare. Nu drabbade klubbarna samman igen, den här gången i den klassiska annandagsbandyn. Mötet i Uppsala slutade oavgjort, 2–2.",
-   "utdrag": "…it sportens premiärdag. Rättelse: I en tidigare version angavs en felaktig uppgift om bandyns premiärdag. TT Senaste nytt - Sport Ikon pil höger igår 12:42 Gick från crossfit till tyngdlyftning – vann SM 2026-12-26 SVT-profilen: ”Hjärtat slog i halsen” 2026-12-24 Hur mycket minns du av sportåret 2026? 2026-12-23 Så ville agenterna styra elitklubbens spelaraffärer ANNONS",
-   "sportord_i_texten": 1,
-   "annan_sport": [
-    "crossfit"
-   ],
-   "hint": "osäker – nämner tyngdlyftning lite"
-  },
-  {
-   "kalla": "Sveriges Radio",
-   "rubrik": "Juldagsmorgon med Maja och Lina",
-   "lank": "https://www.sverigesradio.se/avsnitt/juldagsmorgon-med-maja-och-lina",
-   "datum": "2026-12-25",
-   "hittad_via": [
-    "Sveriges Radio: Ahlm"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [
-    "LJUD"
-   ],
-   "hint": "kunde inte läsa artikeln"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Här slår luktsaltet till på svenska spelarna ",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/har-slar-luktsaltet-till-pa-svenska-spelarna-/",
+   "datum": "2026-12-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "JULSPECIAL: Noa och Petters årskrönika – del 1",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/julspecial-noa-och-petters-arskronika-del-1/",
+   "datum": "2026-12-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Här vägrar han skaka motståndarens hand",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/har-vagrar-han-skaka-motstandarens-hand/",
+   "datum": "2026-12-28",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Sverige vinner mot Slovakien efter Genborgs hattrick",
    "lank": "https://www.expressen.se/tv/sport/hockey/jvm/sverige-vinner-mot-slovakien-efter-genborgs-hattrick/",
@@ -191,26 +156,18 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/jvm-puls-rankar-alla-lag-i-jvm/",
    "datum": "2026-12-26",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hur följer Pelle Larsson SBL idag?",
-   "lank": "https://www.expressen.se/tv/sport/basket/hur-foljer-pelle-larsson-sbl-idag/",
-   "datum": "2026-12-26",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Vilda firandet efter när Hammarby förlorade guldet",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/allsvenskan/vilda-firandet-efter-nar-hammarby-forlorade-guldet/",
-   "datum": "2026-12-26",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Höjdpunkter IK Sirius–Hammarby: 2–2",
-   "lank": "https://www.expressen.se/tv/sport/bandy/hojdpunkter-ik-sirius-hammarby-2-2/",
-   "datum": "2026-12-26",
-   "nämner_tyngdlyftning": false
   }
  ],
- "troligen_inte": [],
+ "troligen_inte": [
+  {
+   "kalla": "Göteborgs-Posten",
+   "rubrik": "Hammarby fick revansch på Sirius – kvitterade sent",
+   "lank": "https://www.gp.se/sport/hammarby-fick-revansch-pa-sirius-kvitterade-sent.e21d71fd-3ff8-59d6-8c2e-33f9dbeb8657",
+   "datum": "2026-12-26",
+   "hittad_via": [
+    "mästerskap"
+   ]
+  }
+ ],
  "fel": []
 }
