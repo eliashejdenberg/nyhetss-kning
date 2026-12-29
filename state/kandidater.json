@@ -1,12 +1,12 @@
 {
- "skapad": "2026-12-28T11:03+01:00",
+ "skapad": "2026-12-29T06:54+01:00",
  "sokningar": 119,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Garpenlövs varning efter segern: ”Behövs bättre spel”",
-   "lank": "https://www.sverigesradio.se/artikel/garpenlovs-varning-efter-segern-behovs-battre-spel",
+   "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONXFQMmpjcnFnR0tiaHAwQXR6Q1c0aWhtQ09vQ29XMDl3LVExekNrc1Z1OFdkMHNhSHMwd0trcGJKcVdkQmI5VkI3cmZMVzNHR2JtM1F5SzYtZlJHZkZ5aUNtZ2J6VjN0dFgzbzZ4YWdKcGFZeHotdU9EclRURTdub2h2cWQ1TUxSOVNiOFhyT2s?oc=5",
    "datum": "2026-12-28",
    "hittad_via": [
     "Sveriges Radio: Ahlm"
@@ -30,13 +30,61 @@
     "VIDEO"
    ],
    "ingress": "Tyngdlyftning är något som historiskt sett förknippats med svettiga män och testosteron. Men allt fler kvinnor utövar träningsformen. Journalisten Sara Martinsson har skrivit en personlig bok om st...",
-   "utdrag": "Sara hittade styrkan i tyngdlyftningen Början på sidans innehåll Nyheter från TV4 11 januari 2021 5:42 Sara hittade styrkan i tyngdlyftningen Fler artiklar från Nyheter från TV4 USA:s attack mot Kuba Vittnet inifrån Ku…",
+   "utdrag": "Sara hittade styrkan i tyngdlyftningen Början på sidans innehåll Nyheter från TV4 11 januari 2021 5:42 Sara hittade styrkan i tyngdlyftningen Fler artiklar från Nyheter från TV4 Just nu USA: Attackerat iransk drönare F…",
    "sportord_i_texten": 2,
    "hint": "trolig"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Jimmy Nordin bryter mot lagen: ”Tror vi plundrar”",
+   "lank": "https://www.expressen.se/tv/sport/friidrott/jimmy-nordin-bryter-mot-lagen-tror-vi-plundrar/",
+   "datum": "2026-12-29",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Skräckbilderna – flyger med huvudet in i sargen",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/skrackbilderna-flyger-med-huvudet-in-i-sargen-/",
+   "datum": "2026-12-29",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Tvingas gå av efter tacklingen: ”Hjälmen flyger!”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/tvingas-ga-av-efter-tacklingen-hjalmen-flyger/",
+   "datum": "2026-12-29",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "20 år sedan Let's dance: ”Han blev skitförbannad”",
+   "lank": "https://www.expressen.se/tv/sport/20-ar-sedan-lets-dance-han-blev-skitforbannad-/",
+   "datum": "2026-12-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "20 år sedan Let's dance: ”Han blev skitförbannad”",
+   "lank": "https://www.expressen.se/tv/sport/20-ar-sedan-lets-dance-han-blev-skitforbannad/",
+   "datum": "2026-12-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Här börjar planen brinna mitt under finalen",
+   "lank": "https://www.expressen.se/tv/sport/basket/har-borjar-planen-brinna-mitt-under-finalen/",
+   "datum": "2026-12-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "”Vad är det som pågår i Slovakien?”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/vad-ar-det-som-pagar-i-slovakien/",
+   "datum": "2026-12-28",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Utspelet: ”Det är hjärndött”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/utspelet-det-ar-hjarndott/",
+   "datum": "2026-12-28",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Här slår luktsaltet till på svenska spelarna ",
    "lank": "https://www.expressen.se/tv/sport/hockey/jvm/har-slar-luktsaltet-till-pa-svenska-spelarna-/",
@@ -107,54 +155,6 @@
    "rubrik": "”Red idioti att spela med visir”",
    "lank": "https://www.expressen.se/tv/sport/hockey/jvm/red-idioti-att-spela-med-visir/",
    "datum": "2026-12-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Sverige reducerar två gånger på en minut",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/sverige-reducerar-tva-ganger-pa-en-minut-/",
-   "datum": "2026-12-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Höjdpunkter: Se målen från Sverige–Finland",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/hojdpunkter-se-malen-fran-sverige-finland/",
-   "datum": "2026-12-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Orden om Salming: ”Han var väldigt osjälvisk”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/orden-om-salming-han-var-valdigt-osjalvisk/",
-   "datum": "2026-12-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Sverige förlorar JVM-premiären – första på 20 år",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/sverige-forlorar-jvm-premiaren-forsta-pa-20-ar/",
-   "datum": "2026-12-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Sverige reducerar två gånger på en minut",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/sverige-reducerar-tva-ganger-pa-en-minut/",
-   "datum": "2026-12-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Finland gör mål – efter kritiserade utvisningen",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/finland-gor-mal-efter-kritiserade-utvisningen/",
-   "datum": "2026-12-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Så går det för Sverige i JVM",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/sa-gar-det-for-sverige-i-jvm/",
-   "datum": "2026-12-26",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "JVM-puls: Rankar alla lag i JVM",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/jvm-puls-rankar-alla-lag-i-jvm/",
-   "datum": "2026-12-26",
    "nämner_tyngdlyftning": false
   }
  ],
