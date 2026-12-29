@@ -1,12 +1,12 @@
 {
- "skapad": "2026-12-29T06:54+01:00",
- "sokningar": 119,
+ "skapad": "2026-12-29T10:50+01:00",
+ "sokningar": 120,
  "misslyckade_sokningar": 0,
  "kandidater": [
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Garpenlövs varning efter segern: ”Behövs bättre spel”",
-   "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONXFQMmpjcnFnR0tiaHAwQXR6Q1c0aWhtQ09vQ29XMDl3LVExekNrc1Z1OFdkMHNhSHMwd0trcGJKcVdkQmI5VkI3cmZMVzNHR2JtM1F5SzYtZlJHZkZ5aUNtZ2J6VjN0dFgzbzZ4YWdKcGFZeHotdU9EclRURTdub2h2cWQ1TUxSOVNiOFhyT2s?oc=5",
+   "lank": "https://www.sverigesradio.se/artikel/garpenlovs-varning-efter-segern-behovs-battre-spel",
    "datum": "2026-12-28",
    "hittad_via": [
     "Sveriges Radio: Ahlm"
@@ -30,13 +30,44 @@
     "VIDEO"
    ],
    "ingress": "Tyngdlyftning är något som historiskt sett förknippats med svettiga män och testosteron. Men allt fler kvinnor utövar träningsformen. Journalisten Sara Martinsson har skrivit en personlig bok om st...",
-   "utdrag": "Sara hittade styrkan i tyngdlyftningen Början på sidans innehåll Nyheter från TV4 11 januari 2021 5:42 Sara hittade styrkan i tyngdlyftningen Fler artiklar från Nyheter från TV4 Just nu USA: Attackerat iransk drönare F…",
+   "utdrag": "Sara hittade styrkan i tyngdlyftningen Början på sidans innehåll Nyheter från TV4 11 januari 2021 5:42 Sara hittade styrkan i tyngdlyftningen Fler artiklar från Nyheter från TV4 Just nu Elfel vid Stockholm C – tågstrul…",
    "sportord_i_texten": 2,
    "hint": "trolig"
+  },
+  {
+   "kalla": "Göteborgs-Posten",
+   "rubrik": "Hammarby fick revansch på Sirius – kvitterade sent",
+   "lank": "https://www.gp.se/sport/hammarby-fick-revansch-pa-sirius-kvitterade-sent.e21d71fd-3ff8-59d6-8c2e-33f9dbeb8657",
+   "datum": "2026-12-26",
+   "hittad_via": [
+    "mästerskap"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [],
+   "ingress": "För knappt en månad sedan möttes Hammarby och Sirius i kampen om SM-guldet i fotboll, där Sirius till slut stod som segrare. Nu drabbade klubbarna samman igen, den här gången i den klassiska annandagsbandyn. Mötet i Uppsala slutade oavgjort, 2–2.",
+   "utdrag": "…gavs en felaktig uppgift om bandyns premiärdag. TT Senaste nytt - Sport Ikon pil höger igår 11:53 Stjärnorna som fick sitt stora genombrott 2026 2026-12-27 Gick från crossfit till tyngdlyftning – vann SM 2026-12-26 SVT-profilen: ”Hjärtat slog i halsen” 2026-12-24 Hur mycket minns du av sportåret 2026? ANNONS",
+   "sportord_i_texten": 1,
+   "annan_sport": [
+    "crossfit"
+   ],
+   "hint": "osäker – nämner tyngdlyftning lite"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "JULSPECIAL: Noa och Petters årskrönika – del 2",
+   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/julspecial-noa-och-petters-arskronika-del-2/",
+   "datum": "2026-12-29",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Förvirringen – måltutan går efter stolpskott",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/forvirringen-maltutan-gar-efter-stolpskott/",
+   "datum": "2026-12-29",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Jimmy Nordin bryter mot lagen: ”Tror vi plundrar”",
    "lank": "https://www.expressen.se/tv/sport/friidrott/jimmy-nordin-bryter-mot-lagen-tror-vi-plundrar/",
@@ -144,30 +175,8 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/jvm-puls-domarens-skammiga-val-i-jvm/",
    "datum": "2026-12-27",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Hyllar Milan Sundström: ”Extremt högt hockey-IQ”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/hyllar-milan-sundstrom-extremt-hogt-hockey-iq/",
-   "datum": "2026-12-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "”Red idioti att spela med visir”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/red-idioti-att-spela-med-visir/",
-   "datum": "2026-12-27",
-   "nämner_tyngdlyftning": false
   }
  ],
- "troligen_inte": [
-  {
-   "kalla": "Göteborgs-Posten",
-   "rubrik": "Hammarby fick revansch på Sirius – kvitterade sent",
-   "lank": "https://www.gp.se/sport/hammarby-fick-revansch-pa-sirius-kvitterade-sent.e21d71fd-3ff8-59d6-8c2e-33f9dbeb8657",
-   "datum": "2026-12-26",
-   "hittad_via": [
-    "mästerskap"
-   ]
-  }
- ],
+ "troligen_inte": [],
  "fel": []
 }
