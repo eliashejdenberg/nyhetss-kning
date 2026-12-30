@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-30T06:54+01:00",
+ "skapad": "2026-12-30T10:41+01:00",
  "sokningar": 119,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -10,6 +10,20 @@
    "datum": "2026-12-30",
    "hittad_via": [
     "Sveriges Radio: Sundqvist"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Dala-Demokraten",
+   "rubrik": "Falufödde ex-friidrottsstjärnan kämpar för att bli skuldfri",
+   "lank": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkNnT0duQ1RVQlp0NjlaX2JleXY1RkJCLVM4LVJaT0ZNRmU5eU5JTWlKUWdkM2VxTnFDSkdEQWlOYzgtTFFnY2tMcnA4eC1lUlV3TGY3TFlGY1lwMTdfLXF4c2VudXl4Ym56bjBCdFExcjhaVzZKSDFRekN4TWZhNTdyZ0VwSmRCRU1qelllR1J4LTBzYkJ4ajdlNEJhOFlW?oc=5",
+   "datum": "2026-12-29",
+   "hittad_via": [
+    "allmän",
+    "mästerskap"
    ],
    "sprak": "",
    "las": false,
@@ -69,13 +83,31 @@
     "VIDEO"
    ],
    "ingress": "Tyngdlyftning är något som historiskt sett förknippats med svettiga män och testosteron. Men allt fler kvinnor utövar träningsformen. Journalisten Sara Martinsson har skrivit en personlig bok om st...",
-   "utdrag": "Sara hittade styrkan i tyngdlyftningen Början på sidans innehåll Nyheter från TV4 11 januari 2021 5:42 Sara hittade styrkan i tyngdlyftningen Fler artiklar från Nyheter från TV4 Just nu Hundratals gruvarbetare fast eft…",
+   "utdrag": "Sara hittade styrkan i tyngdlyftningen Början på sidans innehåll Nyheter från TV4 11 januari 2021 5:42 Sara hittade styrkan i tyngdlyftningen Fler artiklar från Nyheter från TV4 Just nu Norsk polis får pistol Vårby 15-…",
    "sportord_i_texten": 2,
    "hint": "trolig"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Bjuder på show – mitt under ishaveriet",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/bjuder-pa-show-mitt-under-ishaveriet/",
+   "datum": "2026-12-30",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Sverige nära fiasko – illa ute mot Tyskland",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/sverige-nara-fiasko-illa-ute-mot-tyskland/",
+   "datum": "2026-12-30",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Dan Beutler blindrankar målvakter",
+   "lank": "https://www.expressen.se/tv/sport/handboll/dan-beutler-blindrankar-malvakter/",
+   "datum": "2026-12-30",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Höjdpunkter Sverige – Tyskland: 2–1",
    "lank": "https://www.expressen.se/tv/sport/hockey/jvm/hojdpunkter-sverige-tyskland-2-1/",
@@ -177,37 +209,9 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/jvm/har-vagrar-han-skaka-motstandarens-hand/",
    "datum": "2026-12-28",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Sverige vinner mot Slovakien efter Genborgs hattrick",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/sverige-vinner-mot-slovakien-efter-genborgs-hattrick/",
-   "datum": "2026-12-28",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Höjdpunkter Slovaken–Sverige: 2–5",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/hojdpunkter-slovaken-sverige-2-5/",
-   "datum": "2026-12-28",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Plumins med en jätteräddning: ”OTROLIGT!”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/plumins-med-en-jatteraddning-otroligt/",
-   "datum": "2026-12-27",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
-  {
-   "kalla": "Dala-Demokraten",
-   "rubrik": "Falufödde ex-friidrottsstjärnan kämpar för att bli skuldfri",
-   "lank": "https://www.dalademokraten.se/falun/falufodde-forre-friidrottsstjarnan-kampar-for-att-bli-skuldfri/",
-   "datum": "2026-12-29",
-   "hittad_via": [
-    "allmän",
-    "mästerskap"
-   ]
-  },
   {
    "kalla": "Göteborgs-Posten",
    "rubrik": "Tio poäng av Larsson när Miami föll",
