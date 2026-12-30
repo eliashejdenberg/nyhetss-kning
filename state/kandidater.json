@@ -1,8 +1,47 @@
 {
- "skapad": "2026-12-29T10:50+01:00",
- "sokningar": 120,
+ "skapad": "2026-12-30T06:54+01:00",
+ "sokningar": 119,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Leo Sundqvist och Loke Krantz inför JVM-matchen mot Tyskland",
+   "lank": "https://www.sverigesradio.se/artikel/leo-sundqvist-och-loke-krantz-infor-jvm-matchen-mot-tyskland",
+   "datum": "2026-12-30",
+   "hittad_via": [
+    "Sveriges Radio: Sundqvist"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Träningstips efter julmaten: Satsa på korta pass",
+   "lank": "https://www.sverigesradio.se/artikel/traningstips-efter-julmaten-satsa-pa-korta-pass",
+   "datum": "2026-12-29",
+   "hittad_via": [
+    "Sveriges Radio"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Manuel Cuesta Morúa bortförd i Havanna",
+   "lank": "https://www.sverigesradio.se/artikel/oppositionsledare-pa-kuba-gripen",
+   "datum": "2026-12-29",
+   "hittad_via": [
+    "Sveriges Radio: Ahlm"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Garpenlövs varning efter segern: ”Behövs bättre spel”",
@@ -30,32 +69,37 @@
     "VIDEO"
    ],
    "ingress": "Tyngdlyftning är något som historiskt sett förknippats med svettiga män och testosteron. Men allt fler kvinnor utövar träningsformen. Journalisten Sara Martinsson har skrivit en personlig bok om st...",
-   "utdrag": "Sara hittade styrkan i tyngdlyftningen Början på sidans innehåll Nyheter från TV4 11 januari 2021 5:42 Sara hittade styrkan i tyngdlyftningen Fler artiklar från Nyheter från TV4 Just nu Elfel vid Stockholm C – tågstrul…",
+   "utdrag": "Sara hittade styrkan i tyngdlyftningen Början på sidans innehåll Nyheter från TV4 11 januari 2021 5:42 Sara hittade styrkan i tyngdlyftningen Fler artiklar från Nyheter från TV4 Just nu Hundratals gruvarbetare fast eft…",
    "sportord_i_texten": 2,
    "hint": "trolig"
-  },
-  {
-   "kalla": "Göteborgs-Posten",
-   "rubrik": "Hammarby fick revansch på Sirius – kvitterade sent",
-   "lank": "https://www.gp.se/sport/hammarby-fick-revansch-pa-sirius-kvitterade-sent.e21d71fd-3ff8-59d6-8c2e-33f9dbeb8657",
-   "datum": "2026-12-26",
-   "hittad_via": [
-    "mästerskap"
-   ],
-   "sprak": "",
-   "las": true,
-   "media": [],
-   "ingress": "För knappt en månad sedan möttes Hammarby och Sirius i kampen om SM-guldet i fotboll, där Sirius till slut stod som segrare. Nu drabbade klubbarna samman igen, den här gången i den klassiska annandagsbandyn. Mötet i Uppsala slutade oavgjort, 2–2.",
-   "utdrag": "…gavs en felaktig uppgift om bandyns premiärdag. TT Senaste nytt - Sport Ikon pil höger igår 11:53 Stjärnorna som fick sitt stora genombrott 2026 2026-12-27 Gick från crossfit till tyngdlyftning – vann SM 2026-12-26 SVT-profilen: ”Hjärtat slog i halsen” 2026-12-24 Hur mycket minns du av sportåret 2026? ANNONS",
-   "sportord_i_texten": 1,
-   "annan_sport": [
-    "crossfit"
-   ],
-   "hint": "osäker – nämner tyngdlyftning lite"
   }
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Höjdpunkter Sverige – Tyskland: 2–1",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/hojdpunkter-sverige-tyskland-2-1/",
+   "datum": "2026-12-30",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Skidstjärnan rasar mot TV4",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/skidstjarnan-rasar-mot-tv4/",
+   "datum": "2026-12-29",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "JVM-stjärnornas kända släktingar",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/jvm-stjarnornas-kanda-slaktingar/",
+   "datum": "2026-12-29",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Cristiano Ronaldo vädjar om fred på jorden: ”Jag ber er”",
+   "lank": "https://www.expressen.se/tv/sport/fotboll/cristiano-ronaldo-vadjar-om-fred-pa-jorden-jag-ber-er/",
+   "datum": "2026-12-29",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "JULSPECIAL: Noa och Petters årskrönika – del 2",
    "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/julspecial-noa-och-petters-arskronika-del-2/",
@@ -151,32 +195,28 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/jvm/plumins-med-en-jatteraddning-otroligt/",
    "datum": "2026-12-27",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Efter skräckskadan: ”Ren idioti att spela med visir”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/efter-skrackskadan-ren-idioti-att-spela-med-visir/",
-   "datum": "2026-12-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Kan bli historisk: ”Hade varit coolt”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/kan-bli-historisk-hade-varit-coolt/",
-   "datum": "2026-12-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Gästrin tappade bort guldmedaljen – vilda jakten under festnatten",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/gastrin-tappade-bort-guldmedaljen-vilda-jakten-under-festnatten/",
-   "datum": "2026-12-27",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "JVM-puls: Domarens skämmiga val i JVM",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/jvm-puls-domarens-skammiga-val-i-jvm/",
-   "datum": "2026-12-27",
-   "nämner_tyngdlyftning": false
   }
  ],
- "troligen_inte": [],
+ "troligen_inte": [
+  {
+   "kalla": "Dala-Demokraten",
+   "rubrik": "Falufödde ex-friidrottsstjärnan kämpar för att bli skuldfri",
+   "lank": "https://www.dalademokraten.se/falun/falufodde-forre-friidrottsstjarnan-kampar-for-att-bli-skuldfri/",
+   "datum": "2026-12-29",
+   "hittad_via": [
+    "allmän",
+    "mästerskap"
+   ]
+  },
+  {
+   "kalla": "Göteborgs-Posten",
+   "rubrik": "Tio poäng av Larsson när Miami föll",
+   "lank": "https://www.gp.se/sport/tio-poang-av-larsson-nar-miami-foll.d7b9f3d0-d556-5e0c-9637-4e1b00a6c515",
+   "datum": "2026-12-30",
+   "hittad_via": [
+    "mästerskap"
+   ]
+  }
+ ],
  "fel": []
 }
