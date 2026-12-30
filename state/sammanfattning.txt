@@ -1,8 +1,16 @@
 BORTSORTERAT
+- Sveriges Radio – "Leo Sundqvist och Loke Krantz inför JVM-matchen mot Tyskland" (2026-12-30) – ishockey, hittat bara via namnet Sundqvist (kunde inte läsas)
+  https://www.sverigesradio.se/artikel/leo-sundqvist-och-loke-krantz-infor-jvm-matchen-mot-tyskland
+- Sveriges Radio – "Träningstips efter julmaten: Satsa på korta pass" (2026-12-29) – rubriken tyder på allmänna träningstips (kunde inte läsas)
+  https://www.sverigesradio.se/artikel/traningstips-efter-julmaten-satsa-pa-korta-pass
+- Sveriges Radio – "Manuel Cuesta Morúa bortförd i Havanna" (2026-12-29) – utrikesnyhet, hittat bara via namnet Ahlm (kunde inte läsas)
+  https://www.sverigesradio.se/artikel/oppositionsledare-pa-kuba-gripen
 - Sveriges Radio – "Garpenlövs varning efter segern: ”Behövs bättre spel”" (2026-12-28) – rubriken tyder på ishockey, hittat bara via namnet Ahlm (kunde inte läsas)
   https://www.sverigesradio.se/artikel/garpenlovs-varning-efter-segern-behovs-battre-spel
-- Göteborgs-Posten – "Hammarby fick revansch på Sirius – kvitterade sent" (2026-12-26) – bandy, inga tyngdlyftningsord i artikeln
-  https://www.gp.se/sport/hammarby-fick-revansch-pa-sirius-kvitterade-sent.e21d71fd-3ff8-59d6-8c2e-33f9dbeb8657
+- Dala-Demokraten – "Falufödde ex-friidrottsstjärnan kämpar för att bli skuldfri" (2026-12-29) – friidrott, inga tyngdlyftningsord i artikeln
+  https://www.dalademokraten.se/falun/falufodde-forre-friidrottsstjarnan-kampar-for-att-bli-skuldfri/
+- Göteborgs-Posten – "Tio poäng av Larsson när Miami föll" (2026-12-30) – basket, inga tyngdlyftningsord i artikeln
+  https://www.gp.se/sport/tio-poang-av-larsson-nar-miami-foll.d7b9f3d0-d556-5e0c-9637-4e1b00a6c515
 
 ÅTERPUBLICERAT
 - TV4 Nyheterna – "Sara hittade styrkan i tyngdlyftningen" (2021-01-11) – gammalt klipp från 2021 om Sara Martinssons bok, dök upp i sökningen med datum 2026-12-27
