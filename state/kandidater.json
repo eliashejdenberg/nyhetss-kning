@@ -1,10 +1,137 @@
 {
- "skapad": "2026-12-31T07:28+01:00",
- "sokningar": 9,
- "misslyckade_sokningar": 118,
- "kandidater": [],
+ "skapad": "2026-12-31T10:42+01:00",
+ "sokningar": 118,
+ "misslyckade_sokningar": 0,
+ "kandidater": [
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Ny studie: AI-coach ska hjälpa till att hålla nyårslöftet",
+   "lank": "https://www.sverigesradio.se/artikel/ny-studie-ai-coach-ska-hjalpa-till-att-halla-nyarsloftet",
+   "datum": "2026-12-31",
+   "hittad_via": [
+    "Sveriges Radio"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Ett års jakt på idéer – nu skämtar revyerna om året som gått",
+   "lank": "https://www.sverigesradio.se/artikel/ett-ars-jakt-pa-ideer-nu-skamtar-revyerna-om-aret-som-gatt",
+   "datum": "2026-12-31",
+   "hittad_via": [
+    "Sveriges Radio: Bergkvist"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Kristianstadsbladet",
+   "rubrik": "DIREKT: KIK bryter samarbete med forward",
+   "lank": "https://www.kristianstadsbladet.se/sport/sportsnack-all-lokal-idrott-pa-samma-plats/",
+   "datum": "2026-12-30",
+   "hittad_via": [
+    "mästerskap",
+    "lyftare (bara namn)"
+   ],
+   "sprak": "",
+   "las": true,
+   "media": [],
+   "ingress": "Här rapporterar Kb/NSk kort och rappt om de senaste sportnyheterna i nordöstra Skåne – allt i ett flöde.",
+   "hint": "liveflöde – inläggen kunde inte läsas, kontrollera",
+   "liveflode": true
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Knivmannen vid slottet döms till psykvård",
+   "lank": "https://www.sverigesradio.se/artikel/knivmannen-vid-slottet-doms-till-psykvard",
+   "datum": "2026-12-30",
+   "hittad_via": [
+    "Sveriges Radio: Bergkvist"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Leo Sundqvist och Loke Krantz inför JVM-matchen mot Tyskland",
+   "lank": "https://www.sverigesradio.se/artikel/leo-sundqvist-och-loke-krantz-infor-jvm-matchen-mot-tyskland",
+   "datum": "2026-12-30",
+   "hittad_via": [
+    "Sveriges Radio: Sundqvist"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Garpenlövs hårda dom mot Juniorkronorna: ”Underkänt”",
+   "lank": "https://www.sverigesradio.se/artikel/garpenlovs-harda-dom-mot-juniorkronorna-underkant",
+   "datum": "2026-12-30",
+   "hittad_via": [
+    "Sveriges Radio: Sundqvist"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Dala-Demokraten",
+   "rubrik": "Falufödde ex-friidrottsstjärnan kämpar för att bli skuldfri",
+   "lank": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkNnT0duQ1RVQlp0NjlaX2JleXY1RkJCLVM4LVJaT0ZNRmU5eU5JTWlKUWdkM2VxTnFDSkdEQWlOYzgtTFFnY2tMcnA4eC1lUlV3TGY3TFlGY1lwMTdfLXF4c2VudXl4Ym56bjBCdFExcjhaVzZKSDFRekN4TWZhNTdyZ0VwSmRCRU1qelllR1J4LTBzYkJ4ajdlNEJhOFlW?oc=5",
+   "datum": "2026-12-29",
+   "hittad_via": [
+    "mästerskap"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Träningstips efter julmaten: Satsa på korta pass",
+   "lank": "https://www.sverigesradio.se/artikel/traningstips-efter-julmaten-satsa-pa-korta-pass",
+   "datum": "2026-12-29",
+   "hittad_via": [
+    "Sveriges Radio"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Manuel Cuesta Morúa bortförd i Havanna",
+   "lank": "https://www.sverigesradio.se/artikel/oppositionsledare-pa-kuba-gripen",
+   "datum": "2026-12-29",
+   "hittad_via": [
+    "Sveriges Radio: Ahlm"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  }
+ ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Drömmål för Norge: ”Otroliga skills”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/drommal-for-norge-otroliga-skills/",
+   "datum": "2026-12-31",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": " \"Hoppas alla pengar skänks till Ivan Stenberg\"",
    "lank": "https://www.expressen.se/tv/sport/hockey/-hoppas-alla-pengar-skanks-till-ivan-stenberg/",
@@ -118,133 +245,18 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/jvm/tvingas-ga-av-efter-tacklingen-hjalmen-flyger/",
    "datum": "2026-12-29",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "20 år sedan Let's dance: ”Han blev skitförbannad”",
-   "lank": "https://www.expressen.se/tv/sport/20-ar-sedan-lets-dance-han-blev-skitforbannad-/",
-   "datum": "2026-12-28",
-   "nämner_tyngdlyftning": false
   }
  ],
- "troligen_inte": [],
- "fel": [
-  "Google Nyheter: tyngdlyftning OR tyngdlyftare OR tyngdlyftaren OR tyngdlyftningen OR tyngdlyftningsförbundet OR \"ryck och stöt\" (sv) – HTTP Error 503: Service Unavailable",
-  "Google Nyheter: NM tyngdlyftning (sv) – HTTP Error 503: Service Unavailable",
-  "Google Nyheter: Lag-SM tyngdlyftning (sv) – HTTP Error 503: Service Unavailable",
-  "Google Nyheter: Junior-SM tyngdlyftning (sv) – HTTP Error 503: Service Unavailable",
-  "Google Nyheter: SM tyngdlyftning (sv) – HTTP Error 503: Service Unavailable",
-  "Google Nyheter: EM tyngdlyftning (sv) – HTTP Error 503: Service Unavailable",
-  "Google Nyheter: VM tyngdlyftning (sv) – HTTP Error 503: Service Unavailable",
-  "Google Nyheter: OS tyngdlyftning (sv) – HTTP Error 429: Too Many Requests",
-  "Google Nyheter: (\"Patricia Strenius\" OR \"Angelica Roos\" OR \"Joen Vikingsson Sjöblom\" OR \"Donna Berglund\" OR \"Irma Berglund\" OR \"Eddie Berglund\") (tyngdlyftning OR tyngdlyftare OR tyngdlyftaren) (sv) – HTTP Error 503: Service Unavailable",
-  "Hann inte (tidsgräns): (\"Patricia Strenius\" OR \"Angelica Roos\" OR \"Joen Vikingsson Sjöblom\" OR \"Donna Berglund\" OR \"Irma Berglund\" OR \"Eddie Berglund\") (sv)",
-  "Hann inte (tidsgräns): (\"Daniela Gherman\" OR \"Hanna Ögren\" OR \"Lovisa Bundgaard\" OR \"Vanessa Kamga\" OR \"Cornelia Lind\" OR \"Filippa Ferm\") (tyngdlyftning OR tyngdlyftare OR tyngdlyftaren) (sv)",
-  "Hann inte (tidsgräns): (\"Daniela Gherman\" OR \"Hanna Ögren\" OR \"Lovisa Bundgaard\" OR \"Vanessa Kamga\" OR \"Cornelia Lind\" OR \"Filippa Ferm\") (sv)",
-  "Hann inte (tidsgräns): (\"Frida Söderman\" OR \"Hampus Lithén\" OR \"Henrik Arvidsson\" OR \"Ida Rönn\" OR \"Josefine Reiser\" OR \"Martin Zung\") (tyngdlyftning OR tyngdlyftare OR tyngdlyftaren) (sv)",
-  "Hann inte (tidsgräns): (\"Frida Söderman\" OR \"Hampus Lithén\" OR \"Henrik Arvidsson\" OR \"Ida Rönn\" OR \"Josefine Reiser\" OR \"Martin Zung\") (sv)",
-  "Hann inte (tidsgräns): (\"Ragnar Öhman\" OR \"Sara Almroth\" OR \"Emma Wennerström\" OR \"Victor Ahlm\" OR \"Wilma Arvidsson\" OR \"Hugo Ottosson\") (tyngdlyftning OR tyngdlyftare OR tyngdlyftaren) (sv)",
-  "Hann inte (tidsgräns): (\"Ragnar Öhman\" OR \"Sara Almroth\" OR \"Emma Wennerström\" OR \"Victor Ahlm\" OR \"Wilma Arvidsson\" OR \"Hugo Ottosson\") (sv)",
-  "Hann inte (tidsgräns): (\"Victor Sundh\" OR \"Jennifer Andersson\" OR \"Fanny Köhler\" OR \"Simon Liedholm\" OR \"Tilde Muhrman\" OR \"Ida Hultin\") (tyngdlyftning OR tyngdlyftare OR tyngdlyftaren) (sv)",
-  "Hann inte (tidsgräns): (\"Victor Sundh\" OR \"Jennifer Andersson\" OR \"Fanny Köhler\" OR \"Simon Liedholm\" OR \"Tilde Muhrman\" OR \"Ida Hultin\") (sv)",
-  "Hann inte (tidsgräns): (\"Surya Sundqvist\" OR \"Katarina Bohman\" OR \"Simon Lang\" OR \"Anders Lindsjö\" OR \"Moa Henriksson\" OR \"Freya Koskela\") (tyngdlyftning OR tyngdlyftare OR tyngdlyftaren) (sv)",
-  "Hann inte (tidsgräns): (\"Surya Sundqvist\" OR \"Katarina Bohman\" OR \"Simon Lang\" OR \"Anders Lindsjö\" OR \"Moa Henriksson\" OR \"Freya Koskela\") (sv)",
-  "Hann inte (tidsgräns): (\"Stefan Ågren\" OR \"Anette Nordgren\" OR \"Jonathan Bergkvist\" OR \"Romeo Vergara\" OR \"Axel Millroth\" OR \"Klara Adriansson\") (tyngdlyftning OR tyngdlyftare OR tyngdlyftaren) (sv)",
-  "Hann inte (tidsgräns): (\"Stefan Ågren\" OR \"Anette Nordgren\" OR \"Jonathan Bergkvist\" OR \"Romeo Vergara\" OR \"Axel Millroth\" OR \"Klara Adriansson\") (sv)",
-  "Hann inte (tidsgräns): (\"Anders Brorsson\" OR \"Bertil Sollevi\" OR \"Bijan Rezai\" OR \"Christian Kraft\" OR \"Christopher Vilagi\" OR \"Elias Hejdenberg\") (tyngdlyftning OR tyngdlyftare OR tyngdlyftningsförbundet OR landslaget) (sv)",
-  "Hann inte (tidsgräns): (\"Emelie Smiding\" OR \"Emil Rinse\" OR \"Helena Plüss\" OR \"Helene Johage\" OR \"Henrik Sundh\" OR \"John Söderholm\") (tyngdlyftning OR tyngdlyftare OR tyngdlyftningsförbundet OR landslaget) (sv)",
-  "Hann inte (tidsgräns): (\"Jonas Hänninen\" OR \"Linda Pettersson\" OR \"Linus Nilsson\" OR \"Mats Lindqvist\" OR \"Oskar Stillman\" OR \"Patric Bettembourg\") (tyngdlyftning OR tyngdlyftare OR tyngdlyftningsförbundet OR landslaget) (sv)",
-  "Hann inte (tidsgräns): (\"Paula Junhov-Rindberg\" OR \"Philipe Ferreria Rodrigues\" OR \"PärJohan Fredrickson\" OR \"Sebastiian Nurmi\" OR \"Simon Johansson\" OR \"Thomas Norlander\") (tyngdlyftning OR tyngdlyftare OR tyngdlyftningsförbundet OR landslaget) (sv)",
-  "Hann inte (tidsgräns): (\"Tom Söderholm\" OR \"Åsa Mårtensson\") (tyngdlyftning OR tyngdlyftare OR tyngdlyftningsförbundet OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se tyngdlyftning (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se tyngdlyftare (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se lyftare (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Ahlm\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Bergkvist\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Bohman\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Bundgaard\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Gherman\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Hultin\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Kamga\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Koskela\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Köhler\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Liedholm\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Lindsjö\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Lithén\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Millroth\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Muhrman\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Nordgren\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Sjöblom\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Strenius\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Sundh\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Sundqvist\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Söderman\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Vergara\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Wennerström\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Zung\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:sverigesradio.se \"Ögren\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se tyngdlyftning (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se lyftare (sv)",
-  "Hann inte (tidsgräns): site:hn.se tyngdlyftning (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Ahlm\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Bergkvist\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Bohman\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Bundgaard\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Gherman\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Hultin\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Kamga\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Koskela\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Köhler\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Liedholm\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Lindsjö\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Lithén\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Millroth\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Muhrman\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Nordgren\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Sjöblom\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Strenius\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Sundh\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Sundqvist\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Söderman\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Vergara\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Wennerström\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Zung\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): site:hallandsposten.se \"Ögren\" (tyngdlyftning OR tyngdlyftare OR lyfte OR lyftare OR lyft OR ryck OR stöt OR kilo OR VM OR EM OR SM OR landslaget) (sv)",
-  "Hann inte (tidsgräns): \"Swedish weightlifter\" (en)",
-  "Hann inte (tidsgräns): \"Swedish Weightlifting Federation\" (en)",
-  "Hann inte (tidsgräns): Sweden weightlifting (en)",
-  "Hann inte (tidsgräns): \"Swedish weightlifter\" (en-gb)",
-  "Hann inte (tidsgräns): \"Swedish Weightlifting Federation\" (en-gb)",
-  "Hann inte (tidsgräns): Sweden weightlifting (en-gb)",
-  "Hann inte (tidsgräns): (\"Patricia Strenius\" OR \"Angelica Roos\" OR \"Joen Vikingsson Sjöblom\" OR \"Donna Berglund\" OR \"Irma Berglund\" OR \"Eddie Berglund\") weightlifting (en)",
-  "Hann inte (tidsgräns): (\"Patricia Strenius\" OR \"Angelica Roos\" OR \"Joen Vikingsson Sjöblom\" OR \"Donna Berglund\" OR \"Irma Berglund\" OR \"Eddie Berglund\") vektløfting (no)",
-  "Hann inte (tidsgräns): (\"Patricia Strenius\" OR \"Angelica Roos\" OR \"Joen Vikingsson Sjöblom\" OR \"Donna Berglund\" OR \"Irma Berglund\" OR \"Eddie Berglund\") vægtløftning (da)",
-  "Hann inte (tidsgräns): (\"Patricia Strenius\" OR \"Angelica Roos\" OR \"Joen Vikingsson Sjöblom\" OR \"Donna Berglund\" OR \"Irma Berglund\" OR \"Eddie Berglund\") painonnosto (fi)",
-  "Hann inte (tidsgräns): (\"Daniela Gherman\" OR \"Hanna Ögren\" OR \"Lovisa Bundgaard\" OR \"Vanessa Kamga\" OR \"Cornelia Lind\" OR \"Filippa Ferm\") weightlifting (en)",
-  "Hann inte (tidsgräns): (\"Daniela Gherman\" OR \"Hanna Ögren\" OR \"Lovisa Bundgaard\" OR \"Vanessa Kamga\" OR \"Cornelia Lind\" OR \"Filippa Ferm\") vektløfting (no)",
-  "Hann inte (tidsgräns): (\"Daniela Gherman\" OR \"Hanna Ögren\" OR \"Lovisa Bundgaard\" OR \"Vanessa Kamga\" OR \"Cornelia Lind\" OR \"Filippa Ferm\") vægtløftning (da)",
-  "Hann inte (tidsgräns): (\"Daniela Gherman\" OR \"Hanna Ögren\" OR \"Lovisa Bundgaard\" OR \"Vanessa Kamga\" OR \"Cornelia Lind\" OR \"Filippa Ferm\") painonnosto (fi)",
-  "Hann inte (tidsgräns): (\"Frida Söderman\" OR \"Hampus Lithén\" OR \"Henrik Arvidsson\" OR \"Ida Rönn\" OR \"Josefine Reiser\" OR \"Martin Zung\") weightlifting (en)",
-  "Hann inte (tidsgräns): (\"Frida Söderman\" OR \"Hampus Lithén\" OR \"Henrik Arvidsson\" OR \"Ida Rönn\" OR \"Josefine Reiser\" OR \"Martin Zung\") vektløfting (no)",
-  "Hann inte (tidsgräns): (\"Frida Söderman\" OR \"Hampus Lithén\" OR \"Henrik Arvidsson\" OR \"Ida Rönn\" OR \"Josefine Reiser\" OR \"Martin Zung\") vægtløftning (da)",
-  "Hann inte (tidsgräns): (\"Frida Söderman\" OR \"Hampus Lithén\" OR \"Henrik Arvidsson\" OR \"Ida Rönn\" OR \"Josefine Reiser\" OR \"Martin Zung\") painonnosto (fi)",
-  "Hann inte (tidsgräns): (\"Ragnar Öhman\" OR \"Sara Almroth\" OR \"Emma Wennerström\" OR \"Victor Ahlm\" OR \"Wilma Arvidsson\" OR \"Hugo Ottosson\") weightlifting (en)",
-  "Hann inte (tidsgräns): (\"Ragnar Öhman\" OR \"Sara Almroth\" OR \"Emma Wennerström\" OR \"Victor Ahlm\" OR \"Wilma Arvidsson\" OR \"Hugo Ottosson\") vektløfting (no)",
-  "Hann inte (tidsgräns): (\"Ragnar Öhman\" OR \"Sara Almroth\" OR \"Emma Wennerström\" OR \"Victor Ahlm\" OR \"Wilma Arvidsson\" OR \"Hugo Ottosson\") vægtløftning (da)",
-  "Hann inte (tidsgräns): (\"Ragnar Öhman\" OR \"Sara Almroth\" OR \"Emma Wennerström\" OR \"Victor Ahlm\" OR \"Wilma Arvidsson\" OR \"Hugo Ottosson\") painonnosto (fi)",
-  "Hann inte (tidsgräns): (\"Victor Sundh\" OR \"Jennifer Andersson\" OR \"Fanny Köhler\" OR \"Simon Liedholm\" OR \"Tilde Muhrman\" OR \"Ida Hultin\") weightlifting (en)",
-  "Hann inte (tidsgräns): (\"Victor Sundh\" OR \"Jennifer Andersson\" OR \"Fanny Köhler\" OR \"Simon Liedholm\" OR \"Tilde Muhrman\" OR \"Ida Hultin\") vektløfting (no)",
-  "Hann inte (tidsgräns): (\"Victor Sundh\" OR \"Jennifer Andersson\" OR \"Fanny Köhler\" OR \"Simon Liedholm\" OR \"Tilde Muhrman\" OR \"Ida Hultin\") vægtløftning (da)",
-  "Hann inte (tidsgräns): (\"Victor Sundh\" OR \"Jennifer Andersson\" OR \"Fanny Köhler\" OR \"Simon Liedholm\" OR \"Tilde Muhrman\" OR \"Ida Hultin\") painonnosto (fi)",
-  "Hann inte (tidsgräns): (\"Surya Sundqvist\" OR \"Katarina Bohman\" OR \"Simon Lang\" OR \"Anders Lindsjö\" OR \"Moa Henriksson\" OR \"Freya Koskela\") weightlifting (en)",
-  "Hann inte (tidsgräns): (\"Surya Sundqvist\" OR \"Katarina Bohman\" OR \"Simon Lang\" OR \"Anders Lindsjö\" OR \"Moa Henriksson\" OR \"Freya Koskela\") vektløfting (no)",
-  "Hann inte (tidsgräns): (\"Surya Sundqvist\" OR \"Katarina Bohman\" OR \"Simon Lang\" OR \"Anders Lindsjö\" OR \"Moa Henriksson\" OR \"Freya Koskela\") vægtløftning (da)",
-  "Hann inte (tidsgräns): (\"Surya Sundqvist\" OR \"Katarina Bohman\" OR \"Simon Lang\" OR \"Anders Lindsjö\" OR \"Moa Henriksson\" OR \"Freya Koskela\") painonnosto (fi)",
-  "Hann inte (tidsgräns): (\"Stefan Ågren\" OR \"Anette Nordgren\" OR \"Jonathan Bergkvist\" OR \"Romeo Vergara\" OR \"Axel Millroth\" OR \"Klara Adriansson\") weightlifting (en)",
-  "Hann inte (tidsgräns): (\"Stefan Ågren\" OR \"Anette Nordgren\" OR \"Jonathan Bergkvist\" OR \"Romeo Vergara\" OR \"Axel Millroth\" OR \"Klara Adriansson\") vektløfting (no)",
-  "Hann inte (tidsgräns): (\"Stefan Ågren\" OR \"Anette Nordgren\" OR \"Jonathan Bergkvist\" OR \"Romeo Vergara\" OR \"Axel Millroth\" OR \"Klara Adriansson\") vægtløftning (da)",
-  "Hann inte (tidsgräns): (\"Stefan Ågren\" OR \"Anette Nordgren\" OR \"Jonathan Bergkvist\" OR \"Romeo Vergara\" OR \"Axel Millroth\" OR \"Klara Adriansson\") painonnosto (fi)",
-  "Hann inte (tidsgräns): \"svensk vektløfter\" (no)",
-  "Hann inte (tidsgräns): svensk vægtløfter (da)",
-  "Hann inte (tidsgräns): ruotsalainen painonnostaja (fi)"
- ]
+ "troligen_inte": [
+  {
+   "kalla": "TV4 Nyheterna",
+   "rubrik": "Jennifer Andersson - \"Du finns inom mig - Tarzan\" (Videoaudition Idol 2016)",
+   "lank": "https://www.tv4.se/klipp/va/20241298/jennifer-andersson-du-finns-inom-mig-tarzan-videoaudition-idol-2016",
+   "datum": "2026-12-31",
+   "hittad_via": [
+    "lyftare (bara namn)"
+   ]
+  }
+ ],
+ "fel": []
 }
