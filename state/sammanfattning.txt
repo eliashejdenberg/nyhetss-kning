@@ -1,17 +1,20 @@
 BORTSORTERAT
+- Kristianstadsbladet – "DIREKT: KIK bryter samarbete med forward" (2026-12-30) – osäker: liveflöde om lokal idrott där inläggen inte kunde läsas, rubriken gäller annan sport
+  https://www.kristianstadsbladet.se/sport/sportsnack-all-lokal-idrott-pa-samma-plats/
+- TV4 Nyheterna – "Jennifer Andersson - "Du finns inom mig - Tarzan" (Videoaudition Idol 2016)" (2026-12-30) – sångaudition, hittat bara via namnet Jennifer Andersson
+  https://www.tv4.se/klipp/va/20241298/jennifer-andersson-du-finns-inom-mig-tarzan-videoaudition-idol-2016
+- Sveriges Radio – "Knivmannen vid slottet döms till psykvård" (2026-12-30) – brottmål, hittat bara via namnet Bergkvist (kunde inte läsas)
+  https://www.sverigesradio.se/artikel/knivmannen-vid-slottet-doms-till-psykvard
+- Sveriges Radio – "Garpenlövs hårda dom mot Juniorkronorna: ”Underkänt”" (2026-12-30) – ishockey, hittat bara via namnet Sundqvist (kunde inte läsas)
+  https://www.sverigesradio.se/artikel/garpenlovs-harda-dom-mot-juniorkronorna-underkant
 - Sveriges Radio – "Leo Sundqvist och Loke Krantz inför JVM-matchen mot Tyskland" (2026-12-30) – ishockey, hittat bara via namnet Sundqvist (kunde inte läsas)
   https://www.sverigesradio.se/artikel/leo-sundqvist-och-loke-krantz-infor-jvm-matchen-mot-tyskland
+- Dala-Demokraten – "Falufödde ex-friidrottsstjärnan kämpar för att bli skuldfri" (2026-12-29) – friidrott (kunde inte läsas i dag; inga tyngdlyftningsord enligt gårdagens bedömning)
+  https://www.dalademokraten.se/falun/falufodde-forre-friidrottsstjarnan-kampar-for-att-bli-skuldfri/
 - Sveriges Radio – "Träningstips efter julmaten: Satsa på korta pass" (2026-12-29) – rubriken tyder på allmänna träningstips (kunde inte läsas)
   https://www.sverigesradio.se/artikel/traningstips-efter-julmaten-satsa-pa-korta-pass
 - Sveriges Radio – "Manuel Cuesta Morúa bortförd i Havanna" (2026-12-29) – utrikesnyhet, hittat bara via namnet Ahlm (kunde inte läsas)
   https://www.sverigesradio.se/artikel/oppositionsledare-pa-kuba-gripen
-- Sveriges Radio – "Garpenlövs varning efter segern: ”Behövs bättre spel”" (2026-12-28) – rubriken tyder på ishockey, hittat bara via namnet Ahlm (kunde inte läsas)
-  https://www.sverigesradio.se/artikel/garpenlovs-varning-efter-segern-behovs-battre-spel
-- Dala-Demokraten – "Falufödde ex-friidrottsstjärnan kämpar för att bli skuldfri" (2026-12-29) – friidrott, inga tyngdlyftningsord i artikeln
-  https://www.dalademokraten.se/falun/falufodde-forre-friidrottsstjarnan-kampar-for-att-bli-skuldfri/
-- Göteborgs-Posten – "Tio poäng av Larsson när Miami föll" (2026-12-30) – basket, inga tyngdlyftningsord i artikeln
-  https://www.gp.se/sport/tio-poang-av-larsson-nar-miami-foll.d7b9f3d0-d556-5e0c-9637-4e1b00a6c515
 
-ÅTERPUBLICERAT
-- TV4 Nyheterna – "Sara hittade styrkan i tyngdlyftningen" (2021-01-11) – gammalt klipp från 2021 om Sara Martinssons bok, dök upp i sökningen med datum 2026-12-27
-  https://www.tv4.se/klipp/va/a15bab534d030ac7883e/sara-hittade-styrkan-i-tyngdlyftningen
+FEL
+- Sökningen på GitHub blev inte klar inom 15 minuter (tar normalt 4–5 minuter). Sökningen kördes i stället lokalt: alla 118 sökningar gick igenom, men artiklarna kunde inte öppnas och är bedömda på rubriken.
