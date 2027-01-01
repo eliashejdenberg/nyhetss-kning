@@ -1,5 +1,5 @@
 {
- "skapad": "2027-01-01T06:54+01:00",
+ "skapad": "2027-01-01T11:01+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
@@ -114,6 +114,24 @@
  "specialkallor": [],
  "expressen_video": [
   {
+   "rubrik": "Efter blodiga bilderna: ”Domaren kastar bort matchen”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/efter-blodiga-bilderna-domaren-kastar-bort-matchen/",
+   "datum": "2027-01-01",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Svenska ilskan efter matchstraffet",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/svenska-ilskan-efter-matchstraffet/",
+   "datum": "2027-01-01",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Höjdpunkter USA – Sverige: 6-2",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/hojdpunkter-usa-sverige-6-2/",
+   "datum": "2027-01-01",
+   "nämner_tyngdlyftning": false
+  },
+  {
    "rubrik": "Byttes ut efter blytunga perioden: ”Hade kunnat fortsätta”",
    "lank": "https://www.expressen.se/tv/sport/hockey/jvm/byttes-ut-efter-blytunga-perioden-hade-kunnat-fortsatta/",
    "datum": "2027-01-01",
@@ -214,24 +232,6 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/havelid-petade-fel-spelare/",
    "datum": "2026-12-30",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Råttan i Juniorkronorna",
-   "lank": "https://www.expressen.se/tv/sport/hockey/hockeypuls/rattan-i-juniorkronorna/",
-   "datum": "2026-12-30",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Bjuder på show – mitt under ishaveriet",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/bjuder-pa-show-mitt-under-ishaveriet/",
-   "datum": "2026-12-30",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Sverige nära fiasko – illa ute mot Tyskland",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/sverige-nara-fiasko-illa-ute-mot-tyskland/",
-   "datum": "2026-12-30",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
@@ -248,7 +248,7 @@
    "kalla": "TV4 Nyheterna",
    "rubrik": "Jennifer Andersson - \"Du finns inom mig - Tarzan\" (Videoaudition Idol 2016)",
    "lank": "https://www.tv4.se/klipp/va/20241298/jennifer-andersson-du-finns-inom-mig-tarzan-videoaudition-idol-2016",
-   "datum": "2026-12-31",
+   "datum": "2027-01-01",
    "hittad_via": [
     "lyftare (bara namn)"
    ]
