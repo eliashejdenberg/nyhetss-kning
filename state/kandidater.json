@@ -1,8 +1,21 @@
 {
- "skapad": "2026-12-31T10:42+01:00",
+ "skapad": "2027-01-01T06:54+01:00",
  "sokningar": 118,
  "misslyckade_sokningar": 0,
  "kandidater": [
+  {
+   "kalla": "Sveriges Radio",
+   "rubrik": "Tipset: Våga tävla i tunga lyft",
+   "lank": "https://www.sverigesradio.se/artikel/tipset-vaga-tavla-i-tunga-lyft",
+   "datum": "2027-01-01",
+   "hittad_via": [
+    "Sveriges Radio"
+   ],
+   "sprak": "",
+   "las": false,
+   "media": [],
+   "hint": "kunde inte läsa artikeln"
+  },
   {
    "kalla": "Sveriges Radio",
    "rubrik": "Ny studie: AI-coach ska hjälpa till att hålla nyårslöftet",
@@ -60,37 +73,11 @@
   },
   {
    "kalla": "Sveriges Radio",
-   "rubrik": "Leo Sundqvist och Loke Krantz inför JVM-matchen mot Tyskland",
-   "lank": "https://www.sverigesradio.se/artikel/leo-sundqvist-och-loke-krantz-infor-jvm-matchen-mot-tyskland",
-   "datum": "2026-12-30",
-   "hittad_via": [
-    "Sveriges Radio: Sundqvist"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Sveriges Radio",
    "rubrik": "Garpenlövs hårda dom mot Juniorkronorna: ”Underkänt”",
    "lank": "https://www.sverigesradio.se/artikel/garpenlovs-harda-dom-mot-juniorkronorna-underkant",
    "datum": "2026-12-30",
    "hittad_via": [
     "Sveriges Radio: Sundqvist"
-   ],
-   "sprak": "",
-   "las": false,
-   "media": [],
-   "hint": "kunde inte läsa artikeln"
-  },
-  {
-   "kalla": "Dala-Demokraten",
-   "rubrik": "Falufödde ex-friidrottsstjärnan kämpar för att bli skuldfri",
-   "lank": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkNnT0duQ1RVQlp0NjlaX2JleXY1RkJCLVM4LVJaT0ZNRmU5eU5JTWlKUWdkM2VxTnFDSkdEQWlOYzgtTFFnY2tMcnA4eC1lUlV3TGY3TFlGY1lwMTdfLXF4c2VudXl4Ym56bjBCdFExcjhaVzZKSDFRekN4TWZhNTdyZ0VwSmRCRU1qelllR1J4LTBzYkJ4ajdlNEJhOFlW?oc=5",
-   "datum": "2026-12-29",
-   "hittad_via": [
-    "mästerskap"
    ],
    "sprak": "",
    "las": false,
@@ -126,6 +113,66 @@
  ],
  "specialkallor": [],
  "expressen_video": [
+  {
+   "rubrik": "Byttes ut efter blytunga perioden: ”Hade kunnat fortsätta”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/byttes-ut-efter-blytunga-perioden-hade-kunnat-fortsatta/",
+   "datum": "2027-01-01",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Svenska ilskan efter matchstraffet ",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/svenska-ilskan-efter-matchstraffet-/",
+   "datum": "2027-01-01",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Jagar reducering – då kommer blytunga bakslaget",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/jagar-reducering-da-kommer-blytunga-bakslaget/",
+   "datum": "2027-01-01",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Backstjärnan efter storförlusten: ”Är surt”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/backstjarnan-efter-storforlusten-ar-surt/",
+   "datum": "2027-01-01",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Genborg om blodiga bilderna: ”Solklar hög klubba”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/genborg-om-blodiga-bilderna-solklar-hog-klubba/",
+   "datum": "2027-01-01",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Kaosväder på Tour de ski: \"Bambi på hal is\"",
+   "lank": "https://www.expressen.se/tv/sport/langdskidor/kaosvader-pa-tour-de-ski-bambi-pa-hal-is/",
+   "datum": "2026-12-31",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "JVM-stjärnan pratar franska: ”Där tog det stopp”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/jvm-stjarnan-pratar-franska-dar-tog-det-stopp/",
+   "datum": "2026-12-31",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Isak, 12, lider av ultrasällsynt sjukdom - lever för Brynäs ",
+   "lank": "https://www.expressen.se/tv/sport/hockey/shl/isak-12-lider-av-ultrasallsynt-sjukdom-lever-for-brynas-/",
+   "datum": "2026-12-31",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "Hemska upplevelsen på hotellet: ”Man blir mest äcklad”",
+   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/hemska-upplevelsen-pa-hotellet-man-blir-mest-acklad/",
+   "datum": "2026-12-31",
+   "nämner_tyngdlyftning": false
+  },
+  {
+   "rubrik": "QUIZ: Vad minns du från 2026?",
+   "lank": "https://www.expressen.se/tv/sport/trav/quiz-vad-minns-du-fran-2026/",
+   "datum": "2026-12-31",
+   "nämner_tyngdlyftning": false
+  },
   {
    "rubrik": "Drömmål för Norge: ”Otroliga skills”",
    "lank": "https://www.expressen.se/tv/sport/hockey/jvm/drommal-for-norge-otroliga-skills/",
@@ -185,69 +232,18 @@
    "lank": "https://www.expressen.se/tv/sport/hockey/jvm/sverige-nara-fiasko-illa-ute-mot-tyskland/",
    "datum": "2026-12-30",
    "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Dan Beutler blindrankar målvakter",
-   "lank": "https://www.expressen.se/tv/sport/handboll/dan-beutler-blindrankar-malvakter/",
-   "datum": "2026-12-30",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Höjdpunkter Sverige – Tyskland: 2–1",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/hojdpunkter-sverige-tyskland-2-1/",
-   "datum": "2026-12-30",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Skidstjärnan rasar mot TV4",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/skidstjarnan-rasar-mot-tv4/",
-   "datum": "2026-12-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "JVM-stjärnornas kända släktingar",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/jvm-stjarnornas-kanda-slaktingar/",
-   "datum": "2026-12-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Cristiano Ronaldo vädjar om fred på jorden: ”Jag ber er”",
-   "lank": "https://www.expressen.se/tv/sport/fotboll/cristiano-ronaldo-vadjar-om-fred-pa-jorden-jag-ber-er/",
-   "datum": "2026-12-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "JULSPECIAL: Noa och Petters årskrönika – del 2",
-   "lank": "https://www.expressen.se/tv/sport/expressen-fotboll/julspecial-noa-och-petters-arskronika-del-2/",
-   "datum": "2026-12-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Förvirringen – måltutan går efter stolpskott",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/forvirringen-maltutan-gar-efter-stolpskott/",
-   "datum": "2026-12-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Jimmy Nordin bryter mot lagen: ”Tror vi plundrar”",
-   "lank": "https://www.expressen.se/tv/sport/friidrott/jimmy-nordin-bryter-mot-lagen-tror-vi-plundrar/",
-   "datum": "2026-12-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Skräckbilderna – flyger med huvudet in i sargen",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/skrackbilderna-flyger-med-huvudet-in-i-sargen-/",
-   "datum": "2026-12-29",
-   "nämner_tyngdlyftning": false
-  },
-  {
-   "rubrik": "Tvingas gå av efter tacklingen: ”Hjälmen flyger!”",
-   "lank": "https://www.expressen.se/tv/sport/hockey/jvm/tvingas-ga-av-efter-tacklingen-hjalmen-flyger/",
-   "datum": "2026-12-29",
-   "nämner_tyngdlyftning": false
   }
  ],
  "troligen_inte": [
+  {
+   "kalla": "Dala-Demokraten",
+   "rubrik": "Falufödde ex-friidrottsstjärnan kämpar för att bli skuldfri",
+   "lank": "https://www.dalademokraten.se/falun/falufodde-forre-friidrottsstjarnan-kampar-for-att-bli-skuldfri/",
+   "datum": "2026-12-29",
+   "hittad_via": [
+    "mästerskap"
+   ]
+  },
   {
    "kalla": "TV4 Nyheterna",
    "rubrik": "Jennifer Andersson - \"Du finns inom mig - Tarzan\" (Videoaudition Idol 2016)",
