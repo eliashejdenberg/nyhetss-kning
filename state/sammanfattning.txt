@@ -1,21 +1,14 @@
 BORTSORTERAT
-- Sveriges Radio – "Tipset: Våga tävla i tunga lyft" (2027-01-01) – osäker: kan handla om tyngdlyftning men lika gärna om styrkelyft, artikeln kunde inte läsas
+- Sveriges Radio – "Tipset: Våga tävla i tunga lyft" (2026-12-31) – osäker: kan handla om tyngdlyftning men lika gärna om styrkelyft, artikeln kunde inte läsas
   https://www.sverigesradio.se/artikel/tipset-vaga-tavla-i-tunga-lyft
 - Sveriges Radio – "Ny studie: AI-coach ska hjälpa till att hålla nyårslöftet" (2026-12-31) – rubriken tyder på allmän träning (kunde inte läsas)
   https://www.sverigesradio.se/artikel/ny-studie-ai-coach-ska-hjalpa-till-att-halla-nyarsloftet
 - Sveriges Radio – "Ett års jakt på idéer – nu skämtar revyerna om året som gått" (2026-12-31) – nöje, hittat bara via namnet Bergkvist (kunde inte läsas)
   https://www.sverigesradio.se/artikel/ett-ars-jakt-pa-ideer-nu-skamtar-revyerna-om-aret-som-gatt
-- Kristianstadsbladet – "DIREKT: KIK bryter samarbete med forward" (2026-12-30) – osäker: liveflöde om lokal idrott där inläggen inte kunde läsas, rubriken gäller annan sport
-  https://www.kristianstadsbladet.se/sport/sportsnack-all-lokal-idrott-pa-samma-plats/
 - Sveriges Radio – "Knivmannen vid slottet döms till psykvård" (2026-12-30) – brottmål, hittat bara via namnet Bergkvist (kunde inte läsas)
   https://www.sverigesradio.se/artikel/knivmannen-vid-slottet-doms-till-psykvard
 - Sveriges Radio – "Garpenlövs hårda dom mot Juniorkronorna: ”Underkänt”" (2026-12-30) – ishockey, hittat bara via namnet Sundqvist (kunde inte läsas)
   https://www.sverigesradio.se/artikel/garpenlovs-harda-dom-mot-juniorkronorna-underkant
-- Sveriges Radio – "Träningstips efter julmaten: Satsa på korta pass" (2026-12-29) – rubriken tyder på allmänna träningstips (kunde inte läsas)
-  https://www.sverigesradio.se/artikel/traningstips-efter-julmaten-satsa-pa-korta-pass
-- Sveriges Radio – "Manuel Cuesta Morúa bortförd i Havanna" (2026-12-29) – utrikesnyhet, hittat bara via namnet Ahlm (kunde inte läsas)
-  https://www.sverigesradio.se/artikel/oppositionsledare-pa-kuba-gripen
-- Dala-Demokraten – "Falufödde ex-friidrottsstjärnan kämpar för att bli skuldfri" (2026-12-29) – friidrott, inga tyngdlyftningsord
-  https://www.dalademokraten.se/falun/falufodde-forre-friidrottsstjarnan-kampar-for-att-bli-skuldfri/
-- TV4 Nyheterna – "Jennifer Andersson - "Du finns inom mig - Tarzan" (Videoaudition Idol 2016)" (2026-12-31) – sångaudition, hittat bara via namnet Jennifer Andersson
-  https://www.tv4.se/klipp/va/20241298/jennifer-andersson-du-finns-inom-mig-tarzan-videoaudition-idol-2016
+
+FEL
+- Nyhetssökningen på GitHub var inte klar inom 15 minuter (brukar ta 4–5). Sökningen kördes i stället lokalt: alla 118 sökningar gick igenom, men artiklar går sämre att öppna därifrån.
